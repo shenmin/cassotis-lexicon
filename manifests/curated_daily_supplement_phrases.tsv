@@ -3728,7 +3728,6 @@
 死盯	死盯	0.05	siding
 猛抽	猛抽	0.05	mengchou
 顶喜欢	頂喜歡	0.05	dingxihuan
-顶好	頂好	0.05	dinghao
 开来	開來	0.05	kailai
 发力	發力	0.05	fali
 抵向	抵向	0.05	dixiang
@@ -3740,18 +3739,15 @@
 探入	探入	0.05	tanru
 两腿	兩腿	0.05	liangtui
 探到	探到	0.05	tandao
-沾了	沾了	0.05	zhanle
 粘着	粘著	0.05	zhanzhe
 粘着	粘著	0.05	nianzhe
 白洗	白洗	0.05	baixi
 舔干净	舔乾淨	0.05	tianganjing
 伸头	伸頭	0.05	shentou
 含住	含住	0.05	hanzhu
-含了	含了	0.05	hanle
 下探	下探	0.05	xiatan
 上探	上探	0.05	shangtan
 找准	找準	0.05	zhaozhun
-呛了	嗆了	0.05	qiangle
 呛着	嗆著	0.05	qiangzhe
 容她	容她	0.05	rongta
 容他	容他	0.05	rongta
@@ -4195,7 +4191,6 @@
 微卷	微卷	0.01
 下映	下映	0.01
 动脑子	動腦子	0.01
-手包	手包	0.01
 后街	後街	0.01
 钱夹	錢夾	0.01
 回电话	回電話	0.34
@@ -4332,7 +4327,6 @@
 暴脾气	暴脾氣	0.01
 一点就炸	一點就炸	0.01
 离校	離校	0.01
-备好	備好	0.01
 别墅区	別墅區	0.01
 闷头	悶頭	0.01
 电脑桌	電腦桌	0.01
@@ -4682,7 +4676,6 @@
 温开水	溫開水	0.01
 说胡话	說胡話	0.01
 三毛	三毛	0.01
-定好	定好	0.01
 共赴	共赴	0.01
 巴黎春天	巴黎春天	0.01
 圣母院	聖母院	0.01
@@ -5045,7 +5038,6 @@
 衣架子	衣架子	0.01
 筐子	筐子	0.01
 揉肩	揉肩	0.01
-珍宝	珍寶	0.01
 顶黑锅	頂黑鍋	0.01
 长微博	長微博	0.01
 费大劲	費大勁	0.01
@@ -5256,7 +5248,6 @@
 猫爪子	貓爪子	0.01
 撂翻	撂翻	0.01
 一泻千丈	一瀉千丈	0.01
-镇场	鎮場	0.01
 乍一看	乍一看	0.01
 水手长	水手長	0.01
 世界上	世界上	0.01
@@ -5728,7 +5719,6 @@
 性虐	性虐	0.01
 就在于	就在於	0.01
 受罚	受罰	0.01
-订好	訂好	0.01
 犬奴	犬奴	0.01
 直刺	直刺	0.01
 硬边	硬邊	0.01
@@ -6354,7 +6344,6 @@
 各说各话	各說各話	0.01
 主题色	主題色	0.01
 断更	斷更	0.01
-搭好	搭好	0.01
 底模	底模	0.01
 六十岁	六十歲	0.01
 小作文	小作文	0.01
@@ -6470,7 +6459,6 @@
 明面	明面	0.01
 跑到	跑到	0.36
 鸡笼	雞籠	0.01
-百来	百來	0.01
 看门	看門	0.01
 老狼	老狼	0.01
 爬到	爬到	0.01
@@ -6516,7 +6504,6 @@
 一想到	一想到	0.01
 填饱	填飽	0.01
 性奴隶	性奴隸	0.01
-见了	見了	0.01
 镜中	鏡中	0.01
 您的	您的	0.36
 任何事	任何事	0.01
@@ -6555,7 +6542,6 @@
 肚子饿	肚子餓	0.01
 两口	兩口	0.01
 伸到	伸到	0.01
-弄了	弄了	0.01
 穿上衣服	穿上衣服	0.01
 怕人	怕人	0.01
 羞耻心	羞恥心	0.01
@@ -6568,7 +6554,6 @@
 稍高	稍高	0.01
 蹦起来	蹦起來	0.01
 掉下来	掉下來	0.01
-犯了	犯了	0.01
 够到	夠到	0.01
 臂力器	臂力器	0.01
 扯落	扯落	0.01
@@ -6599,7 +6584,6 @@
 小幅度	小幅度	0.01
 悲情	悲情	0.01
 濡湿	濡濕	0.01
-泄了	洩了	0.01
 骚痒	騷癢	0.01
 踮起	踮起	0.01
 上挺	上挺	0.01
@@ -7108,7 +7092,6 @@
 扎入	扎入	0.01
 沁凉	沁涼	0.01
 醋海翻涌	醋海翻湧	0.01
-白袍	白袍	0.01
 盼着	盼著	0.01
 紧蹙	緊蹙	0.01
 毒舌	毒舌	0.01
@@ -7145,7 +7128,6 @@
 泼洒	潑灑	0.01
 莫属	莫屬	0.01
 泱泱	泱泱	0.01
-示好	示好	0.01
 二期	二期	0.01
 鞋尖	鞋尖	0.01
 阖上	闔上	0.01
@@ -8258,12 +8240,10 @@
 罪无可恕	罪無可恕	0.01
 形势所迫	形勢所迫	0.01
 知错	知錯	0.01
-摆正	擺正	0.01
 阴恻恻	陰惻惻	0.01
 上册	上冊	0.01
 斗嘴	鬥嘴	0.01
 冷嗤	冷嗤	0.01
-包好	包好	0.01
 香嫩	香嫩	0.01
 怕黑	怕黑	0.01
 那又怎样	那又怎樣	0.01
@@ -8312,7 +8292,6 @@
 摸底考试	摸底考試	0.01
 权对称	權對稱	0.01
 反复推导	反復推導	0.01
-稳了	穩了	0.01
 金杯	金杯	0.01
 惊鸿一瞥	驚鴻一瞥	0.01
 战贴	戰貼	0.01
@@ -8571,7 +8550,6 @@
 夏虫语冰	夏蟲語冰	0.01
 有错在先	有錯在先	0.01
 第一圈	第一圈	0.01
-耸了	聳了	0.01
 发涩	發澀	0.01
 转暖	轉暖	0.01
 不相交	不相交	0.01
@@ -8677,7 +8655,6 @@
 请听题	請聽題	0.01
 三位数	三位數	0.01
 对碰	對碰	0.01
-服了	服了	0.01
 口算	口算	0.01
 弃赛	棄賽	0.01
 累加	累加	0.01
@@ -8688,7 +8665,6 @@
 眼镜架	眼鏡架	0.01
 遥遥相望	遙遙相望	0.01
 表现机会	表現機會	0.01
-请了	請了	0.01
 十位数	十位數	0.01
 桀骜眼神	桀驁眼神	0.01
 上下册	上下冊	0.01
@@ -8704,7 +8680,6 @@
 教学计划	教學計劃	0.01
 学生公交	學生公交	0.01
 没事找事	沒事找事	0.01
-拐了	拐了	0.01
 要杀要剐	要殺要剮	0.01
 余怒未平	餘怒未平	0.01
 宣泄口	宣洩口	0.01
@@ -8899,7 +8874,6 @@
 冬令营	冬令營	0.01
 大师赛	大師賽	0.01
 校友录	校友錄	0.01
-擦地	擦地	0.01
 二试	二試	0.01
 天空如洗	天空如洗	0.01
 读书声	讀書聲	0.01
@@ -9318,7 +9292,6 @@
 演讲稿	演講稿	0.01
 独挑大梁	獨挑大樑	0.01
 古钱币	古錢幣	0.01
-白腹	白腹	0.01
 蓝翅	藍翅	0.01
 鹊属	鵲屬	0.01
 侯国	侯國	0.01
@@ -9585,7 +9558,6 @@
 季伯涵	季伯涵	0.01
 烧烤摊	燒烤攤	0.01
 全场最佳	全場最佳	0.01
-白烟	白煙	0.01
 倏尔	倏爾	0.01
 铁钳	鐵鉗	0.01
 火炕	火炕	0.01
@@ -33731,7 +33703,7 @@
 又懒	又懶	0.200	youlan	exact_rank_no_contains
 不乐	不樂	0.419	bule	exact_rank_no_contains
 常乐	常樂	0.548	changle	exact_rank_no_contains
-都乐	都樂	0.200	doule	exact_rank_no_contains
+都乐	都樂	0.060	doule	exact_rank_no_contains
 快楽	快楽	0.281	kuaile	exact_rank_no_contains
 也乐	也樂	0.200	yele	exact_rank_no_contains
 不离	不離	0.600	buli	exact_rank_no_contains
@@ -37794,3 +37766,708 @@
 贻贝	貽貝	0.231	yibei	exact_rank
 撞到	撞到	0.695	zhuangdao	exact_rank
 组阁	組閣	0.400	zuge	exact_rank
+# Everyday words, 2026-12-01, the more frequent ones: the user's 裁了, 栽了, 蔫了, 强了, 弱了, 冒了, 尾帧, 首尾帧, 大图, 小图, 强图, 色图, 旧包, 新包, 粘包, 白跑, 白看, 白写, 白玩, 白做, 白弄, 白相, 白去, 白来, 白上, 白下, 白开, 白挨, 好做, 好干, 传好, 填的, 回复了 and 改成了, and their kinds the lexicon lacked: verbs and adjectives before 了 (学了, 取了, 娶了, 背了, 慌了, 乱了, 愣了, 懵了), numerals before 帧 (两帧), words before 图 (下图, 读图, 识图, 全图, 出图, 详图, 热图, 切图) and before 包 (纸包, 空包, 女包, 整包, 菜包), 白 before a verb of what was done in vain (白等, 白练, 白给, 白说, 白学, 白捡), 好 before a verb of what is easy to do (好卖, 好找, 好考, 好买, 好懂, 好管), and verbs before 好 (讲好, 练好, 吃好, 煮好, 记好, 泡好) and before 的 and 得 (等的, 存的, 飞的, 装的, 卖得, 录得, 喝得); weighted by the general text where they stand as words (600, 400 or 200 at 30, 10 or 3 occurrences per 100 million characters, the user's words 200 at least), above a word of their key only where they are three times as frequent or everyday conversation (LCCC) decides; 白跑 above 白袍 and 白相 above the place name 柏乡 by everyday use, 尾帧 above the place name 韦镇; 要了, 年了 and 恢复了, which stood first on their keys as a pair or a phrase the batch's words would have pushed down (no word, so no choice with a context could take them), and 回复了 just above 恢复了 by everyday conversation (without a context the page keeps 恢复了 first); 愣了 under 冷了, 白下 under 白瞎, and 好关 and 好管 under 好官 far enough for the page to keep the everyday word first, and 逗了 under 逗乐 far enough for the short promotion table to leave 逗乐 first.
+白挨	白挨	0.200	baiai	exact_rank_no_contains
+白背	白背	0.172	baibei	exact_rank_no_contains
+白等	白等	0.185	baideng	exact_rank_no_contains
+白读	白讀	0.110	baidu	exact_rank_no_contains
+白改	白改	0.200	baigai	exact_rank_no_contains
+白给	白給	0.400	baigei	exact_rank_no_contains
+白捡	白撿	0.200	baijian	exact_rank_no_contains
+白交	白交	0.200	baijiao	exact_rank_no_contains
+白开	白開	0.200	baikai	exact_rank_no_contains
+白看	白看	0.200	baikan	exact_rank_no_contains
+白来	白來	0.200	bailai	exact_rank_no_contains
+白练	白練	0.400	bailian	exact_rank_no_contains
+白弄	白弄	0.200	bainong	exact_rank_no_contains
+白跑	白跑	0.401	baipao	exact_rank_no_contains
+白去	白去	0.410	baiqu	exact_rank_no_contains
+白上	白上	0.200	baishang	exact_rank_no_contains
+白说	白說	0.200	baishuo	exact_rank_no_contains
+白玩	白玩	0.200	baiwan	exact_rank_no_contains
+白下	白下	0.040	baixia	exact_rank_no_contains
+白相	白相	0.162	baixiang	exact_rank_no_contains
+白写	白寫	0.200	baixie	exact_rank_no_contains
+白修	白修	0.200	baixiu	exact_rank_no_contains
+白学	白學	0.200	baixue	exact_rank_no_contains
+白做	白做	0.200	baizuo	exact_rank_no_contains
+菜包	菜包	0.200	caibao	exact_rank_no_contains
+多包	多包	0.001	duobao	exact_rank_no_contains
+旧包	舊包	0.200	jiubao	exact_rank_no_contains
+空包	空包	0.400	kongbao	exact_rank_no_contains
+名包	名包	0.200	mingbao	exact_rank_no_contains
+女包	女包	0.400	nvbao	exact_rank_no_contains
+新包	新包	0.221	xinbao	exact_rank_no_contains
+粘包	粘包	0.200	zhanbao	exact_rank_no_contains
+整包	整包	0.200	zhengbao	exact_rank_no_contains
+纸包	紙包	0.278	zhibao	exact_rank_no_contains
+搬得	搬得	0.199	bande	exact_rank_no_contains
+搬的	搬的	0.200	bande	exact_rank_no_contains
+帮得	幫得	0.200	bangde	exact_rank_no_contains
+补得	補得	0.200	bude	exact_rank_no_contains
+补的	補的	0.555	bude	exact_rank_no_contains
+擦得	擦得	0.398	cade	exact_rank_no_contains
+擦的	擦的	0.399	cade	exact_rank_no_contains
+踩得	踩得	0.200	caide	exact_rank_no_contains
+踩的	踩的	0.998	caide	exact_rank_no_contains
+测的	測的	0.599	cede	exact_rank_no_contains
+传得	傳得	0.399	chuande	exact_rank_no_contains
+传的	傳的	0.600	chuande	exact_rank_no_contains
+存的	存的	0.600	cunde	exact_rank_no_contains
+搭的	搭的	0.591	dade	exact_rank_no_contains
+导的	導的	0.600	daode	exact_rank_no_contains
+等得	等得	0.200	dengde	exact_rank_no_contains
+等的	等的	0.600	dengde	exact_rank_no_contains
+飞得	飛得	0.599	feide	exact_rank_no_contains
+飞的	飛的	0.600	feide	exact_rank_no_contains
+喝得	喝得	0.600	hede	exact_rank_no_contains
+剪得	剪得	0.257	jiande	exact_rank_no_contains
+剪的	剪的	0.277	jiande	exact_rank_no_contains
+借得	借得	0.255	jiede	exact_rank_no_contains
+烤得	烤得	0.400	kaode	exact_rank_no_contains
+烤的	烤的	0.599	kaode	exact_rank_no_contains
+录得	錄得	0.687	lude	exact_rank_no_contains
+录的	錄的	0.688	lude	exact_rank_no_contains
+买得	買得	0.278	maide	exact_rank_no_contains
+卖得	賣得	0.279	maide	exact_rank_no_contains
+拿得	拿得	0.159	nade	exact_rank_no_contains
+爬得	爬得	0.399	pade	exact_rank_no_contains
+爬的	爬的	0.400	pade	exact_rank_no_contains
+配得	配得	0.400	peide	exact_rank_no_contains
+配的	配的	0.600	peide	exact_rank_no_contains
+签的	籤的	0.279	qiande	exact_rank_no_contains
+骑得	騎得	0.200	qide	exact_rank_no_contains
+切得	切得	0.400	qiede	exact_rank_no_contains
+切的	切的	0.600	qiede	exact_rank_no_contains
+请得	請得	0.200	qingde	exact_rank_no_contains
+请的	請的	0.677	qingde	exact_rank_no_contains
+扫的	掃的	0.400	saode	exact_rank_no_contains
+晒得	曬得	0.600	shaide	exact_rank_no_contains
+晒的	曬的	0.400	shaide	exact_rank_no_contains
+删的	刪的	0.200	shande	exact_rank_no_contains
+试的	試的	0.558	shide	exact_rank_no_contains
+刷得	刷得	0.200	shuade	exact_rank_no_contains
+刷的	刷的	0.600	shuade	exact_rank_no_contains
+抬得	抬得	0.200	taide	exact_rank_no_contains
+抬的	抬的	0.400	taide	exact_rank_no_contains
+填得	填得	0.199	tiande	exact_rank_no_contains
+填的	填的	0.565	tiande	exact_rank_no_contains
+踢得	踢得	0.402	tide	exact_rank_no_contains
+踢的	踢的	0.401	tide	exact_rank_no_contains
+推的	推的	0.279	tuide	exact_rank_no_contains
+退得	退得	0.200	tuide	exact_rank_no_contains
+问得	問得	0.401	wende	exact_rank_no_contains
+洗得	洗得	0.585	xide	exact_rank_no_contains
+洗的	洗的	0.586	xide	exact_rank_no_contains
+游得	遊得	0.400	youde	exact_rank_no_contains
+游的	遊的	0.538	youde	exact_rank_no_contains
+找得	找得	0.200	zhaode	exact_rank_no_contains
+装得	裝得	0.400	zhuangde	exact_rank_no_contains
+装的	裝的	0.600	zhuangde	exact_rank_no_contains
+租得	租得	0.200	zude	exact_rank_no_contains
+租的	租的	0.600	zude	exact_rank_no_contains
+好带	好帶	0.200	haodai	exact_rank_no_contains
+好懂	好懂	0.281	haodong	exact_rank_no_contains
+好干	好幹	0.200	haogan	exact_rank_no_contains
+好关	好關	0.002	haoguan	exact_rank_no_contains
+好管	好管	0.001	haoguan	exact_rank_no_contains
+好教	好教	0.140	haojiao	exact_rank_no_contains
+好开	好開	0.200	haokai	exact_rank_no_contains
+好考	好考	0.400	haokao	exact_rank_no_contains
+好买	好買	0.399	haomai	exact_rank_no_contains
+好卖	好賣	0.400	haomai	exact_rank_no_contains
+好收	好收	0.198	haoshou	exact_rank_no_contains
+好写	好寫	0.200	haoxie	exact_rank_no_contains
+好找	好找	0.400	haozhao	exact_rank_no_contains
+好做	好做	0.400	haozuo	exact_rank_no_contains
+恢复了	恢復了	0.599	huifule	exact_rank_no_contains
+年了	年了	0.600	nianle	exact_rank_no_contains
+要了	要了	0.600	yaole	exact_rank_no_contains
+熬了	熬了	0.600	aole	exact_rank_no_contains
+掰了	掰了	0.200	baile	exact_rank_no_contains
+绊了	絆了	0.200	banle	exact_rank_no_contains
+爆了	爆了	0.664	baole	exact_rank_no_contains
+薄了	薄了	0.200	baole	exact_rank_no_contains
+背了	背了	0.601	beile	exact_rank_no_contains
+崩了	崩了	0.600	bengle	exact_rank_no_contains
+冰了	冰了	0.200	bingle	exact_rank_no_contains
+猜了	猜了	0.200	caile	exact_rank_no_contains
+裁了	裁了	0.199	caile	exact_rank_no_contains
+踩了	踩了	0.600	caile	exact_rank_no_contains
+称了	稱了	0.200	chengle	exact_rank_no_contains
+迟了	遲了	0.600	chile	exact_rank_no_contains
+丑了	醜了	0.400	choule	exact_rank_no_contains
+愁了	愁了	0.200	choule	exact_rank_no_contains
+臭了	臭了	0.399	choule	exact_rank_no_contains
+蠢了	蠢了	0.200	chunle	exact_rank_no_contains
+搓了	搓了	0.200	cuole	exact_rank_no_contains
+逮了	逮了	0.200	daile	exact_rank_no_contains
+答了	答了	0.200	dale	exact_rank_no_contains
+担了	擔了	0.200	danle	exact_rank_no_contains
+淡了	淡了	0.600	danle	exact_rank_no_contains
+蹬了	蹬了	0.200	dengle	exact_rank_no_contains
+递了	遞了	0.279	dile	exact_rank_no_contains
+钉了	釘了	0.200	dingle	exact_rank_no_contains
+冻了	凍了	0.200	dongle	exact_rank_no_contains
+逗了	逗了	0.100	doule	exact_rank_no_contains
+端了	端了	0.400	duanle	exact_rank_no_contains
+怼了	懟了	0.400	duile	exact_rank_no_contains
+毒了	毒了	0.200	dule	exact_rank_no_contains
+赌了	賭了	0.199	dule	exact_rank_no_contains
+蹲了	蹲了	0.359	dunle	exact_rank_no_contains
+剁了	剁了	0.200	duole	exact_rank_no_contains
+夺了	奪了	0.400	duole	exact_rank_no_contains
+乏了	乏了	0.200	fale	exact_rank_no_contains
+罚了	罰了	0.279	fale	exact_rank_no_contains
+烦了	煩了	0.008	fanle	exact_rank_no_contains
+废了	廢了	0.600	feile	exact_rank_no_contains
+肥了	肥了	0.400	feile	exact_rank_no_contains
+缝了	縫了	0.400	fengle	exact_rank_no_contains
+粉了	粉了	0.400	fenle	exact_rank_no_contains
+富了	富了	0.179	fule	exact_rank_no_contains
+赶了	趕了	0.600	ganle	exact_rank_no_contains
+乖了	乖了	0.200	guaile	exact_rank_no_contains
+怪了	怪了	0.399	guaile	exact_rank_no_contains
+光了	光了	0.600	guangle	exact_rank_no_contains
+灌了	灌了	0.400	guanle	exact_rank_no_contains
+恨了	恨了	0.199	henle	exact_rank_no_contains
+狠了	狠了	0.200	henle	exact_rank_no_contains
+哄了	哄了	0.200	hongle	exact_rank_no_contains
+厚了	厚了	0.400	houle	exact_rank_no_contains
+慌了	慌了	0.600	huangle	exact_rank_no_contains
+晃了	晃了	0.400	huangle	exact_rank_no_contains
+荒了	荒了	0.200	huangle	exact_rank_no_contains
+还了	還了	0.580	huanle	exact_rank_no_contains
+灰了	灰了	0.200	huile	exact_rank_no_contains
+糊了	糊了	0.701	hule	exact_rank_no_contains
+假了	假了	0.200	jiale	exact_rank_no_contains
+嫁了	嫁了	0.600	jiale	exact_rank_no_contains
+奖了	獎了	0.200	jiangle	exact_rank_no_contains
+尖了	尖了	0.341	jianle	exact_rank_no_contains
+教了	教了	0.279	jiaole	exact_rank_no_contains
+浇了	澆了	0.278	jiaole	exact_rank_no_contains
+焦了	焦了	0.277	jiaole	exact_rank_no_contains
+寄了	寄了	0.400	jile	exact_rank_no_contains
+净了	淨了	0.200	jingle	exact_rank_no_contains
+精了	精了	0.230	jingle	exact_rank_no_contains
+近了	近了	0.640	jinle	exact_rank_no_contains
+倦了	倦了	0.399	juanle	exact_rank_no_contains
+卷了	捲了	0.400	juanle	exact_rank_no_contains
+举了	舉了	0.600	jule	exact_rank_no_contains
+锯了	鋸了	0.200	jule	exact_rank_no_contains
+扛了	扛了	0.200	kangle	exact_rank_no_contains
+砍了	砍了	0.607	kanle	exact_rank_no_contains
+坑了	坑了	0.600	kengle	exact_rank_no_contains
+啃了	啃了	0.400	kenle	exact_rank_no_contains
+垮了	垮了	0.400	kuale	exact_rank_no_contains
+夸了	誇了	0.399	kuale	exact_rank_no_contains
+跨了	跨了	0.398	kuale	exact_rank_no_contains
+宽了	寬了	0.400	kuanle	exact_rank_no_contains
+枯了	枯了	0.400	kule	exact_rank_no_contains
+困了	困了	0.600	kunle	exact_rank_no_contains
+浪了	浪了	0.200	langle	exact_rank_no_contains
+愣了	愣了	0.400	lengle	exact_rank_no_contains
+量了	量了	0.400	liangle	exact_rank_no_contains
+练了	練了	0.621	lianle	exact_rank_no_contains
+灵了	靈了	0.200	lingle	exact_rank_no_contains
+拎了	拎了	0.200	linle	exact_rank_no_contains
+淋了	淋了	0.400	linle	exact_rank_no_contains
+聋了	聾了	0.200	longle	exact_rank_no_contains
+乱了	亂了	0.600	luanle	exact_rank_no_contains
+露了	露了	0.239	lule	exact_rank_no_contains
+落了	落了	0.600	luole	exact_rank_no_contains
+麻了	麻了	0.400	male	exact_rank_no_contains
+冒了	冒了	0.600	maole	exact_rank_no_contains
+美了	美了	0.600	meile	exact_rank_no_contains
+霉了	黴了	0.200	meile	exact_rank_no_contains
+懵了	懵了	0.600	mengle	exact_rank_no_contains
+萌了	萌了	0.200	mengle	exact_rank_no_contains
+蒙了	蒙了	0.599	mengle	exact_rank_no_contains
+闷了	悶了	0.200	menle	exact_rank_no_contains
+密了	密了	0.200	mile	exact_rank_no_contains
+迷了	迷了	0.492	mile	exact_rank_no_contains
+恼了	惱了	0.200	naole	exact_rank_no_contains
+挠了	撓了	0.279	naole	exact_rank_no_contains
+念了	唸了	0.599	nianle	exact_rank_no_contains
+蔫了	蔫了	0.400	nianle	exact_rank_no_contains
+浓了	濃了	0.400	nongle	exact_rank_no_contains
+暖了	暖了	0.400	nuanle	exact_rank_no_contains
+怒了	怒了	0.400	nule	exact_rank_no_contains
+盼了	盼了	0.400	panle	exact_rank_no_contains
+喷了	噴了	0.400	penle	exact_rank_no_contains
+偏了	偏了	0.599	pianle	exact_rank_no_contains
+骗了	騙了	0.600	pianle	exact_rank_no_contains
+漂了	漂了	0.200	piaole	exact_rank_no_contains
+批了	批了	0.399	pile	exact_rank_no_contains
+皮了	皮了	0.400	pile	exact_rank_no_contains
+扑了	撲了	0.400	pule	exact_rank_no_contains
+铺了	鋪了	0.600	pule	exact_rank_no_contains
+掐了	掐了	0.200	qiale	exact_rank_no_contains
+强了	強了	0.600	qiangle	exact_rank_no_contains
+欠了	欠了	0.579	qianle	exact_rank_no_contains
+骑了	騎了	0.614	qile	exact_rank_no_contains
+青了	青了	0.293	qingle	exact_rank_no_contains
+亲了	親了	0.400	qinle	exact_rank_no_contains
+穷了	窮了	0.400	qiongle	exact_rank_no_contains
+劝了	勸了	0.200	quanle	exact_rank_no_contains
+瘸了	瘸了	0.200	quele	exact_rank_no_contains
+取了	取了	0.600	qule	exact_rank_no_contains
+娶了	娶了	0.599	qule	exact_rank_no_contains
+让了	讓了	0.400	rangle	exact_rank_no_contains
+染了	染了	0.400	ranle	exact_rank_no_contains
+燃了	燃了	0.399	ranle	exact_rank_no_contains
+融了	融了	0.200	rongle	exact_rank_no_contains
+润了	潤了	0.200	runle	exact_rank_no_contains
+弱了	弱了	0.400	ruole	exact_rank_no_contains
+撒了	撒了	0.600	sale	exact_rank_no_contains
+洒了	灑了	0.400	sale	exact_rank_no_contains
+审了	審了	0.200	shenle	exact_rank_no_contains
+衰了	衰了	0.199	shuaile	exact_rank_no_contains
+爽了	爽了	0.400	shuangle	exact_rank_no_contains
+数了	數了	0.400	shule	exact_rank_no_contains
+顺了	順了	0.400	shunle	exact_rank_no_contains
+怂了	慫了	0.400	songle	exact_rank_no_contains
+搜了	搜了	0.600	soule	exact_rank_no_contains
+酸了	酸了	0.400	suanle	exact_rank_no_contains
+俗了	俗了	0.200	sule	exact_rank_no_contains
+损了	損了	0.200	sunle	exact_rank_no_contains
+抬了	抬了	0.296	taile	exact_rank_no_contains
+烫了	燙了	0.400	tangle	exact_rank_no_contains
+填了	填了	0.279	tianle	exact_rank_no_contains
+挑了	挑了	0.600	tiaole	exact_rank_no_contains
+偷了	偷了	0.599	toule	exact_rank_no_contains
+投了	投了	0.600	toule	exact_rank_no_contains
+土了	土了	0.177	tule	exact_rank_no_contains
+涂了	塗了	0.179	tule	exact_rank_no_contains
+秃了	禿了	0.178	tule	exact_rank_no_contains
+吞了	吞了	0.600	tunle	exact_rank_no_contains
+旺了	旺了	0.400	wangle	exact_rank_no_contains
+闻了	聞了	0.400	wenle	exact_rank_no_contains
+吓了	嚇了	0.599	xiale	exact_rank_no_contains
+瞎了	瞎了	0.600	xiale	exact_rank_no_contains
+香了	香了	0.400	xiangle	exact_rank_no_contains
+咸了	鹹了	0.200	xianle	exact_rank_no_contains
+掀了	掀了	0.199	xianle	exact_rank_no_contains
+显了	顯了	0.196	xianle	exact_rank_no_contains
+险了	險了	0.198	xianle	exact_rank_no_contains
+陷了	陷了	0.197	xianle	exact_rank_no_contains
+削了	削了	0.200	xiaole	exact_rank_no_contains
+斜了	斜了	0.200	xiele	exact_rank_no_contains
+信了	信了	0.600	xinle	exact_rank_no_contains
+新了	新了	0.200	xinle	exact_rank_no_contains
+凶了	兇了	0.200	xiongle	exact_rank_no_contains
+秀了	秀了	0.400	xiule	exact_rank_no_contains
+学了	學了	0.600	xuele	exact_rank_no_contains
+寻了	尋了	0.400	xunle	exact_rank_no_contains
+哑了	啞了	0.279	yale	exact_rank_no_contains
+厌了	厭了	0.278	yanle	exact_rank_no_contains
+咽了	嚥了	0.279	yanle	exact_rank_no_contains
+咬了	咬了	0.599	yaole	exact_rank_no_contains
+野了	野了	0.201	yele	exact_rank_no_contains
+迎了	迎了	0.279	yingle	exact_rank_no_contains
+印了	印了	0.404	yinle	exact_rank_no_contains
+游了	遊了	0.599	youle	exact_rank_no_contains
+远了	遠了	0.600	yuanle	exact_rank_no_contains
+运了	運了	0.200	yunle	exact_rank_no_contains
+栽了	栽了	0.136	zaile	exact_rank_no_contains
+脏了	髒了	0.600	zangle	exact_rank_no_contains
+赞了	讚了	0.200	zanle	exact_rank_no_contains
+凿了	鑿了	0.197	zaole	exact_rank_no_contains
+窄了	窄了	0.200	zhaile	exact_rank_no_contains
+扎了	紮了	0.459	zhale	exact_rank_no_contains
+蘸了	蘸了	0.400	zhanle	exact_rank_no_contains
+肿了	腫了	0.600	zhongle	exact_rank_no_contains
+抓了	抓了	0.600	zhuale	exact_rank_no_contains
+追了	追了	0.600	zhuile	exact_rank_no_contains
+准了	準了	0.600	zhunle	exact_rank_no_contains
+捉了	捉了	0.400	zhuole	exact_rank_no_contains
+钻了	鑽了	0.600	zuanle	exact_rank_no_contains
+改成了	改成了	0.600	gaichengle	exact_rank_no_contains
+回复了	回覆了	0.600	huifule	exact_rank_no_contains
+首尾帧	首尾幀	0.200	shouweizhen	exact_rank_no_contains
+白图	白圖	0.200	baitu	exact_rank_no_contains
+补图	補圖	0.131	butu	exact_rank_no_contains
+长图	長圖	0.400	changtu	exact_rank_no_contains
+出图	出圖	0.501	chutu	exact_rank_no_contains
+大图	大圖	0.600	datu	exact_rank_no_contains
+点图	點圖	0.200	diantu	exact_rank_no_contains
+读图	讀圖	0.394	dutu	exact_rank_no_contains
+放图	放圖	0.200	fangtu	exact_rank_no_contains
+发图	發圖	0.200	fatu	exact_rank_no_contains
+分图	分圖	0.200	fentu	exact_rank_no_contains
+简图	簡圖	0.826	jiantu	exact_rank_no_contains
+旧图	舊圖	0.197	jiutu	exact_rank_no_contains
+拍图	拍圖	0.200	paitu	exact_rank_no_contains
+强图	強圖	0.200	qiangtu	exact_rank_no_contains
+切图	切圖	0.400	qietu	exact_rank_no_contains
+全图	全圖	0.600	quantu	exact_rank_no_contains
+热图	熱圖	0.400	retu	exact_rank_no_contains
+色图	色圖	0.200	setu	exact_rank_no_contains
+神图	神圖	0.193	shentu	exact_rank_no_contains
+实图	實圖	0.200	shitu	exact_rank_no_contains
+识图	識圖	0.596	shitu	exact_rank_no_contains
+树图	樹圖	0.200	shutu	exact_rank_no_contains
+搜图	搜圖	0.400	soutu	exact_rank_no_contains
+套图	套圖	0.200	taotu	exact_rank_no_contains
+填图	填圖	0.371	tiantu	exact_rank_no_contains
+头图	頭圖	0.200	toutu	exact_rank_no_contains
+网图	網圖	0.400	wangtu	exact_rank_no_contains
+详图	詳圖	0.347	xiangtu	exact_rank_no_contains
+小图	小圖	0.400	xiaotu	exact_rank_no_contains
+下图	下圖	0.600	xiatu	exact_rank_no_contains
+新图	新圖	0.200	xintu	exact_rank_no_contains
+选图	選圖	0.200	xuantu	exact_rank_no_contains
+找图	找圖	0.200	zhaotu	exact_rank_no_contains
+熬好	熬好	0.200	aohao	exact_rank_no_contains
+拌好	拌好	0.199	banhao	exact_rank_no_contains
+搬好	搬好	0.200	banhao	exact_rank_no_contains
+背好	背好	0.200	beihao	exact_rank_no_contains
+编好	編好	0.200	bianhao	exact_rank_no_contains
+唱好	唱好	0.390	changhao	exact_rank_no_contains
+炒好	炒好	0.200	chaohao	exact_rank_no_contains
+吃好	吃好	0.600	chihao	exact_rank_no_contains
+传好	傳好	0.200	chuanhao	exact_rank_no_contains
+答好	答好	0.278	dahao	exact_rank_no_contains
+读好	讀好	0.400	duhao	exact_rank_no_contains
+炖好	燉好	0.137	dunhao	exact_rank_no_contains
+发好	發好	0.200	fahao	exact_rank_no_contains
+扶好	扶好	0.400	fuhao	exact_rank_no_contains
+喝好	喝好	0.136	hehao	exact_rank_no_contains
+化好	化好	0.200	huahao	exact_rank_no_contains
+讲好	講好	0.600	jianghao	exact_rank_no_contains
+教好	教好	0.400	jiaohao	exact_rank_no_contains
+记好	記好	0.278	jihao	exact_rank_no_contains
+卷好	卷好	0.200	juanhao	exact_rank_no_contains
+烤好	烤好	0.200	kaohao	exact_rank_no_contains
+考好	考好	0.600	kaohao	exact_rank_no_contains
+拉好	拉好	0.200	lahao	exact_rank_no_contains
+量好	量好	0.200	lianghao	exact_rank_no_contains
+练好	練好	0.600	lianhao	exact_rank_no_contains
+卖好	賣好	0.200	maihao	exact_rank_no_contains
+念好	念好	0.400	nianhao	exact_rank_no_contains
+泡好	泡好	0.400	paohao	exact_rank_no_contains
+切好	切好	0.400	qiehao	exact_rank_no_contains
+揉好	揉好	0.200	rouhao	exact_rank_no_contains
+刷好	刷好	0.200	shuahao	exact_rank_no_contains
+送好	送好	0.200	songhao	exact_rank_no_contains
+停好	停好	0.200	tinghao	exact_rank_no_contains
+涂好	塗好	0.200	tuhao	exact_rank_no_contains
+玩好	玩好	0.400	wanhao	exact_rank_no_contains
+下好	下好	0.400	xiahao	exact_rank_no_contains
+粘好	粘好	0.200	zhanhao	exact_rank_no_contains
+整好	整好	0.200	zhenghao	exact_rank_no_contains
+蒸好	蒸好	0.199	zhenghao	exact_rank_no_contains
+煮好	煮好	0.135	zhuhao	exact_rank_no_contains
+两帧	兩幀	0.200	liangzhen	exact_rank_no_contains
+尾帧	尾幀	0.015	weizhen	exact_rank_no_contains
+# Everyday words, 2026-12-01, the less frequent ones (verbs and adjectives before 了, words around 帧, words before 图 and 包, 白 before a verb, 好 before a verb of what is easy to do, and verbs before 好, 的 and 得 that the general text seldom writes), by the same weights; words the general text seldom writes as words at 2 or below, 好送 at 0 under 好怂, which everyday conversation writes 5.5 times as often.
+白爱	白愛	0.002	baiai	exact_rank_no_contains
+白熬	白熬	0.002	baiao	exact_rank_no_contains
+白帮	白幫	0.002	baibang	exact_rank_no_contains
+白编	白編	0.002	baibian	exact_rank_no_contains
+白测	白測	0.002	baice	exact_rank_no_contains
+白查	白查	0.002	baicha	exact_rank_no_contains
+白唱	白唱	0.002	baichang	exact_rank_no_contains
+白抄	白抄	0.002	baichao	exact_rank_no_contains
+白充	白充	0.002	baichong	exact_rank_no_contains
+白存	白存	0.002	baicun	exact_rank_no_contains
+白打	白打	0.002	baida	exact_rank_no_contains
+白付	白付	0.002	baifu	exact_rank_no_contains
+白搞	白搞	0.002	baigao	exact_rank_no_contains
+白跟	白跟	0.002	baigen	exact_rank_no_contains
+白管	白管	0.002	baiguan	exact_rank_no_contains
+白喊	白喊	0.002	baihan	exact_rank_no_contains
+白喝	白喝	0.002	baihe	exact_rank_no_contains
+白换	白換	0.001	baihuan	exact_rank_no_contains
+白还	白還	0.002	baihuan	exact_rank_no_contains
+白混	白混	0.002	baihun	exact_rank_no_contains
+白急	白急	0.001	baiji	exact_rank_no_contains
+白记	白記	0.002	baiji	exact_rank_no_contains
+白叫	白叫	0.001	baijiao	exact_rank_no_contains
+白教	白教	0.002	baijiao	exact_rank_no_contains
+白捐	白捐	0.002	baijuan	exact_rank_no_contains
+白考	白考	0.002	baikao	exact_rank_no_contains
+白哭	白哭	0.002	baiku	exact_rank_no_contains
+白夸	白誇	0.002	baikua	exact_rank_no_contains
+白亏	白虧	0.002	baikui	exact_rank_no_contains
+白累	白累	0.002	bailei	exact_rank_no_contains
+白买	白買	0.002	baimai	exact_rank_no_contains
+白怕	白怕	0.002	baipa	exact_rank_no_contains
+白抢	白搶	0.002	baiqiang	exact_rank_no_contains
+白请	白請	0.002	baiqing	exact_rank_no_contains
+白求	白求	0.002	baiqiu	exact_rank_no_contains
+白劝	白勸	0.002	baiquan	exact_rank_no_contains
+白让	白讓	0.002	bairang	exact_rank_no_contains
+白绕	白繞	0.002	bairao	exact_rank_no_contains
+白扔	白扔	0.002	baireng	exact_rank_no_contains
+白受	白受	0.002	baishou	exact_rank_no_contains
+白收	白收	0.001	baishou	exact_rank_no_contains
+白摔	白摔	0.002	baishuai	exact_rank_no_contains
+白死	白死	0.002	baisi	exact_rank_no_contains
+白搜	白搜	0.002	baisou	exact_rank_no_contains
+白算	白算	0.002	baisuan	exact_rank_no_contains
+白疼	白疼	0.002	baiteng	exact_rank_no_contains
+白踢	白踢	0.002	baiti	exact_rank_no_contains
+白跳	白跳	0.002	baitiao	exact_rank_no_contains
+白听	白聽	0.002	baiting	exact_rank_no_contains
+白投	白投	0.002	baitou	exact_rank_no_contains
+白问	白問	0.002	baiwen	exact_rank_no_contains
+白想	白想	0.002	baixiang	exact_rank_no_contains
+白笑	白笑	0.002	baixiao	exact_rank_no_contains
+白演	白演	0.002	baiyan	exact_rank_no_contains
+白养	白養	0.002	baiyang	exact_rank_no_contains
+白用	白用	0.002	baiyong	exact_rank_no_contains
+白攒	白攢	0.002	baizan	exact_rank_no_contains
+白占	白佔	0.002	baizhan	exact_rank_no_contains
+白找	白找	0.002	baizhao	exact_rank_no_contains
+白挣	白掙	0.002	baizheng	exact_rank_no_contains
+白赚	白賺	0.002	baizhuan	exact_rank_no_contains
+白撞	白撞	0.002	baizhuang	exact_rank_no_contains
+白装	白裝	0.001	baizhuang	exact_rank_no_contains
+白追	白追	0.002	baizhui	exact_rank_no_contains
+白租	白租	0.002	baizu	exact_rank_no_contains
+白包	白包	0.002	baibao	exact_rank_no_contains
+福包	福包	0.002	fubao	exact_rank_no_contains
+好包	好包	0.001	haobao	exact_rank_no_contains
+黑包	黑包	0.002	heibao	exact_rank_no_contains
+回包	回包	0.002	huibao	exact_rank_no_contains
+假包	假包	0.002	jiabao	exact_rank_no_contains
+奶包	奶包	0.002	naibao	exact_rank_no_contains
+男包	男包	0.002	nanbao	exact_rank_no_contains
+破包	破包	0.002	pobao	exact_rank_no_contains
+收包	收包	0.002	shoubao	exact_rank_no_contains
+糖包	糖包	0.002	tangbao	exact_rank_no_contains
+图包	圖包	0.002	tubao	exact_rank_no_contains
+原包	原包	0.002	yuanbao	exact_rank_no_contains
+真包	真包	0.000	zhenbao	exact_rank_no_contains
+组包	組包	0.002	zubao	exact_rank_no_contains
+存得	存得	0.002	cunde	exact_rank_no_contains
+搭得	搭得	0.002	dade	exact_rank_no_contains
+导得	導得	0.002	daode	exact_rank_no_contains
+订得	訂得	0.002	dingde	exact_rank_no_contains
+签得	簽得	0.002	qiande	exact_rank_no_contains
+扫得	掃得	0.279	saode	exact_rank_no_contains
+删得	刪得	0.002	shande	exact_rank_no_contains
+试得	試得	0.002	shide	exact_rank_no_contains
+好搬	好搬	0.002	haoban	exact_rank_no_contains
+好抱	好抱	0.000	haobao	exact_rank_no_contains
+好背	好背	0.002	haobei	exact_rank_no_contains
+好查	好查	0.002	haocha	exact_rank_no_contains
+好拆	好拆	0.002	haochai	exact_rank_no_contains
+好唱	好唱	0.002	haochang	exact_rank_no_contains
+好抄	好抄	0.000	haochao	exact_rank_no_contains
+好炒	好炒	0.001	haochao	exact_rank_no_contains
+好吹	好吹	0.002	haochui	exact_rank_no_contains
+好搓	好搓	0.002	haocuo	exact_rank_no_contains
+好答	好答	0.002	haoda	exact_rank_no_contains
+好戴	好戴	0.002	haodai	exact_rank_no_contains
+好放	好放	0.002	haofang	exact_rank_no_contains
+好混	好混	0.002	haohun	exact_rank_no_contains
+好剪	好剪	0.002	haojian	exact_rank_no_contains
+好卷	好卷	0.002	haojuan	exact_rank_no_contains
+好烤	好烤	0.002	haokao	exact_rank_no_contains
+好拉	好拉	0.002	haola	exact_rank_no_contains
+好练	好練	0.002	haolian	exact_rank_no_contains
+好摸	好摸	0.002	haomo	exact_rank_no_contains
+好念	好念	0.002	haonian	exact_rank_no_contains
+好捏	好捏	0.002	haonie	exact_rank_no_contains
+好拍	好拍	0.002	haopai	exact_rank_no_contains
+好跑	好跑	0.524	haopao	exact_rank_no_contains
+好拼	好拼	0.002	haopin	exact_rank_no_contains
+好骑	好騎	0.002	haoqi	exact_rank_no_contains
+好切	好切	0.002	haoqie	exact_rank_no_contains
+好认	好認	0.002	haoren	exact_rank_no_contains
+好揉	好揉	0.002	haorou	exact_rank_no_contains
+好扫	好掃	0.002	haosao	exact_rank_no_contains
+好撕	好撕	0.002	haosi	exact_rank_no_contains
+好送	好送	0.000	haosong	exact_rank_no_contains
+好算	好算	0.002	haosuan	exact_rank_no_contains
+好弹	好彈	0.002	haotan	exact_rank_no_contains
+好提	好提	0.002	haoti	exact_rank_no_contains
+好跳	好跳	0.002	haotiao	exact_rank_no_contains
+好停	好停	0.002	haoting	exact_rank_no_contains
+好推	好推	0.002	haotui	exact_rank_no_contains
+好拖	好拖	0.002	haotuo	exact_rank_no_contains
+好洗	好洗	0.000	haoxi	exact_rank_no_contains
+好挣	好掙	0.002	haozheng	exact_rank_no_contains
+好治	好治	0.394	haozhi	exact_rank_no_contains
+好煮	好煮	0.002	haozhu	exact_rank_no_contains
+好抓	好抓	0.002	haozhua	exact_rank_no_contains
+好装	好裝	0.002	haozhuang	exact_rank_no_contains
+绷了	繃了	0.002	bengle	exact_rank_no_contains
+笨了	笨了	0.002	benle	exact_rank_no_contains
+嘲了	嘲了	0.001	chaole	exact_rank_no_contains
+潮了	潮了	0.002	chaole	exact_rank_no_contains
+稠了	稠了	0.002	choule	exact_rank_no_contains
+脆了	脆了	0.002	cuile	exact_rank_no_contains
+捣了	搗了	0.002	daole	exact_rank_no_contains
+钝了	鈍了	0.002	dunle	exact_rank_no_contains
+跺了	跺了	0.002	duole	exact_rank_no_contains
+讽了	諷了	0.002	fengle	exact_rank_no_contains
+焚了	焚了	0.002	fenle	exact_rank_no_contains
+腐了	腐了	0.002	fule	exact_rank_no_contains
+焊了	焊了	0.002	hanle	exact_rank_no_contains
+烘了	烘了	0.002	hongle	exact_rank_no_contains
+悔了	悔了	0.002	huile	exact_rank_no_contains
+贱了	賤了	0.002	jianle	exact_rank_no_contains
+狂了	狂了	0.002	kuangle	exact_rank_no_contains
+愧了	愧了	0.002	kuile	exact_rank_no_contains
+酷了	酷了	0.002	kule	exact_rank_no_contains
+赖了	賴了	0.002	laile	exact_rank_no_contains
+辣了	辣了	0.002	lale	exact_rank_no_contains
+烙了	烙了	0.002	laole	exact_rank_no_contains
+搂了	摟了	0.002	loule	exact_rank_no_contains
+蛮了	蠻了	0.002	manle	exact_rank_no_contains
+焖了	燜了	0.002	menle	exact_rank_no_contains
+嫩了	嫩了	0.002	nenle	exact_rank_no_contains
+碾了	碾了	0.001	nianle	exact_rank_no_contains
+黏了	黏了	0.002	nianle	exact_rank_no_contains
+溶了	溶了	0.002	rongle	exact_rank_no_contains
+骚了	騷了	0.002	saole	exact_rank_no_contains
+帅了	帥了	0.200	shuaile	exact_rank_no_contains
+涮了	涮了	0.002	shuanle	exact_rank_no_contains
+漱了	漱了	0.002	shule	exact_rank_no_contains
+馊了	餿了	0.002	soule	exact_rank_no_contains
+酥了	酥了	0.002	sule	exact_rank_no_contains
+嫌了	嫌了	0.002	xianle	exact_rank_no_contains
+鲜了	鮮了	0.001	xianle	exact_rank_no_contains
+腥了	腥了	0.002	xingle	exact_rank_no_contains
+羞了	羞了	0.001	xiule	exact_rank_no_contains
+锈了	鏽了	0.002	xiule	exact_rank_no_contains
+炫了	炫了	0.002	xuanle	exact_rank_no_contains
+雅了	雅了	0.002	yale	exact_rank_no_contains
+洋了	洋了	0.002	yangle	exact_rank_no_contains
+腌了	醃了	0.001	yanle	exact_rank_no_contains
+验了	驗了	0.002	yanle	exact_rank_no_contains
+邮了	郵了	0.002	youle	exact_rank_no_contains
+怨了	怨了	0.002	yuanle	exact_rank_no_contains
+裁图	裁圖	0.002	caitu	exact_rank_no_contains
+丑图	醜圖	0.002	choutu	exact_rank_no_contains
+存图	存圖	0.002	cuntu	exact_rank_no_contains
+黑图	黑圖	0.002	heitu	exact_rank_no_contains
+横图	橫圖	0.002	hengtu	exact_rank_no_contains
+换图	換圖	0.002	huantu	exact_rank_no_contains
+糊图	糊圖	0.002	hutu	exact_rank_no_contains
+假图	假圖	0.002	jiatu	exact_rank_no_contains
+静图	靜圖	0.002	jingtu	exact_rank_no_contains
+萌图	萌圖	0.002	mengtu	exact_rank_no_contains
+求图	求圖	0.002	qiutu	exact_rank_no_contains
+扫图	掃圖	0.002	saotu	exact_rank_no_contains
+删图	刪圖	0.002	shantu	exact_rank_no_contains
+收图	收圖	0.082	shoutu	exact_rank_no_contains
+帅图	帥圖	0.002	shuaitu	exact_rank_no_contains
+刷图	刷圖	0.002	shuatu	exact_rank_no_contains
+竖图	豎圖	0.002	shutu	exact_rank_no_contains
+缩图	縮圖	0.002	suotu	exact_rank_no_contains
+偷图	偷圖	0.002	toutu	exact_rank_no_contains
+秀图	秀圖	0.002	xiutu	exact_rank_no_contains
+渣图	渣圖	0.002	zhatu	exact_rank_no_contains
+真图	真圖	0.002	zhentu	exact_rank_no_contains
+报好	報好	0.002	baohao	exact_rank_no_contains
+抱好	抱好	0.001	baohao	exact_rank_no_contains
+裁好	裁好	0.002	caihao	exact_rank_no_contains
+缠好	纏好	0.002	chanhao	exact_rank_no_contains
+抄好	抄好	0.002	chaohao	exact_rank_no_contains
+冲好	衝好	0.002	chonghao	exact_rank_no_contains
+吹好	吹好	0.002	chuihao	exact_rank_no_contains
+导好	導好	0.002	daohao	exact_rank_no_contains
+钉好	釘好	0.002	dinghao	exact_rank_no_contains
+刮好	刮好	0.002	guahao	exact_rank_no_contains
+归好	歸好	0.002	guihao	exact_rank_no_contains
+焊好	焊好	0.002	hanhao	exact_rank_no_contains
+糊好	糊好	0.002	huhao	exact_rank_no_contains
+借好	借好	0.002	jiehao	exact_rank_no_contains
+寄好	寄好	0.002	jihao	exact_rank_no_contains
+刻好	刻好	0.002	kehao	exact_rank_no_contains
+晾好	晾好	0.002	lianghao	exact_rank_no_contains
+拎好	拎好	0.002	linhao	exact_rank_no_contains
+描好	描好	0.002	miaohao	exact_rank_no_contains
+抹好	抹好	0.002	mohao	exact_rank_no_contains
+喷好	噴好	0.002	penhao	exact_rank_no_contains
+批好	批好	0.002	pihao	exact_rank_no_contains
+牵好	牽好	0.002	qianhao	exact_rank_no_contains
+染好	染好	0.002	ranhao	exact_rank_no_contains
+绕好	繞好	0.002	raohao	exact_rank_no_contains
+晒好	曬好	0.002	shaihao	exact_rank_no_contains
+审好	審好	0.002	shenhao	exact_rank_no_contains
+试好	試好	0.002	shihao	exact_rank_no_contains
+拴好	拴好	0.002	shuanhao	exact_rank_no_contains
+梳好	梳好	0.002	shuhao	exact_rank_no_contains
+抬好	抬好	0.002	taihao	exact_rank_no_contains
+烫好	燙好	0.002	tanghao	exact_rank_no_contains
+提好	提好	0.002	tihao	exact_rank_no_contains
+推好	推好	0.199	tuihao	exact_rank_no_contains
+拖好	拖好	0.001	tuohao	exact_rank_no_contains
+脱好	脫好	0.002	tuohao	exact_rank_no_contains
+译好	譯好	0.002	yihao	exact_rank_no_contains
+印好	印好	0.000	yinhao	exact_rank_no_contains
+注好	注好	0.002	zhuhao	exact_rank_no_contains
+租好	租好	0.002	zuhao	exact_rank_no_contains
+半帧	半幀	0.002	banzhen	exact_rank_no_contains
+本帧	本幀	0.002	benzhen	exact_rank_no_contains
+定帧	定幀	0.002	dingzhen	exact_rank_no_contains
+黑帧	黑幀	0.002	heizhen	exact_rank_no_contains
+静帧	靜幀	0.002	jingzhen	exact_rank_no_contains
+满帧	滿幀	0.002	manzhen	exact_rank_no_contains
+锁帧	鎖幀	0.002	suozhen	exact_rank_no_contains
+跳帧	跳幀	0.002	tiaozhen	exact_rank_no_contains
+帧长	幀長	0.002	zhenchang	exact_rank_no_contains
+帧号	幀號	0.002	zhenhao	exact_rank_no_contains
+帧速	幀速	0.002	zhensu	exact_rank_no_contains
+# Weighted anew on 2026-12-01: the words of the batch's keys at an import weight by the general text (见了, 视图, 犯了, 游乐, 珍宝, 师徒, 仕途, 善的, 分了, 备好, 请了, 使徒, 谥号, 白河, 包好, 摆正, 定好, 豪气, 服了, 弄了, 交好, 拜读, 战壕, 沾了, 示好, 稳了, 白烟, 搭好); 服了, 见了, 白瞎, 好气, 师徒 and 仕途 above a word of their key by everyday conversation (服了 above 付了, 见了 above 建了, 白瞎 above the batch's 白下, 好气 above 浩气, 师徒 and 仕途 above 视图); 手包 and 收报 above 首保, 手包 first (the general text writes 收报, a closing price of financial news, 2.7 times as often, everyday conversation 手包 68 times as often); and the brand 都乐, in its own row, under the batch's 逗了 (everyday conversation writes 逗了 125 times as often).
+拜读	拜讀	0.111	baidu	exact_rank
+白腹	白腹	0.200	baifu	exact_rank
+白河	白河	0.241	baihe	exact_rank
+败绩	敗績	0.897	baiji	exact_rank
+百来	百來	0.400	bailai	exact_rank
+白袍	白袍	0.400	baipao	exact_rank
+百兽	百獸	0.400	baishou	exact_rank
+白瞎	白瞎	0.400	baixia	exact_rank
+白烟	白煙	0.600	baiyan	exact_rank
+摆正	擺正	0.600	baizheng	exact_rank
+包好	包好	0.600	baohao	exact_rank
+备好	備好	0.600	beihao	exact_rank
+擦地	擦地	0.400	cade	exact_rank
+串号	串號	0.400	chuanhao	exact_rank
+搭好	搭好	0.279	dahao	exact_rank
+盗号	盜號	0.400	daohao	exact_rank
+定好	定好	0.600	dinghao	exact_rank
+订好	訂好	0.400	dinghao	exact_rank
+顶好	頂好	0.200	dinghao	exact_rank
+犯了	犯了	0.579	fanle	exact_rank
+分了	分了	0.600	fenle	exact_rank
+负号	負號	0.399	fuhao	exact_rank
+服了	服了	0.701	fule	exact_rank
+拐了	拐了	0.400	guaile	exact_rank
+含了	含了	0.400	hanle	exact_rank
+号脉	號脈	0.200	haomai	exact_rank
+好气	好氣	0.400	haoqi	exact_rank
+浩气	浩氣	0.399	haoqi	exact_rank
+豪气	豪氣	0.600	haoqi	exact_rank
+号手	號手	0.199	haoshou	exact_rank
+见了	見了	0.701	jianle	exact_rank
+交好	交好	0.519	jiaohao	exact_rank
+杰德	傑德	0.254	jiede	exact_rank
+弄了	弄了	0.600	nongle	exact_rank
+呛了	嗆了	0.200	qiangle	exact_rank
+请了	請了	0.294	qingle	exact_rank
+善的	善的	0.600	shande	exact_rank
+示好	示好	0.599	shihao	exact_rank
+谥号	諡號	0.600	shihao	exact_rank
+仕途	仕途	0.599	shitu	exact_rank
+使徒	使徒	0.597	shitu	exact_rank
+师徒	師徒	0.600	shitu	exact_rank
+视图	視圖	0.598	shitu	exact_rank
+手包	手包	0.400	shoubao	exact_rank
+收报	收報	0.399	shoubao	exact_rank
+耸了	聳了	0.200	songle	exact_rank
+稳了	穩了	0.419	wenle	exact_rank
+熙德	熙德	0.200	xide	exact_rank
+泄了	洩了	0.400	xiele	exact_rank
+宴乐	宴樂	0.277	yanle	exact_rank
+游乐	遊樂	0.600	youle	exact_rank
+战壕	戰壕	0.279	zhanhao	exact_rank
+沾了	沾了	0.600	zhanle	exact_rank
+珍宝	珍寶	0.600	zhenbao	exact_rank
+镇场	鎮場	0.200	zhenchang	exact_rank
+正号	正號	0.198	zhenghao	exact_rank
