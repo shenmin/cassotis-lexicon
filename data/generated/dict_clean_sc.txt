@@ -247385,7 +247385,7 @@ liangzhen	两帧	200	no_contains
 lianhao	练好	600	no_contains
 lianle	练了	621	no_contains
 lingle	灵了	200	no_contains
-linhao	拎好	2	no_contains
+linhao	拎好	0	no_contains
 linle	拎了	200	no_contains
 linle	淋了	400	no_contains
 longle	聋了	200	no_contains
@@ -247662,5 +247662,5 @@ zhuole	捉了	400	no_contains
 zuanle	钻了	600	no_contains
 zubao	组包	2	no_contains
 zude	租得	200	no_contains
-zude	租的	600	no_contains
+zude	租的	0	no_contains
 zuhao	租好	2	no_contains

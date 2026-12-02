@@ -37865,7 +37865,7 @@
 装得	裝得	0.400	zhuangde	exact_rank_no_contains
 装的	裝的	0.600	zhuangde	exact_rank_no_contains
 租得	租得	0.200	zude	exact_rank_no_contains
-租的	租的	0.600	zude	exact_rank_no_contains
+租的	租的	0.000	zude	exact_rank_no_contains
 好带	好帶	0.200	haodai	exact_rank_no_contains
 好懂	好懂	0.281	haodong	exact_rank_no_contains
 好干	好幹	0.200	haogan	exact_rank_no_contains
@@ -38380,7 +38380,7 @@
 寄好	寄好	0.002	jihao	exact_rank_no_contains
 刻好	刻好	0.002	kehao	exact_rank_no_contains
 晾好	晾好	0.002	lianghao	exact_rank_no_contains
-拎好	拎好	0.002	linhao	exact_rank_no_contains
+拎好	拎好	0.000	linhao	exact_rank_no_contains
 描好	描好	0.002	miaohao	exact_rank_no_contains
 抹好	抹好	0.002	mohao	exact_rank_no_contains
 喷好	噴好	0.002	penhao	exact_rank_no_contains
