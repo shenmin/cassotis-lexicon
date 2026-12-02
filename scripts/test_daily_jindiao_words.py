@@ -25,6 +25,14 @@ FORCED = [('akade', '阿卡得', '阿卡得', 2), ('anquanche', '安全掣', '�
 ROWS = tuple(row[:4] for header in HEADERS.values() for row in block(header))
 
 
+def written_key(rows, pinyin, text):
+    """The key a row of the manifest is written under: as given, or with its apostrophe where the given key is a
+    syllable of its own (build_external_cedict._given_pinyin_is_kept: 你按 under nian is written ni'an)."""
+    if (pinyin, text) in rows:
+        return pinyin
+    return next(key for key, word in rows if word == text and key.replace("'", "") == pinyin)
+
+
 class DailyJindiaoWordsTests(unittest.TestCase):
     def test_blocks(self):
         for group, header in HEADERS.items():
@@ -59,12 +67,14 @@ class DailyJindiaoWordsTests(unittest.TestCase):
             self.assertEqual("579", rows[("chengbibailu", "乘彼白鹿")][0])
 
     def test_order(self):
+        rows = read_rows("dict_clean_sc.txt")
         by_key = {}
-        for (pinyin, text), fields in read_rows("dict_clean_sc.txt").items():
+        for (pinyin, text), fields in rows.items():
             by_key.setdefault(pinyin, {})[text] = int(fields[0])
         for pinyin, word, _tc, weight in ROWS + tuple(FORCED):
-            self.assertEqual(weight, by_key[pinyin][word], word)
-            others = [text for text, value in by_key[pinyin].items() if text != word and value == weight]
+            key = written_key(rows, pinyin, word)
+            self.assertEqual(weight, by_key[key][word], word)
+            others = [text for text, value in by_key[key].items() if text != word and value == weight]
             if weight > 0:
                 self.assertFalse(others, (pinyin, word))
 
@@ -86,10 +96,11 @@ class DailyJindiaoWordsTests(unittest.TestCase):
             rows = read_rows(f"dict_clean_{variant}.txt")
             prior = read_rows(f"dict_completion_prior_{variant}.txt")
             for row in ROWS:
-                self.assertEqual([str(row[3]), "no_contains"], rows[(row[0], row[index])])
-                self.assertEqual(["80", "0", "0", "0", "0", "0", "0"], prior[(row[0], row[index])])
+                key = (written_key(rows, row[0], row[index]), row[index])
+                self.assertEqual([str(row[3]), "no_contains"], rows[key])
+                self.assertEqual(["80", "0", "0", "0", "0", "0", "0"], prior[key])
             for row in FORCED:
-                self.assertEqual(str(row[3]), rows[(row[0], row[index])][0])
+                self.assertEqual(str(row[3]), rows[(written_key(rows, row[0], row[index]), row[index])][0])
 
 
 if __name__ == "__main__":

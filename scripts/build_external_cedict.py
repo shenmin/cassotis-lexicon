@@ -1845,6 +1845,16 @@ def _format_canonical_pinyin_syllables(syllables: List[str]) -> str:
     return "".join(parts)
 
 
+def _given_pinyin_is_kept(pinyin: str, text: str, single_syllables: Set[str]) -> bool:
+    """Whether a reading given for a word (preserve_pinyin_keys) is written as
+    given. Not for a word of two characters or more under a key that is a
+    syllable of its own: there the word stands on that syllable's page, before
+    the syllable's characters (a curated word under nian, 2026-12-02), so it
+    takes its apostrophe as every other word does (ni'an, as xi'an and ti'an),
+    and no compact alias."""
+    return "'" in pinyin or _cjk_len(text) < 2 or pinyin not in single_syllables
+
+
 def _canonicalize_output_pinyin(
     compact_pinyin: str,
     text: str,
@@ -18961,7 +18971,9 @@ def _write_dict(
     output_rows: Dict[Tuple[str, str], int] = {}
     path.parent.mkdir(parents=True, exist_ok=True)
     for (pinyin, text), weight in mapping.items():
-        if (pinyin, text) in preserve_pinyin_keys:
+        if (pinyin, text) in preserve_pinyin_keys and _given_pinyin_is_kept(
+            pinyin, text, valid_single_syllables
+        ):
             output_pinyin = pinyin
         else:
             output_pinyin = _canonicalize_output_pinyin(
@@ -19054,9 +19066,15 @@ def _build_output_pinyin_bucket_map(
 ) -> Dict[Tuple[str, str], str]:
     """Return the same pinyin bucket key that _write_dict will emit."""
     preserve_pinyin_keys = preserve_pinyin_keys or set()
+    valid_single_syllables: Set[str] = set()
+    if unihan_readings_map:
+        for readings in unihan_readings_map.values():
+            valid_single_syllables.update(readings)
     bucket_map: Dict[Tuple[str, str], str] = {}
     for pinyin, text in mapping.keys():
-        if (pinyin, text) in preserve_pinyin_keys:
+        if (pinyin, text) in preserve_pinyin_keys and _given_pinyin_is_kept(
+            pinyin, text, valid_single_syllables
+        ):
             output_pinyin = pinyin
         else:
             output_pinyin = _canonicalize_output_pinyin(
