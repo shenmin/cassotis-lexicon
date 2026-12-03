@@ -24,6 +24,14 @@ FORCED = [('doule', '都乐', '都樂', 60), ('baidu', '拜读', '拜讀', 111),
 # (pinyin, word) of the reweighted words an earlier batch's exact row weighs: the new weight stands in that row.
 IN_PLACE = [('doule', '都乐')]
 ROWS = tuple(row[:4] for header in HEADERS.values() for row in block(header))
+# (pinyin, word) -> a row's traditional weight where it gives one: 爆了 takes 664 there since 2026-12-02 (飽了 first in
+# traditional, 爆了 in simplified).
+TC_WEIGHTS = {(pinyin, sc): weight for (pinyin, sc, _tc), weight in builder._parse_curated_tc_fixed_weights(
+    (ROOT / "manifests/curated_daily_supplement_phrases.tsv").read_bytes()).items()}
+
+
+def variant_weight(row, index):
+    return TC_WEIGHTS.get((row[0], row[1]), row[3]) if index == 2 else row[3]
 # Words placed by everyday use over the general text's counts: (pinyin, upper, lower) in each variant.
 BY_HAND = {"sc": (("baipao", "白跑", "白袍"), ("baixiang", "白相", "柏乡"), ("shoubao", "手包", "收报"),
                   ("shoubao", "收报", "首保"), ("weizhen", "尾帧", "韦镇")),
@@ -100,16 +108,18 @@ class DailyCaileWordsTests(unittest.TestCase):
         self.assertFalse(regular)
         self.assertEqual(len(ROWS), len(exact))
         maps = ({}, {})
-        builder._inject_curated_daily_post_rank_exact_entries(*maps, exact)
+        tc_fixed = builder._parse_curated_tc_fixed_weights(
+            (ROOT / "manifests/curated_daily_supplement_phrases.tsv").read_bytes())
+        builder._inject_curated_daily_post_rank_exact_entries(*maps, exact, tc_fixed_weights=tc_fixed)
         for index, mapping in enumerate(maps, 1):
-            self.assertEqual({(row[0], row[index]): row[3] for row in ROWS}, mapping)
+            self.assertEqual({(row[0], row[index]): variant_weight(row, index) for row in ROWS}, mapping)
 
     def test_generated_entries_and_prior(self):
         for index, variant in enumerate(("sc", "tc"), 1):
             rows = read_rows(f"dict_clean_{variant}.txt")
             prior = read_rows(f"dict_completion_prior_{variant}.txt")
             for row in ROWS:
-                self.assertEqual([str(row[3]), "no_contains"], rows[(row[0], row[index])])
+                self.assertEqual([str(variant_weight(row, index)), "no_contains"], rows[(row[0], row[index])])
                 self.assertEqual(["80", "0", "0", "0", "0", "0", "0"], prior[(row[0], row[index])])
             for row in FORCED:
                 self.assertEqual(str(row[3]), rows[(row[0], row[index])][0])

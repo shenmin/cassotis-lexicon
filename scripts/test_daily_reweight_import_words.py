@@ -10,7 +10,8 @@ and words earlier batches weighed were left out. Both variants take the
 weight; the traditional row is the dictionary's own text of the word. 灰蝶
 went out of the block on 2026-10-28: it is a reviewed specialist term
 (test_specialist_terms), whose weight stays low whatever the general text,
-much of it encyclopaedia pages of species, holds."""
+much of it encyclopaedia pages of species, holds. 一地 reads yidi since
+2026-12-03 (地 the ground), at the weight it was given here."""
 from pathlib import Path
 import sys
 import unittest
@@ -569,7 +570,7 @@ FORCED = {
     ("yezhu", "业主"): 905,
     ("yibang", "一帮"): 707,
     ("yidang", "一档"): 849,
-    ("yide", "一地"): 600,
+    ("yidi", "一地"): 600,
     ("yihe", "一盒"): 701,
     ("yijiao", "一脚"): 279,
     ("yijue", "一绝"): 785,
@@ -1219,7 +1220,7 @@ FORCED_TC = {
     ("yezhu", "業主"): 905,
     ("yibang", "一幫"): 707,
     ("yidang", "一檔"): 849,
-    ("yide", "一地"): 600,
+    ("yidi", "一地"): 600,
     ("yihe", "一盒"): 701,
     ("yijiao", "一腳"): 279,
     ("yijue", "一絕"): 785,

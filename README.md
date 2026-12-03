@@ -29,12 +29,12 @@ Build and release repository for the simplified and traditional base dictionarie
 - Support reproducible rebuilds from external sources (`external_broad`).
 - Keep attribution and license files synchronized with the generated artifacts.
 
-## Current dictionary snapshot (2026-12-02 build)
+## Current dictionary snapshot (2026-12-03 build)
 
 | File | Variant | Entries |
 |------|---------|---------|
-| `data/generated/dict_clean_sc.txt` | Simplified Chinese | 247,666 |
-| `data/generated/dict_clean_tc.txt` | Traditional Chinese | 250,233 |
+| `data/generated/dict_clean_sc.txt` | Simplified Chinese | 248,167 |
+| `data/generated/dict_clean_tc.txt` | Traditional Chinese | 250,734 |
 | `data/generated/dict_unihan_sc.txt` | Simplified single-char (Unihan) | 24,161 |
 | `data/generated/dict_unihan_tc.txt` | Traditional single-char (Unihan) | 24,351 |
 
@@ -233,7 +233,7 @@ See:
 ## Layering policy
 - `manifests/curated_daily_phrases.tsv`: Reserved for everyday and chat expressions that receive priority weighting in daily typing.
 - `manifests/curated_daily_supplement_phrases.tsv`: Stores lower-frequency everyday supplements with capped weights so complete Pinyin matches remain selectable without inheriting daily/chat priority.
-- Optional fifth-column modes in `curated_daily_supplement_phrases.tsv` apply after standard ranking and path statistics: `exact_zero` emits a zero-weight exact-match entry; `exact_rank` uses the manifest's non-negative score directly as a fixed exact-candidate weight; `no_contains` excludes the entry from the runtime substring-popularity index; `exact_rank_no_contains` combines `exact_rank` and `no_contains`; and `exact_rank_exact_only` additionally disables prefix completion (matching only when the full Pinyin is typed).
+- Optional fifth-column modes in `curated_daily_supplement_phrases.tsv` apply after standard ranking and path statistics: `exact_zero` emits a zero-weight exact-match entry; `exact_rank` uses the manifest's non-negative score directly as a fixed exact-candidate weight; `no_contains` excludes the entry from the runtime substring-popularity index; `exact_rank_no_contains` combines `exact_rank` and `no_contains`; and `exact_rank_exact_only` additionally disables prefix completion (matching only when the full Pinyin is typed). A row of the `exact_rank` modes may give a sixth column, a score on the third column's scale that the traditional entry takes as its weight, where the usage of the two scripts orders a key's words differently; without it both variants take the third column's weight.
 - `manifests/vertical_layers.public.json` declares isolated domain layers and their sources, while `manifests/vertical/*.tsv` stores project-maintained domain word lists. Vertical layers add domain vocabulary without inheriting daily/chat priority weighting:
   - Fiction entities (`fiction_entities`): Novel characters, titles, and fictional terms kept separate from everyday phrases and general proper nouns.
   - Proper nouns (`proper_nouns`): Non-person titles, organizations, brands, platforms, products, and other real-world named entities.

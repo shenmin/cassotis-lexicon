@@ -581,12 +581,15 @@ def _inject_curated_daily_post_rank_exact_entries(
     entries: List[Tuple[str, str, float, str]],
     tc_pinyin_overrides: Dict[str, str] | None = None,
     char_pairs: Set[Tuple[str, str]] | None = None,
+    tc_fixed_weights: Dict[Tuple[str, str, str], int] | None = None,
 ) -> Dict[str, int]:
     """Add exact-only rows after every ranking and path-prior stage. A row's
     reading is its simplified word's; given the script pairs of the characters
     (_build_script_char_pairs), a traditional text that is another word takes
     its own from the traditional overrides, or is left out. Without them every
-    traditional text takes the row's reading (the batches' deltas)."""
+    traditional text takes the row's reading (the batches' deltas). A fixed
+    weight row's traditional text takes the row's traditional weight where it
+    has one (_parse_curated_tc_fixed_weights), else the row's weight."""
     stats = {
         "curated_daily_post_rank_exact_rows": len(entries),
         "curated_daily_post_rank_exact_sc_added": 0,
@@ -651,13 +654,16 @@ def _inject_curated_daily_post_rank_exact_entries(
                 stats["curated_daily_post_rank_exact_tc_other_word_unread"] += 1
                 continue
         tc_key = (tc_pinyin, tc_text)
+        tc_weight = exact_weight
+        if usage_score <= CURATED_DAILY_POST_RANK_FIXED_WEIGHT_USAGE_BASE:
+            tc_weight = (tc_fixed_weights or {}).get((pinyin, sc_word, tc_text), exact_weight)
         if tc_key not in tc_map:
-            tc_map[tc_key] = exact_weight
+            tc_map[tc_key] = tc_weight
             stats["curated_daily_post_rank_exact_tc_added"] += 1
         elif usage_score <= CURATED_DAILY_POST_RANK_FIXED_WEIGHT_USAGE_BASE:
-            if tc_map[tc_key] != exact_weight:
+            if tc_map[tc_key] != tc_weight:
                 stats["curated_daily_post_rank_exact_tc_forced_rank"] += 1
-            tc_map[tc_key] = exact_weight
+            tc_map[tc_key] = tc_weight
         elif usage_score <= CURATED_DAILY_POST_RANK_ZERO_WEIGHT_USAGE_MAX:
             if tc_map[tc_key] != exact_weight:
                 stats["curated_daily_post_rank_exact_tc_forced_zero"] += 1
@@ -10281,6 +10287,39 @@ def _parse_curated_exact_only_keys(
         if pinyin and tc_word and CJK_FULL_RE.fullmatch(tc_word):
             tc_keys.add((pinyin, tc_word))
     return sc_keys, tc_keys
+
+
+def _parse_curated_tc_fixed_weights(
+    payload: bytes,
+) -> Dict[Tuple[str, str, str], int]:
+    """(pinyin, simplified, traditional) -> the traditional row's weight, of the
+    fixed weight rows (exact_rank modes) that give one in an optional sixth
+    column, a usage score as the third column's: where the two variants write
+    the same key differently (饱了 first in simplified text, 飽了 in Taiwan's).
+    A row without it gives both variants its third column's weight."""
+    weights: Dict[Tuple[str, str, str], int] = {}
+    text = _decode_text(payload)
+    for raw_line in text.splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#"):
+            continue
+        parts = line.split("	")
+        if len(parts) < 6 or not parts[5].strip():
+            continue
+        if parts[4].strip().lower() not in {
+            CURATED_DAILY_EXACT_RANK_MODE,
+            CURATED_DAILY_EXACT_RANK_NO_CONTAINS_MODE,
+            CURATED_DAILY_EXACT_RANK_EXACT_ONLY_MODE,
+        }:
+            raise ValueError(f"a traditional weight needs an exact_rank mode: {line!r}")
+        pinyin = _normalize_pinyin(parts[3].strip().lower())
+        sc_word = parts[0].strip()
+        tc_word = parts[1].strip() or sc_word
+        usage_score = float(parts[5].strip())
+        if not pinyin or not (0.0 < usage_score <= 1.0):
+            raise ValueError(f"a traditional weight needs a reading and a usage in (0, 1]: {line!r}")
+        weights[(pinyin, sc_word, tc_word)] = max(1, min(1000, int(round(max(0.001, usage_score) * 1000.0))))
+    return weights
 
 
 def _parse_vertical_term_entries(
@@ -23481,6 +23520,7 @@ def main() -> int:
     curated_daily_post_rank_exact_entries: List[Tuple[str, str, float, str]] = []
     curated_exact_only_sc_keys: Set[Tuple[str, str]] = set()
     curated_exact_only_tc_keys: Set[Tuple[str, str]] = set()
+    curated_tc_fixed_weights: Dict[Tuple[str, str, str], int] = {}
     contains_popularity_excluded_sc_terms: Set[str] = set()
     contains_popularity_excluded_tc_terms: Set[str] = set()
     curated_daily_supplement_parse_stats: Dict[str, int] = {}
@@ -23632,6 +23672,9 @@ def main() -> int:
                 contains_popularity_excluded_tc_terms.update(excluded_tc)
                 curated_exact_only_sc_keys, curated_exact_only_tc_keys = (
                     _parse_curated_exact_only_keys(curated_daily_supplement_payload)
+                )
+                curated_tc_fixed_weights = _parse_curated_tc_fixed_weights(
+                    curated_daily_supplement_payload
                 )
                 (
                     curated_daily_supplement_entries,
@@ -23976,6 +24019,9 @@ def main() -> int:
             contains_popularity_excluded_tc_terms.update(excluded_tc)
             curated_exact_only_sc_keys, curated_exact_only_tc_keys = (
                 _parse_curated_exact_only_keys(curated_daily_supplement_payload)
+            )
+            curated_tc_fixed_weights = _parse_curated_tc_fixed_weights(
+                curated_daily_supplement_payload
             )
             (
                 curated_daily_supplement_entries,
@@ -27129,6 +27175,7 @@ def main() -> int:
             curated_daily_post_rank_exact_entries,
             tc_word_pinyin_overrides,
             char_variant_pairs,
+            tc_fixed_weights=curated_tc_fixed_weights,
         )
     )
     specialist_sc_keys, specialist_tc_keys = _inject_specialist_exact_entries(

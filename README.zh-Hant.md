@@ -29,12 +29,12 @@
 - 支援從公開外部詞源可重現地重建完整詞庫（`external_broad`）。
 - 維護與生成產物一致的來源標示及授權條款檔案。
 
-## 目前詞庫快照（2026-12-02 建置）
+## 目前詞庫快照（2026-12-03 建置）
 
 | 檔案 | 變體 | 詞條數 |
 |------|------|--------|
-| `data/generated/dict_clean_sc.txt` | 簡體主詞庫 | 247,666 |
-| `data/generated/dict_clean_tc.txt` | 繁體主詞庫 | 250,233 |
+| `data/generated/dict_clean_sc.txt` | 簡體主詞庫 | 248,167 |
+| `data/generated/dict_clean_tc.txt` | 繁體主詞庫 | 250,734 |
 | `data/generated/dict_unihan_sc.txt` | 簡體單字（Unihan） | 24,161 |
 | `data/generated/dict_unihan_tc.txt` | 繁體單字（Unihan） | 24,351 |
 
@@ -233,7 +233,7 @@ v1.16.0 引入了基於語料統計的補全熱門度先驗與預先建立的 To
 ## 分層策略
 - `manifests/curated_daily_phrases.tsv`：專門收錄享有日常輸入優先加權的常用口語與聊天短語。
 - `manifests/curated_daily_supplement_phrases.tsv`：收錄低頻日常補充詞條，確保完整拼音輸入時可列入候選，但不享有日常聊天短語的高優先權重。
-- 上述補充詞表可選配第五欄模式（於一般排序與路徑統計完成後生效）：`exact_zero` 產生零權重的精確比對詞條；`exact_rank` 將清單中的非負分值直接作為固定的精確候選權重；`no_contains` 使詞條不寫入執行階段的子字串熱門度索引；`exact_rank_no_contains` 同時啟用 `exact_rank` 與 `no_contains`；`exact_rank_exact_only` 在此基礎上進一步停用前綴補全（僅在輸完完整拼音時出現）。
+- 上述補充詞表可選配第五欄模式（於一般排序與路徑統計完成後生效）：`exact_zero` 產生零權重的精確比對詞條；`exact_rank` 將清單中的非負分值直接作為固定的精確候選權重；`no_contains` 使詞條不寫入執行階段的子字串熱門度索引；`exact_rank_no_contains` 同時啟用 `exact_rank` 與 `no_contains`；`exact_rank_exact_only` 在此基礎上進一步停用前綴補全（僅在輸完完整拼音時出現）。`exact_rank` 系列模式的列可另附第六欄：繁體詞條的權重（與第三欄同一刻度），用於兩岸用法使同一拼音下的詞序不同之處；未提供時簡繁體皆取第三欄的權重。
 - `manifests/vertical_layers.public.json` 宣告各獨立領域詞層的設定與詞源，`manifests/vertical/*.tsv` 存放專案維護的各領域詞表。所有領域詞層均獨立於日常聊天短語的優先加權路徑之外，避免專業詞彙與專名干擾日常輸入：
   - 小說實體層（`fiction_entities`）：收錄小說人物、作品名與設定詞彙，與日常短語及一般專名隔離。
   - 一般專名層（`proper_nouns`）：收錄頭銜、機構、品牌、平台、產品等非人名現實專有名詞。

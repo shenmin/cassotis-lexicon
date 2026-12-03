@@ -5820,7 +5820,7 @@ baolan	包攬	991
 baolan	飽覽	77
 baolancisong	包攬詞訟	396
 baole	抱了	420
-baole	飽了	294
+baole	飽了	700
 baolei	堡壘	1000
 baoleihouburukou	堡壘後部入口	972
 baoleiji	堡壘機	380
@@ -17490,7 +17490,7 @@ chengdang	承當	973
 chengdao	稱道	781
 chengdao	撐到	280
 chengde	承德	679
-chengde	撐地	10
+chengdi	撐地	10
 chengdebishushanzhuang	承德避暑山莊	332
 chengdeshang	稱得上	554
 chengdeshi	承德市	191
@@ -57657,7 +57657,7 @@ huatuozaizaowan	華佗再造丸	610
 huawai	化外	305
 huawaiyin	畫外音	74
 huawaiyin	話外音	10
-huawan	畫完	10
+huawan	畫完	600
 huawei	華為	999
 huawei	化為	480
 huaweichengbao	華威城堡	583
@@ -63254,7 +63254,7 @@ jiaoutiancheng	佳偶天成	511
 jiaowai	郊外	957
 jiaowaimai	叫外賣	280
 jiaowan	較晚	700
-jiaowan	腳腕	184
+jiaowan	腳腕	399
 jiaowang	交往	502
 jiaowangguozheng	矯枉過正	440
 jiaowangguozhi	矯枉過直	387
@@ -64439,11 +64439,11 @@ jida	擊打	490
 jida	幾大	280
 jidacheng	集大成	506
 jidadetigao	極大地提高	412
-jidadi	極大地	800
-jidadigaishan	極大地改善	800
-jidadijiangdi	極大地降低	800
-jidaditisheng	極大地提升	800
-jidadiyingxiang	極大地影響	800
+jidade	極大地	800
+jidadegaishan	極大地改善	800
+jidadejiangdi	極大地降低	800
+jidadetisheng	極大地提升	800
+jidadeyingxiang	極大地影響	800
 jidagang	吉大港	496
 jidai	亟待	755
 jidai	急待	615
@@ -97410,7 +97410,7 @@ nimu	尼姆	198
 nimuluode	尼姆羅德	538
 nimuxian	尼木縣	165
 nimuyouxi	尼姆遊戲	755
-ninai	你奶	1000
+ninai	你奶	998
 ninaige	你妳個	540
 ninaigebi	你妳個屄	593
 ninan	你男	999
@@ -115347,7 +115347,7 @@ shangure	山谷熱	500
 shangushi	山谷市	47
 shangwai	上外	198
 shangwan	上萬	389
-shangwan	賞玩	10
+shangwan	賞玩	369
 shangwang	上網	859
 shangwang	傷亡	625
 shangwangben	上網本	232
@@ -124605,7 +124605,7 @@ shuiyi	睡衣	561
 shuiyi	睡意	468
 shuiyi	水翼	1
 shuiyichuan	水翼船	440
-shuiyijue	睡一覺	10
+shuiyijiao	睡一覺	10
 shuiyiku	睡衣褲	375
 shuiyin	水銀	1000
 shuiyin	水印	1
@@ -135087,7 +135087,7 @@ tuituo	推託	759
 tuituo	推脫	212
 tuiwan	推挽	371
 tuiwan	推輓	356
-tuiwan	腿彎	10
+tuiwan	腿彎	141
 tuiwang	退網	198
 tuiwannian	腿玩年	232
 tuiwei	退位	774
@@ -158390,7 +158390,7 @@ yidazao	一大早	518
 yidazaor	一大早兒	260
 yide	易得	280
 yide	易的	280
-yide	一地	600
+yidi	一地	600
 yide	醫德	1
 yidebaode	以德報德	527
 yidebaoyuan	以德報怨	437
@@ -158412,7 +158412,7 @@ yidezhigong	一得之功	597
 yidezhijian	一得之見	597
 yidezhiyu	一得之愚	597
 yidi	一滴	13
-yidi	異地	1
+yidi	異地	601
 yidian	一點	1000
 yidian	疑點	13
 yidian	椅墊	1
@@ -250231,3 +250231,504 @@ zubao	組包	2	no_contains
 zude	租得	200	no_contains
 zude	租的	0	no_contains
 zuhao	租好	2	no_contains
+anai	俺愛	2	no_contains
+anwan	按完	2	no_contains
+aoaoye	熬熬夜	2	no_contains
+aowan	熬完	2	no_contains
+babacao	拔拔草	2	no_contains
+babaguan	把把關	2	no_contains
+babamai	把把脈	2	no_contains
+baibaifo	拜拜佛	2	no_contains
+banbanzhuan	搬搬磚	2	no_contains
+banbanzui	拌拌嘴	2	no_contains
+bangbashou	幫把手	2	no_contains
+banwan	拌完	2	no_contains
+baobaozi	包包子	200	no_contains
+baowan	包完	200	no_contains
+baowan	抱完	2	no_contains
+beibasan	備把傘	2	no_contains
+beibeike	備備課	2	no_contains
+beibeishu	背背書	2	no_contains
+beiwan	背完	600	no_contains
+bibifeng	避避風	2	no_contains
+bibishu	避避暑	2	no_contains
+bibiyan	閉閉眼	2	no_contains
+bibiyu	避避雨	2	no_contains
+bowan	播完	400	no_contains
+bubujiao	補補覺	2	no_contains
+bubuke	補補課	200	no_contains
+bubumian	補補眠	2	no_contains
+bubunao	補補腦	2	no_contains
+bubuzhuang	補補妝	2	no_contains
+cabahan	擦把汗	2	no_contains
+cabalian	擦把臉	2	no_contains
+cacalian	擦擦臉	2	no_contains
+cacashou	擦擦手	2	no_contains
+cacazui	擦擦嘴	2	no_contains
+caicaidian	踩踩點	2	no_contains
+caiwan	採完	200	no_contains
+cawan	擦完	200	no_contains
+changchangge	唱唱歌	400	no_contains
+changchangxian	嚐嚐鮮	200	no_contains
+changwan	唱完	400	no_contains
+chaochaogu	炒炒股	2	no_contains
+chaochaojia	吵吵架	2	no_contains
+chaowan	吵完	196	no_contains
+chaowan	抄完	194	no_contains
+chaowan	炒完	195	no_contains
+chawan	查完	200	no_contains
+chechedan	扯扯淡	2	no_contains
+chengbasan	撐把傘	2	no_contains
+chichifan	吃吃飯	200	no_contains
+chichigua	吃吃瓜	2	no_contains
+chichiku	吃吃苦	2	no_contains
+chichisu	吃吃素	2	no_contains
+chichiyao	吃吃藥	2	no_contains
+chongchongdian	充充電	200	no_contains
+chongchongji	充充飢	2	no_contains
+chouchouyan	抽抽菸	2	no_contains
+chuanchuanmen	串串門	2	no_contains
+chuanwan	穿完	2	no_contains
+chubali	出把力	2	no_contains
+chuchucao	除除草	2	no_contains
+chuchuchai	出出差	2	no_contains
+chuchuhan	出出汗	200	no_contains
+chuchuqi	出出氣	2	no_contains
+chuchuti	出出題	2	no_contains
+chuichuibei	捶捶背	200	no_contains
+chuichuifeng	吹吹風	400	no_contains
+chuichuiniu	吹吹牛	200	no_contains
+chuichuishui	吹吹水	2	no_contains
+dabasan	打把傘	2	no_contains
+dadagong	打打工	2	no_contains
+dadajia	打打架	2	no_contains
+dadaka	打打卡	2	no_contains
+dadapai	打打牌	200	no_contains
+dadaqi	打打氣	2	no_contains
+dadaqiu	打打球	200	no_contains
+dadaquan	打打拳	2	no_contains
+dadaza	打打雜	2	no_contains
+dadazhen	打打針	2	no_contains
+dadazi	打打字	2	no_contains
+daibadao	帶把刀	2	no_contains
+daibasan	帶把傘	2	no_contains
+daidailu	帶帶路	2	no_contains
+daiwan	戴完	2	no_contains
+dajiaai	大家愛	200	no_contains
+dangdangfeng	擋擋風	2	no_contains
+dawan	搭完	2	no_contains
+dawan	答完	400	no_contains
+dengwan	等完	2	no_contains
+dianbahuo	點把火	2	no_contains
+diandianjiao	墊墊腳	1	no_contains
+diandianjiao	踮踮腳	2	no_contains
+diandianming	點點名	2	no_contains
+diandianzan	點點贊	600	no_contains
+dianwan	點完	363	no_contains
+diaowan	釣完	2	no_contains
+diewan	疊完	2	no_contains
+dingdingzi	釘釘子	400	no_contains
+dingwan	釘完	2	no_contains
+dongdongbi	動動筆	2	no_contains
+dongdongnao	動動腦	2	no_contains
+dongdongshou	動動手	400	no_contains
+dongdongzui	動動嘴	200	no_contains
+doudoufeng	兜兜風	2	no_contains
+doudoumao	逗逗貓	229	no_contains
+doudoutui	抖抖腿	2	no_contains
+dudubao	讀讀報	2	no_contains
+dudujia	度度假	2	no_contains
+dudushu	讀讀書	200	no_contains
+duduzui	嘟嘟嘴	2	no_contains
+duiwan	對完	200	no_contains
+dunwan	燉完	2	no_contains
+duoduojiao	跺跺腳	200	no_contains
+fafacai	發發財	2	no_contains
+fafadai	發發呆	200	no_contains
+fafahan	發發汗	2	no_contains
+fafatie	發發帖	2	no_contains
+fangbahuo	放把火	2	no_contains
+fangfangfeng	放放風	2	no_contains
+fangfangjia	放放假	2	no_contains
+feide	非得	601	no_contains
+fengwan	縫完	2	no_contains
+gaiwan	蓋完	157	no_contains
+gewan	割完	200	no_contains
+gonggongshou	拱拱手	2	no_contains
+gougoushou	勾勾手	2	no_contains
+guangguangjie	逛逛街	200	no_contains
+guangwan	逛完	400	no_contains
+guawan	刮完	200	no_contains
+gubajin	鼓把勁	2	no_contains
+gugujin	鼓鼓勁	2	no_contains
+guguqi	鼓鼓氣	2	no_contains
+guguzhang	鼓鼓掌	2	no_contains
+guoguonian	過過年	2	no_contains
+guoguoyin	過過癮	200	no_contains
+guoguozhao	過過招	2	no_contains
+hanwan	焊完	2	no_contains
+hehecha	喝喝茶	400	no_contains
+hehejiu	喝喝酒	200	no_contains
+heheshui	喝喝水	2	no_contains
+henhenxin	狠狠心	200	no_contains
+hongwan	哄完	2	no_contains
+hongwan	烘完	1	no_contains
+huahuashui	劃劃水	2	no_contains
+huahuazhuang	化化妝	2	no_contains
+huanhuanqi	換換氣	2	no_contains
+huanhuanshui	換換水	2	no_contains
+huanwan	換完	200	no_contains
+huawan	花完	601	no_contains
+huihuishou	揮揮手	400	no_contains
+jiabahuo	加把火	2	no_contains
+jiabajin	加把勁	400	no_contains
+jiabali	加把力	2	no_contains
+jiabasuo	加把鎖	2	no_contains
+jiabayou	加把油	200	no_contains
+jiaduyin	加讀音	200	no_contains
+jiajiaban	加加班	2	no_contains
+jiajiacan	加加餐	2	no_contains
+jiajiayou	加加油	200	no_contains
+jiangjianghua	講講話	2	no_contains
+jiangjianghuo	降降火	2	no_contains
+jiangjiangjia	講講價	2	no_contains
+jiangjiangke	講講課	2	no_contains
+jiangjiangwen	降降溫	200	no_contains
+jiangwan	講完	600	no_contains
+jianjianfei	減減肥	2	no_contains
+jianjianmian	見見面	2	no_contains
+jianjianya	減減壓	2	no_contains
+jianwan	剪完	200	no_contains
+jianwan	建完	199	no_contains
+jianwan	煎完	2	no_contains
+jiaojiaohua	澆澆花	2	no_contains
+jiaojiaoshui	澆澆水	200	no_contains
+jiaojiaoxin	交交心	2	no_contains
+jiaowan	交完	400	no_contains
+jiaowan	教完	200	no_contains
+jiaowan	澆完	199	no_contains
+jiejiechan	解解饞	200	no_contains
+jiejiefa	解解乏	2	no_contains
+jiejiejiu	解解酒	2	no_contains
+jiejieke	解解渴	2	no_contains
+jiejiemen	解解悶	2	no_contains
+jiejieni	解解膩	2	no_contains
+jiejieqi	解解氣	2	no_contains
+jiejieya	解解壓	2	no_contains
+jingjingxin	靜靜心	2	no_contains
+jiwan	寄完	2	no_contains
+jujucan	聚聚餐	2	no_contains
+jujushou	舉舉手	2	no_contains
+juwan	聚完	2	no_contains
+juwan	鋸完	1	no_contains
+kaikaiche	開開車	2	no_contains
+kaikaichuang	開開窗	2	no_contains
+kaikaihun	開開葷	2	no_contains
+kaikaimen	開開門	2	no_contains
+kaikaiwei	開開胃	2	no_contains
+kaikaiyan	開開眼	2	no_contains
+kaiwan	開完	0	no_contains
+kangwan	扛完	2	no_contains
+kankanbao	看看報	2	no_contains
+kankanbing	看看病	2	no_contains
+kankanfang	看看房	2	no_contains
+kankanhua	看看花	2	no_contains
+kankanjia	砍砍價	2	no_contains
+kankanqiu	看看球	2	no_contains
+kankanshu	看看書	600	no_contains
+kankanxi	看看戲	2	no_contains
+kankanya	看看牙	2	no_contains
+kaokaohuo	烤烤火	2	no_contains
+kaowan	烤完	11	no_contains
+kuwan	哭完	200	no_contains
+lalapiao	拉拉票	2	no_contains
+lalashou	拉拉手	2	no_contains
+laolaoke	嘮嘮嗑	200	no_contains
+lawan	拉完	200	no_contains
+liangliangxiang	亮亮相	2	no_contains
+lianlianqin	練練琴	2	no_contains
+lianlianquan	練練拳	2	no_contains
+lianlianshou	練練手	400	no_contains
+lianlianzi	練練字	200	no_contains
+lianwan	練完	400	no_contains
+lilifa	理理髮	2	no_contains
+linlinyu	淋淋雨	2	no_contains
+liuliugou	遛遛狗	2	no_contains
+liuliuwan	遛遛彎	2	no_contains
+liwan	理完	174	no_contains
+louloulian	露露臉	2	no_contains
+louwan	摟完	2	no_contains
+luwan	錄完	200	no_contains
+maibadao	買把刀	2	no_contains
+maibasan	買把傘	2	no_contains
+maimaicai	買買菜	2	no_contains
+maimaimeng	賣賣萌	2	no_contains
+mamaren	罵罵人	2	no_contains
+mamazi	碼碼字	2	no_contains
+mawan	罵完	200	no_contains
+miemiehuo	滅滅火	2	no_contains
+minminzui	抿抿嘴	2	no_contains
+mobahan	抹把汗	2	no_contains
+mobalei	抹把淚	2	no_contains
+mobalian	抹把臉	2	no_contains
+momodi	摸摸底	2	no_contains
+momolian	摸摸臉	2	no_contains
+momoshou	摸摸手	2	no_contains
+momotou	摸摸頭	200	no_contains
+momoya	磨磨牙	2	no_contains
+momoyu	摸摸魚	2	no_contains
+mowan	抹完	200	no_contains
+mowan	磨完	199	no_contains
+nabadao	拿把刀	2	no_contains
+nabaqiang	拿把槍	2	no_contains
+nabasan	拿把傘	2	no_contains
+naonaotou	撓撓頭	200	no_contains
+naowan	鬧完	2	no_contains
+niai	你愛	749	no_contains
+niannianfo	念念佛	2	no_contains
+niannianjing	念念經	2	no_contains
+nianwan	唸完	400	no_contains
+niebahan	捏把汗	200	no_contains
+niewan	捏完	2	no_contains
+nimenai	你們愛	200	no_contains
+ninai	您愛	999	no_contains
+niuniuyao	扭扭腰	2	no_contains
+nubali	努把力	200	no_contains
+nunuli	努努力	400	no_contains
+nunuzui	努努嘴	2	no_contains
+paipaibei	拍拍背	2	no_contains
+paipaidu	排排毒	2	no_contains
+paipaidui	排排隊	200	no_contains
+paipaishou	拍拍手	200	no_contains
+paipaizhao	拍拍照	200	no_contains
+paopaobu	跑跑步	400	no_contains
+paopaocha	泡泡茶	2	no_contains
+paopaojiao	泡泡腳	200	no_contains
+paopaotui	跑跑腿	200	no_contains
+paopaozao	泡泡澡	2	no_contains
+paowan	泡完	200	no_contains
+papashan	爬爬山	200	no_contains
+pawan	爬完	200	no_contains
+pengpengchang	捧捧場	2	no_contains
+pengpengtou	碰碰頭	2	no_contains
+piepiezui	撇撇嘴	200	no_contains
+pingpingli	評評理	200	no_contains
+pingwan	評完	2	no_contains
+pinpintu	拼拼圖	2	no_contains
+pinwan	拼完	2	no_contains
+piwan	批完	2	no_contains
+puwan	鋪完	200	no_contains
+qianqianshou	牽牽手	2	no_contains
+qianwan	簽完	400	no_contains
+qiaoqiaomen	敲敲門	2	no_contains
+qiaowan	敲完	2	no_contains
+qiewan	切完	200	no_contains
+qiqiche	騎騎車	2	no_contains
+qiqima	騎騎馬	2	no_contains
+qiuqiuqing	求求情	2	no_contains
+qiwan	騎完	2	no_contains
+quanwan	勸完	2	no_contains
+ququjing	取取經	200	no_contains
+ququnuan	取取暖	2	no_contains
+rereshen	熱熱身	2	no_contains
+rouroujian	揉揉肩	2	no_contains
+rouroulian	揉揉臉	2	no_contains
+rouwan	揉完	2	no_contains
+sabayan	撒把鹽	2	no_contains
+sansanxin	散散心	400	no_contains
+sanzhexian	三者險	400	no_contains
+saosaomang	掃掃盲	2	no_contains
+saowan	掃完	400	no_contains
+sasajiao	撒撒嬌	200	no_contains
+sasaqi	撒撒氣	2	no_contains
+sasaye	撒撒野	2	no_contains
+shaiwan	曬完	2	no_contains
+shangshangban	上上班	2	no_contains
+shangshanghua	賞賞花	2	no_contains
+shangshangke	上上課	200	no_contains
+shangshangwang	上上網	200	no_contains
+shangshangyue	賞賞月	2	no_contains
+shangwan	上完	370	no_contains
+shanshanfeng	扇扇風	2	no_contains
+shanshanzi	扇扇子	200	no_contains
+shanwan	刪完	2	no_contains
+shaoshaoxiang	燒燒香	2	no_contains
+shaowan	燒完	400	no_contains
+shashadu	殺殺毒	2	no_contains
+shashajun	殺殺菌	2	no_contains
+sheiai	誰愛	200	no_contains
+shenbashou	伸把手	2	no_contains
+shenshenshou	伸伸手	2	no_contains
+shenwan	審完	200	no_contains
+shibajin	使把勁	200	no_contains
+shishijin	使使勁	200	no_contains
+shishishou	試試手	2	no_contains
+shishishui	試試水	200	no_contains
+shiwan	試完	2	no_contains
+shoushouxin	收收心	200	no_contains
+shouwan	收完	399	no_contains
+shuaishuaishou	甩甩手	2	no_contains
+shuaishuaitou	甩甩頭	2	no_contains
+shuashuaju	刷刷劇	2	no_contains
+shuashuaping	刷刷屏	2	no_contains
+shuashuati	刷刷題	200	no_contains
+shuashuaya	刷刷牙	2	no_contains
+shuiai	誰愛	200	no_contains
+shuishuijiao	睡睡覺	2	no_contains
+shuiwan	睡完	2	no_contains
+shuoshuohua	說說話	400	no_contains
+shuoshuoqing	說說情	2	no_contains
+shushukou	漱漱口	200	no_contains
+shushutou	梳梳頭	200	no_contains
+shuwan	數完	199	no_contains
+shuwan	漱完	2	no_contains
+shuwan	輸完	200	no_contains
+songsongli	送送禮	2	no_contains
+songsongtu	鬆鬆土	2	no_contains
+songwan	送完	400	no_contains
+suansuanming	算算命	2	no_contains
+suansuanzhang	算算賬	2	no_contains
+suanwan	算完	200	no_contains
+susuku	訴訴苦	2	no_contains
+taai	他愛	600	no_contains
+taai	她愛	400	no_contains
+taai	它愛	279	no_contains
+taitaijiao	抬抬腳	2	no_contains
+taitaishou	抬抬手	2	no_contains
+taitaitou	抬抬頭	2	no_contains
+taitaitui	抬抬腿	2	no_contains
+taiwan	抬完	2	no_contains
+tamenai	他們愛	200	no_contains
+tamenai	她們愛	2	no_contains
+tamenai	它們愛	1	no_contains
+tantanfeng	探探風	2	no_contains
+tantanlu	探探路	2	no_contains
+tantanqi	嘆嘆氣	2	no_contains
+tantanqin	彈彈琴	2	no_contains
+tantantian	談談天	2	no_contains
+tantanxin	談談心	400	no_contains
+tataqing	踏踏青	2	no_contains
+tianbachai	添把柴	2	no_contains
+tianbahuo	添把火	2	no_contains
+tiaotiaomei	挑挑眉	2	no_contains
+tiaotiaoqing	調調情	2	no_contains
+tiaotiaosheng	跳跳繩	200	no_contains
+tiaotiaowu	跳跳舞	200	no_contains
+tiaowan	挑完	2	no_contains
+tiaowan	跳完	200	no_contains
+tiewan	貼完	400	no_contains
+tingtingke	聽聽課	200	no_contains
+tingtingshou	停停手	2	no_contains
+titiqiu	踢踢球	2	no_contains
+titishen	提提神	200	no_contains
+tititui	踢踢腿	2	no_contains
+tiwan	提完	2	no_contains
+tongtongfeng	通通風	2	no_contains
+tongtongqi	通通氣	2	no_contains
+toutoufeng	透透風	2	no_contains
+tuiwan	推完	2	no_contains
+tuowan	拖完	200	no_contains
+tuowan	脫完	2	no_contains
+tutucao	吐吐槽	2	no_contains
+tuwan	塗完	400	no_contains
+wanwanshui	玩玩水	2	no_contains
+wanwanyao	彎彎腰	200	no_contains
+weiwan	喂完	200	no_contains
+wenwan	問完	200	no_contains
+wenwenlu	問問路	2	no_contains
+womenai	我們愛	600	no_contains
+wowoshou	握握手	200	no_contains
+xiaowan	削完	1	no_contains
+xiaowan	笑完	2	no_contains
+xiaoxiaodu	消消毒	2	no_contains
+xiaoxiaoqi	消消氣	200	no_contains
+xiaoxiaoshi	消消食	2	no_contains
+xiaoxiaoshu	消消暑	41	no_contains
+xiaxiaqi	下下棋	200	no_contains
+xiaxiaren	嚇嚇人	2	no_contains
+xibalian	洗把臉	200	no_contains
+xiewan	卸完	200	no_contains
+xiexiege	寫寫歌	2	no_contains
+xiexiejiao	歇歇腳	400	no_contains
+xiexieshi	寫寫詩	2	no_contains
+xiexiexin	寫寫信	2	no_contains
+xiexiezi	寫寫字	200	no_contains
+xingxingjiu	醒醒酒	2	no_contains
+xingxingnao	醒醒腦	2	no_contains
+xiuwan	繡完	2	no_contains
+xiuxiutu	修修圖	2	no_contains
+xixicai	洗洗菜	2	no_contains
+xixilian	洗洗臉	2	no_contains
+xixinao	洗洗腦	2	no_contains
+xixishou	洗洗手	200	no_contains
+xixitou	洗洗頭	2	no_contains
+xixiwan	洗洗碗	2	no_contains
+xixizao	洗洗澡	400	no_contains
+xuanwan	選完	200	no_contains
+yangyanghua	養養花	2	no_contains
+yangyangji	養養雞	2	no_contains
+yangyangshen	養養神	2	no_contains
+yangyangsheng	養養生	2	no_contains
+yangyangyan	養養眼	2	no_contains
+yangyangyu	養養魚	2	no_contains
+yanwan	演完	400	no_contains
+yanyanhuo	驗驗貨	2	no_contains
+yaoyaoshou	搖搖手	2	no_contains
+yayajing	壓壓驚	200	no_contains
+yayatui	壓壓腿	2	no_contains
+yinwan	印完	2	no_contains
+yousifu	優思弗	520
+youwan	游完	400	no_contains
+youyouyong	遊游泳	2	no_contains
+yuanlu	遠路	400	no_contains
+yunwan	運完	200	no_contains
+zaijiabajin	再加把勁	200	no_contains
+zaijiabayou	再加把油	2	no_contains
+zainubali	再努把力	2	no_contains
+zainunuli	再努努力	2	no_contains
+zaiwan	栽完	2	no_contains
+zanai	咱愛	2	no_contains
+zanmenai	咱們愛	2	no_contains
+zanzanqian	攢攢錢	2	no_contains
+zazazui	咂咂嘴	2	no_contains
+zenmezhe	怎麼著	716	no_contains
+zhaiwan	摘完	200	no_contains
+zhangle	長了	600	no_contains
+zhangzhangzui	張張嘴	2	no_contains
+zhanwan	粘完	2	no_contains
+zhanzhanguang	沾沾光	2	no_contains
+zhaozhaoshou	招招手	200	no_contains
+zhaozhaoxiang	照照相	2	no_contains
+zhawan	炸完	2	no_contains
+zhazhayan	眨眨眼	200	no_contains
+zhengwan	整完	2	no_contains
+zhengwan	蒸完	1	no_contains
+zhiwan	織完	2	no_contains
+zhizhibing	治治病	200	no_contains
+zhizhizhao	支支招	200	no_contains
+zhongwan	種完	200	no_contains
+zhongzhongcai	種種菜	2	no_contains
+zhongzhongcao	種種草	2	no_contains
+zhongzhonghua	種種花	2	no_contains
+zhongzhongshu	種種樹	2	no_contains
+zhongzhongtian	種種田	2	no_contains
+zhouzhoumei	皺皺眉	2	no_contains
+zhuabatu	抓把土	2	no_contains
+zhuabayan	抓把鹽	2	no_contains
+zhuangzhuangdan	壯壯膽	2	no_contains
+zhuanzhuanqian	賺賺錢	2	no_contains
+zhuanzhuanyun	轉轉運	2	no_contains
+zhubali	助把力	2	no_contains
+zhuizhuiju	追追劇	2	no_contains
+zhuizhuixing	追追星	2	no_contains
+zhuwan	住完	2	no_contains
+zhuwan	煮完	296	no_contains
+zouzoulu	走走路	200	no_contains
+zouzouxin	走走心	2	no_contains
+zuozuocai	做做菜	2	no_contains
+zuozuocao	做做操	2	no_contains
+zuozuofan	做做飯	200	no_contains
+zuozuomeng	做做夢	2	no_contains
+zuozuoshi	做做事	2	no_contains
+zuozuoti	做做題	200	no_contains
+zuwan	租完	2	no_contains

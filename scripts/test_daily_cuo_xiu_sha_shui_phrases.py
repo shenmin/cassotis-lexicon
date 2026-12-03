@@ -33,7 +33,8 @@ FORCED = (("yuanchang", "圆场", "圓場", 50),)
 
 
 def block(header):
-    """(pinyin, simplified, traditional, weight, mode) rows under a header."""
+    """(pinyin, simplified, traditional, weight, mode) rows under a header; a row's
+    traditional weight (an optional sixth column) is not among them."""
     rows = []
     inside = False
     for line in MANIFEST.read_text(encoding="utf-8").splitlines():
@@ -43,7 +44,7 @@ def block(header):
         if inside:
             if not line or line.startswith("#"):
                 break
-            sc, tc, usage, pinyin, mode = line.split("\t")
+            sc, tc, usage, pinyin, mode = line.split("\t")[:5]
             rows.append((pinyin, sc, tc, int(round(float(usage) * 1000)), mode))
     return rows
 
