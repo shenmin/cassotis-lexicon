@@ -106068,7 +106068,7 @@ nicaiwojian	nicaiwojiansinipa	你裁我剪斯尼帕	632	93	0	0	1	0	109	1	0	0
 nicaiwojiansi	nicaiwojiansinipa	你裁我剪斯尼帕	632	93	0	0	1	0	109	1	0	0
 nicaiwojiansini	nicaiwojiansinipa	你裁我剪斯尼帕	632	93	0	0	1	0	109	1	0	0
 nichang	nichangchang	你嘗嘗	800	199	0	0	1	0	0	0	0	0
-nichang	nichangwohe	你唱我和	617	177	40	0	1	0	92	1	0	2
+nichang	nichangwohe	你唱我和	617	177	40	0	1	0	92	1	1	1
 nichangwo	nichangwohe	你唱我和	617	177	40	0	1	0	92	1	0	0
 nichu	nichuchongjuzhilei	擬除蟲菊酯類	680	1	0	0	1	0	247	3	0	0
 nichuchong	nichuchongjuzhilei	擬除蟲菊酯類	680	1	0	0	1	0	247	3	0	0
@@ -106237,8 +106237,8 @@ nieyiba	nieyibalenghan	捏一把冷汗	289	80	0	0	0	0	0	0	0	1
 nieyibaleng	nieyibalenghan	捏一把冷汗	289	80	0	0	0	0	0	0	0	0
 nieyong	nieyongzhen	聶永真	776	214	0	292	1	0	0	0	0	0
 niezhe	niezhejiao	躡著腳	353	137	40	0	1	0	0	0	0	0
-nifa	nifawoxiao	你法我笑	597	197	0	0	1	0	0	0	0	0
-nifa	nifawo	你法我	556	181	0	0	1	0	0	0	0	1
+nifa	nifawoxiao	你法我笑	597	197	0	0	1	0	0	0	1	0
+nifa	nifawo	你法我	556	181	0	0	1	0	0	0	1	1
 nifan	nifanxinli	逆反心理	461	195	171	0	1	0	0	0	1	0
 nifan	nifanying	逆反應	379	137	40	0	1	0	0	0	1	1
 nifang	nifangxiang	逆方向	640	223	0	0	1	0	0	0	0	0
@@ -106721,7 +106721,7 @@ nisheng	nishengzhang	逆生長	232	80	0	0	0	0	0	0	0	3
 nishengchang	nishengchangfa	擬聲唱法	260	80	0	0	0	0	0	0	0	0
 nishi	nishibushi	你是不是	1018	542	0	0	4	0	0	0	1	0
 nishi	nishishui	你是誰	800	199	0	0	1	0	0	0	1	1
-nishi	nishishi	你試試	800	199	0	0	1	0	0	0	0	2
+nishi	nishishi	你試試	800	199	0	0	1	0	0	0	1	2
 nishi	nishiwoderongyao	你是我的榮耀	559	212	0	292	1	0	0	0	1	3
 nishi	nishiliu	泥石流	513	186	287	0	2	0	154	3	0	4
 nishi	nishiti	尼氏體	464	97	0	0	2	0	154	3	0	5
@@ -106730,7 +106730,7 @@ nishibu	nishibushi	你是不是	1018	542	0	0	4	0	0	0	0	0
 nishiwo	nishiwoderongyao	你是我的榮耀	559	212	0	292	1	0	0	0	0	0
 nishiwode	nishiwoderongyao	你是我的榮耀	559	212	0	292	1	0	0	0	0	0
 nishiwoderong	nishiwoderongyao	你是我的榮耀	559	212	0	292	1	0	0	0	0	0
-nishui	nishuile	你睡了	1000	540	0	0	4	0	0	0	0	0
+nishui	nishuile	你睡了	1000	540	0	0	4	0	0	0	1	0
 nishui	nishuihan	逆水寒	460	62	0	0	1	0	109	1	1	1
 nishui	nishuixingzhou	逆水行舟	442	229	127	0	1	0	85	1	1	2
 nishui	nishuijiang	泥水匠	434	176	127	0	1	0	0	0	1	3
@@ -106751,7 +106751,7 @@ nisuoqiwangde	nisuoqiwangdeyongyuan	你所期望的永遠	632	93	0	0	1	0	109	1	0
 nisuoqiwangdeyong	nisuoqiwangdeyongyuan	你所期望的永遠	632	93	0	0	1	0	109	1	0	0
 nitan	nitanxian	泥炭蘚	228	1	0	0	1	0	247	3	1	0
 nite	nitezu	尼特族	232	80	0	0	0	0	0	0	1	0
-nitui	nituiwola	你推我拉	538	77	0	0	1	0	109	1	0	0
+nitui	nituiwola	你推我拉	538	77	0	0	1	0	109	1	1	0
 nitui	nituizi	泥腿子	429	172	117	0	1	0	0	0	1	1
 nituiwo	nituiwola	你推我拉	538	77	0	0	1	0	109	1	0	0
 nituo	nituona	尼陀那	640	223	0	0	1	0	0	0	0	0
@@ -107162,7 +107162,7 @@ nizhuanwu	nizhuanwuzhuliang	泥磚屋主樑	973	175	0	0	1	0	89	1	0	0
 nizhuanwu	nizhuanwuzhuliang	泥磚屋主梁	403	80	0	0	0	0	0	0	0	1
 nizhuanwuzhu	nizhuanwuzhuliang	泥磚屋主樑	973	175	0	0	1	0	89	1	0	0
 nizhuanwuzhu	nizhuanwuzhuliang	泥磚屋主梁	403	80	0	0	0	0	0	0	0	1
-nizhui	nizhuiwogan	你追我趕	436	228	113	0	1	0	84	1	0	0
+nizhui	nizhuiwogan	你追我趕	436	228	113	0	1	0	84	1	1	0
 nizhuiwo	nizhuiwogan	你追我趕	436	228	113	0	1	0	84	1	0	0
 nizi	nizifen	膩子粉	620	248	0	0	1	0	68	1	1	0
 nizi	niziji	你自己	640	223	0	0	1	0	0	0	0	1
@@ -135676,8 +135676,8 @@ shuihuquan	shuihuquanzhuan	水滸全傳	218	80	0	0	0	0	0	0	0	0
 shuihuyan	shuihuyanwu	水滸演武	538	77	0	0	1	0	109	1	0	0
 shuijian	shuijianbao	水煎包	490	131	28	0	1	0	0	0	0	1
 shuijiao	shuijiaoni	誰叫你	1000	540	0	0	4	0	0	0	1	0
-shuijiao	shuijiaoni	誰教你	1000	540	0	0	4	0	0	0	0	1
-shuijiao	shuijiaosuoni	誰教唆你	1000	540	0	0	4	0	0	0	0	2
+shuijiao	shuijiaoni	誰教你	1000	540	0	0	4	0	0	0	1	1
+shuijiao	shuijiaosuoni	誰教唆你	1000	540	0	0	4	0	0	0	1	2
 shuijiaosuo	shuijiaosuoni	誰教唆你	1000	540	0	0	4	0	0	0	0	0
 shuijie	shuijiemei	水解酶	716	267	40	0	4	0	61	3	1	0
 shuijie	shuijiezuoyong	水解作用	570	114	40	0	2	0	154	3	1	2
@@ -142914,8 +142914,8 @@ tashikuergantajikezi	tashikuergantajikezizhixian	塔什庫爾干塔吉克自治�
 tashikuergantajikezizhi	tashikuergantajikezizhixian	塔什庫爾干塔吉克自治縣	383	144	85	0	1	0	0	0	0	0
 tashikuerganzi	tashikuerganzizhixian	塔什庫爾干自治縣	378	80	0	0	0	0	0	0	0	0
 tashikuerganzizhi	tashikuerganzizhixian	塔什庫爾干自治縣	378	80	0	0	0	0	0	0	0	0
-tashui	tashuile	他睡了	800	536	0	0	4	0	0	0	0	0
-tashui	tashuile	她睡了	800	536	0	0	4	0	0	0	0	1
+tashui	tashuile	他睡了	800	536	0	0	4	0	0	0	1	0
+tashui	tashuile	她睡了	800	536	0	0	4	0	0	0	1	1
 tashuo	tashuode	他說的	800	199	0	0	1	0	0	0	1	0
 tashuo	tashuode	她說的	800	199	0	0	1	0	0	0	1	1
 tasi	tasiganzhushi	塔司乾柱式	981	182	0	0	1	0	87	1	0	0
@@ -142972,7 +142972,7 @@ tatelansikalumenni	tatelansikalumennika	塔特蘭斯卡魯門尼卡	681	80	0	0	0
 tatelin	tatelinzhuyi	塔特林主義	760	182	0	0	1	0	87	1	0	0
 tatelinzhu	tatelinzhuyi	塔特林主義	760	182	0	0	1	0	87	1	0	0
 tatian	tatiande	塌天的	640	223	0	0	1	0	0	0	0	0
-tating	tatingleiyaowu	他汀類藥物	837	102	0	0	2	0	154	3	0	0
+tating	tatingleiyaowu	他汀類藥物	837	102	0	0	2	0	154	3	1	0
 tatinglei	tatingleiyaowu	他汀類藥物	837	102	0	0	2	0	154	3	0	0
 tatingleiyao	tatingleiyaowu	他汀類藥物	837	102	0	0	2	0	154	3	0	0
 tawa	tawapian	踏瓦片	626	278	0	0	3	0	27	1	0	0
@@ -152334,7 +152334,7 @@ wenzuodiaoyu	wenzuodiaoyutai	穩坐釣魚台	393	80	0	0	0	0	0	0	0	1
 wenzuodiaoyu	wenzuodiaoyuchuan	穩坐釣魚船	392	80	0	0	0	0	0	0	0	2
 woai	woaini	我愛你	620	80	0	0	0	0	0	0	1	0
 woan	woanpai	我安排	800	528	0	0	4	0	0	0	0	0
-wobang	wobangni	我幫你	1018	542	0	0	4	0	0	0	0	0
+wobang	wobangni	我幫你	1018	542	0	0	4	0	0	0	1	0
 wobi	wobixu	我必須	800	199	0	0	1	0	0	0	1	0
 wobu	wobuhui	我不會	1018	542	0	0	4	0	0	0	0	0
 wobu	wobufandui	我不反對	1018	542	0	0	4	0	0	0	0	1
@@ -152352,7 +152352,7 @@ wobuxin	wobuxinjiao	我不信教	597	197	0	0	1	0	0	0	1	0
 wobuzan	wobuzancheng	我不贊成	1018	542	0	0	4	0	0	0	0	0
 wobuzhao	wobuzhaoji	我不著急	1000	540	0	0	4	0	0	0	0	0
 wobuzhi	wobuzhidao	我不知道	800	538	0	0	4	0	0	0	0	0
-wocai	wocainihuisi	我猜你會死	613	93	0	0	1	0	109	1	0	0
+wocai	wocainihuisi	我猜你會死	613	93	0	0	1	0	109	1	1	0
 wocaini	wocainihuisi	我猜你會死	613	93	0	0	1	0	109	1	0	0
 wocainihui	wocainihuisi	我猜你會死	613	93	0	0	1	0	109	1	0	0
 wochang	wochangchang	我常常	800	532	0	0	4	0	0	0	0	0
@@ -152367,7 +152367,7 @@ woda	wodafenggongsi	沃達豐公司	305	80	0	0	0	0	0	0	0	0
 woda	wodafeng	沃達豐	262	170	156	0	1	0	0	0	0	1
 wodafeng	wodafenggongsi	沃達豐公司	305	80	0	0	0	0	0	0	1	0
 wodafenggong	wodafenggongsi	沃達豐公司	305	80	0	0	0	0	0	0	0	0
-wodai	wodaidong	我帶動	800	199	0	0	1	0	0	0	0	0
+wodai	wodaidong	我帶動	800	199	0	0	1	0	0	0	1	0
 wodang	wodangran	我當然	1000	540	0	0	4	0	0	0	0	0
 wodao	wodaoshi	我倒是	620	80	0	0	0	0	0	0	1	0
 wode	woderen	我的人	1000	540	0	0	4	0	0	0	1	0
@@ -152555,8 +152555,8 @@ wofu	wofuyi	我附議	1018	542	0	0	4	0	0	0	0	0
 wogan	wogande	我幹的	800	199	0	0	1	0	0	0	1	0
 wogan	woganjue	我感覺	800	199	0	0	1	0	0	0	0	1
 wogan	woganfu	蝸杆副	238	80	0	0	0	0	0	0	0	2
-wogei	wogeita	我給他	800	199	0	0	1	0	0	0	0	0
-wogei	wogeita	我給她	800	199	0	0	1	0	0	0	0	1
+wogei	wogeita	我給他	800	199	0	0	1	0	0	0	1	0
+wogei	wogeita	我給她	800	199	0	0	1	0	0	0	1	1
 wogen	wogennishuo	我跟你說	800	199	0	0	1	0	0	0	1	0
 wogenni	wogennishuo	我跟你說	800	199	0	0	1	0	0	0	0	0
 wogou	wogoufengbi	窩溝封閉	570	102	0	0	2	0	154	3	0	1
@@ -152748,7 +152748,7 @@ womingyou	womingyouwobuyoutian	我命由我不由天	1054	546	0	0	4	0	0	0	0	0
 womingyouwo	womingyouwobuyoutian	我命由我不由天	1054	546	0	0	4	0	0	0	0	0
 womingyouwobu	womingyouwobuyoutian	我命由我不由天	1054	546	0	0	4	0	0	0	0	0
 womingyouwobuyou	womingyouwobuyoutian	我命由我不由天	1054	546	0	0	4	0	0	0	0	0
-womo	womomo	我摸摸	800	530	0	0	4	0	0	0	0	0
+womo	womomo	我摸摸	800	530	0	0	4	0	0	0	1	0
 wonang	wonangfei	窩囊廢	435	186	149	0	1	0	0	0	1	0
 wonang	wonangqi	窩囊氣	428	175	124	0	1	0	0	0	1	1
 wonei	woneixindezaogaoniantou	我內心的糟糕念頭	597	210	0	292	1	0	0	0	0	0
@@ -152783,11 +152783,11 @@ woren	worenwei	我認為	1018	542	0	0	4	0	0	0	1	0
 woren	worensixiang	我人四相	597	197	0	0	1	0	0	0	1	1
 woren	worensi	我人四	556	181	0	0	1	0	0	0	1	2
 worensi	worensixiang	我人四相	597	197	0	0	1	0	0	0	1	0
-woshi	woshiguole	我試過了	1018	542	0	0	4	0	0	0	0	0
-woshi	woshile	我試了	1000	540	0	0	4	0	0	0	0	1
-woshi	woshiguo	我試過	1000	540	0	0	4	0	0	0	0	2
+woshi	woshiguole	我試過了	1018	542	0	0	4	0	0	0	1	0
+woshi	woshile	我試了	1000	540	0	0	4	0	0	0	1	1
+woshi	woshiguo	我試過	1000	540	0	0	4	0	0	0	1	2
 woshi	woshishui	我是誰	800	199	0	0	1	0	0	0	1	3
-woshi	woshishi	我試試	800	199	0	0	1	0	0	0	0	4
+woshi	woshishi	我試試	800	199	0	0	1	0	0	0	1	4
 woshi	woshimianbao	我是麵包	701	77	0	0	1	0	109	1	1	5
 woshi	woshishaonvmanhuajia	我是少女漫畫家	632	93	0	0	1	0	109	1	1	6
 woshi	woshihangkongguanzhiguan	我是航空管制官	632	93	0	0	1	0	109	1	1	7
@@ -152807,7 +152807,7 @@ woshou	woshouxinhao	握手信號	700	278	0	0	3	0	27	1	1	1
 woshou	woshouyanhuan	握手言歡	634	179	0	0	1	0	88	1	1	2
 woshouxin	woshouxinhao	握手信號	700	278	0	0	3	0	27	1	0	0
 woshouyan	woshouyanhuan	握手言歡	634	179	0	0	1	0	88	1	0	0
-woshui	woshuile	我睡了	1018	542	0	0	4	0	0	0	0	0
+woshui	woshuile	我睡了	1018	542	0	0	4	0	0	0	1	0
 woshuo	woshuode	我說的	1018	542	0	0	4	0	0	0	1	0
 woshuo	woshuocuole	我說錯了	1018	542	0	0	4	0	0	0	1	1
 woshuocuo	woshuocuole	我說錯了	1018	542	0	0	4	0	0	0	0	0
@@ -152829,10 +152829,10 @@ woti	wotiyi	我提議	1018	542	0	0	4	0	0	0	1	0
 wotian	wotianyinshui	我田引水	597	197	0	0	1	0	0	0	0	0
 wotian	wotianyin	我田引	556	181	0	0	1	0	0	0	0	1
 wotianyin	wotianyinshui	我田引水	597	197	0	0	1	0	0	0	1	0
-woting	wotingting	我聽聽	800	199	0	0	1	0	0	0	0	0
+woting	wotingting	我聽聽	800	199	0	0	1	0	0	0	1	0
 wotong	wotongyi	我同意	1018	542	0	0	4	0	0	0	0	0
-wotui	wotuidong	我推動	800	199	0	0	1	0	0	0	0	0
-wotui	wotuidehaizidonghua	我推的孩子動畫	744	278	0	0	3	0	27	1	0	1
+wotui	wotuidong	我推動	800	199	0	0	1	0	0	0	1	0
+wotui	wotuidehaizidonghua	我推的孩子動畫	744	278	0	0	3	0	27	1	1	1
 wotuide	wotuidehaizidonghua	我推的孩子動畫	744	278	0	0	3	0	27	1	0	0
 wotuidehai	wotuidehaizidonghua	我推的孩子動畫	744	278	0	0	3	0	27	1	0	0
 wotuidehaizi	wotuidehaizidonghua	我推的孩子動畫	744	278	0	0	3	0	27	1	0	0
@@ -217611,7 +217611,7 @@ shuijian	shuijiantingzhoushang	誰見汀洲上	300	80	0	0	0	0	0	0	0	2
 shuijianting	shuijiantingzhoushang	誰見汀洲上	300	80	0	0	0	0	0	0	0	0
 shuijiantingzhou	shuijiantingzhoushang	誰見汀洲上	300	80	0	0	0	0	0	0	0	0
 shuijiao	shuijiaodongchuangriyihong	睡覺東窗日已紅	300	80	0	0	0	0	0	0	1	3
-shuijiao	shuijiaosuisuihonglianye	誰教歲歲紅蓮夜	300	80	0	0	0	0	0	0	0	4
+shuijiao	shuijiaosuisuihonglianye	誰教歲歲紅蓮夜	300	80	0	0	0	0	0	0	1	4
 shuijiaodong	shuijiaodongchuangriyihong	睡覺東窗日已紅	300	80	0	0	0	0	0	0	0	0
 shuijiaodongchuang	shuijiaodongchuangriyihong	睡覺東窗日已紅	300	80	0	0	0	0	0	0	0	0
 shuijiaodongchuangri	shuijiaodongchuangriyihong	睡覺東窗日已紅	300	80	0	0	0	0	0	0	0	0
@@ -217692,7 +217692,7 @@ shuinengjiang	shuinengjiangqigu	誰能將旗鼓	300	80	0	0	0	0	0	0	0	0
 shuinengjiangqi	shuinengjiangqigu	誰能將旗鼓	300	80	0	0	0	0	0	0	0	0
 shuinengjue	shuinengjuerenming	誰能絕人命	360	80	0	0	0	0	0	0	0	0
 shuinengjueren	shuinengjuerenming	誰能絕人命	360	80	0	0	0	0	0	0	0	0
-shuinian	shuinianbeiloushang	誰念北樓上	300	80	0	0	0	0	0	0	0	0
+shuinian	shuinianbeiloushang	誰念北樓上	300	80	0	0	0	0	0	0	1	0
 shuinianbei	shuinianbeiloushang	誰念北樓上	300	80	0	0	0	0	0	0	0	0
 shuinianbeilou	shuinianbeiloushang	誰念北樓上	300	80	0	0	0	0	0	0	0	0
 shuinong	shuinonggengkuqifengjin	睡濃更苦悽風緊	300	80	0	0	0	0	0	0	0	0
@@ -225136,8 +225136,8 @@ yuanjiaoqing	yuanjiaoqingdichangweizhu	願教青帝常為主	300	80	0	0	0	0	0	0	
 yuanjiaoqingdi	yuanjiaoqingdichangweizhu	願教青帝常為主	300	80	0	0	0	0	0	0	0	0
 yuanjiaoqingdichang	yuanjiaoqingdichangweizhu	願教青帝常為主	300	80	0	0	0	0	0	0	0	0
 yuanjiaoqingdichangwei	yuanjiaoqingdichangweizhu	願教青帝常為主	300	80	0	0	0	0	0	0	0	0
-yuanjie	yuanjiebiankouruxuanhe	願借辨口如懸河	360	80	0	0	0	0	0	0	0	0
-yuanjie	yuanjieluaoyoutaiqing	願接盧敖遊太清	360	80	0	0	0	0	0	0	0	1
+yuanjie	yuanjiebiankouruxuanhe	願借辨口如懸河	360	80	0	0	0	0	0	0	0	1
+yuanjie	yuanjieluaoyoutaiqing	願接盧敖遊太清	360	80	0	0	0	0	0	0	1	0
 yuanjiebian	yuanjiebiankouruxuanhe	願借辨口如懸河	360	80	0	0	0	0	0	0	0	0
 yuanjiebiankou	yuanjiebiankouruxuanhe	願借辨口如懸河	360	80	0	0	0	0	0	0	0	0
 yuanjiebiankouru	yuanjiebiankouruxuanhe	願借辨口如懸河	360	80	0	0	0	0	0	0	0	0
