@@ -602,7 +602,11 @@ def _inject_curated_daily_post_rank_exact_entries(
         "curated_daily_post_rank_exact_tc_other_word_unread": 0,
     }
     for sc_word, tc_word, usage_score, explicit_pinyin in entries:
-        pinyin = _normalize_pinyin(explicit_pinyin)
+        pinyin = (
+            _normalize_explicit_pinyin(explicit_pinyin)
+            if "'" in explicit_pinyin
+            else _normalize_pinyin(explicit_pinyin)
+        )
         if not pinyin:
             stats["curated_daily_post_rank_exact_invalid_pinyin"] += 1
             continue
@@ -10192,9 +10196,18 @@ def _parse_curated_daily_phrase_entries(
         if not tc_word:
             tc_word = sc_word
         explicit_pinyin = parts[3].strip().lower() if len(parts) >= 4 else ""
-        if explicit_pinyin and not PINYIN_RE.fullmatch(explicit_pinyin):
-            explicit_pinyin = ""
         output_mode = parts[4].strip().lower() if len(parts) >= 5 else ""
+        # A fixed weight row keeps an apostrophe between syllables: a word whose letters read as one syllable
+        # without it (苦啊 ku'a, not kua) stands under its key of two, as the dictionary stores 西安 (xi'an).
+        if explicit_pinyin and not PINYIN_RE.fullmatch(explicit_pinyin) and not (
+            output_mode in {
+                CURATED_DAILY_EXACT_RANK_MODE,
+                CURATED_DAILY_EXACT_RANK_NO_CONTAINS_MODE,
+                CURATED_DAILY_EXACT_RANK_EXACT_ONLY_MODE,
+            }
+            and EXPLICIT_PINYIN_RE.fullmatch(explicit_pinyin)
+        ):
+            explicit_pinyin = ""
         # Keep isolated post-rank exact markers distinct. Ordinary negative
         # usage retains its legacy visibility-only normalization. Post-rank
         # modes do not feed their rows into ranking or path statistics.
@@ -23003,7 +23016,42 @@ def _require_source_config(
     )
 
 
+def _load_removed_source_words(path: pathlib.Path) -> Set[str]:
+    """Simplified words a source gives that the lexicon leaves out (manifests/removed_entries.tsv: simplified,
+    traditional, the reason): a wrong word of a source, which a later build of the source would bring back
+    (小摔哥, a misspelt alias of a game's entry)."""
+    words: Set[str] = set()
+    if not path.exists():
+        return words
+    for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        if not line or line.startswith("#"):
+            continue
+        fields = line.split("\t")
+        if len(fields) != 3 or not CJK_FULL_RE.fullmatch(fields[0]) or not CJK_FULL_RE.fullmatch(fields[1]):
+            raise ValueError(f"Invalid removed entry row: {path}:{number}")
+        words.add(fields[0])
+    return words
+
+
 def _load_vertical_source_entries(
+    source: Dict[str, object],
+    payload_map: Dict[str, bytes],
+    vertical_payload_map: Dict[str, bytes],
+    min_hanzi: int,
+    repo_root: pathlib.Path,
+) -> Tuple[List[VerticalEntry], Dict[str, int]]:
+    entries, stats = _load_vertical_source_entries_as_given(
+        source, payload_map, vertical_payload_map, min_hanzi, repo_root
+    )
+    removed = _load_removed_source_words(repo_root / "manifests/removed_entries.tsv")
+    kept = [entry for entry in entries if entry[0] not in removed]
+    if len(kept) != len(entries):
+        stats = dict(stats)
+        stats["vertical_terms_removed_entries"] = len(entries) - len(kept)
+    return kept, stats
+
+
+def _load_vertical_source_entries_as_given(
     source: Dict[str, object],
     payload_map: Dict[str, bytes],
     vertical_payload_map: Dict[str, bytes],

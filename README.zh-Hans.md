@@ -29,12 +29,12 @@
 - 支持从公开外部词源可复现地重建完整词库（`external_broad`）。
 - 维护与生成产物严格对应的来源署名及许可证文件。
 
-## 当前词库快照（2026-12-05 构建）
+## 当前词库快照（2026-12-06 构建）
 
 | 文件 | 变体 | 词条数 |
 |------|------|--------|
-| `data/generated/dict_clean_sc.txt` | 简体主词库 | 249,243 |
-| `data/generated/dict_clean_tc.txt` | 繁体主词库 | 251,810 |
+| `data/generated/dict_clean_sc.txt` | 简体主词库 | 250,093 |
+| `data/generated/dict_clean_tc.txt` | 繁体主词库 | 252,660 |
 | `data/generated/dict_unihan_sc.txt` | 简体单字（Unihan） | 24,161 |
 | `data/generated/dict_unihan_tc.txt` | 繁体单字（Unihan） | 24,351 |
 
@@ -171,7 +171,7 @@ v1.16.0 引入了基于语料统计的补全流行度先验与预构建的 Top-K
 
 ### 表情表
 
-`data/generated/emoji_sc.txt` 与 `emoji_tc.txt` 列出 Cassotis IME 可以跟在词后显示的表情（emoji；选项，默认关闭）：词、表情，以及引入该表情的 Emoji 版本，简体 1,539 词、繁体 1,832 词。`scripts/build_emoji_table.py` 根据 Unicode CLDR release 49 的中文注释与 `emoji-test.txt`（Unicode License v3）生成。一个词取中文名称就是该词的表情，或关键词与名称都包含该词的表情；最常用的词按人工审阅的清单（`manifests/emoji_words.tsv`）取表情，清单也去掉了关键词只是在描述画面的表情。繁体词先按其简体形式取表情，再按繁体注释的名称补充。只用 Emoji 15.1 及以前的完整形式（fully-qualified），不含肤色变体与国旗；系统表情字体画不出的版本由输入法另行略去。原始数据按固定版本下载并校验 SHA-256（见[来源说明](attribution/ATTRIBUTION.md)）。两张表与拼音词库相互独立，上文的词条数不包含它们。
+`data/generated/emoji_sc.txt` 与 `emoji_tc.txt` 列出 Cassotis IME 可以跟在词后显示的表情（emoji；选项，默认打开）：词、表情，以及引入该表情的 Emoji 版本，简体 1,539 词、繁体 1,832 词。`scripts/build_emoji_table.py` 根据 Unicode CLDR release 49 的中文注释与 `emoji-test.txt`（Unicode License v3）生成。一个词取中文名称就是该词的表情，或关键词与名称都包含该词的表情；最常用的词按人工审阅的清单（`manifests/emoji_words.tsv`）取表情，清单也去掉了关键词只是在描述画面的表情。繁体词先按其简体形式取表情，再按繁体注释的名称补充。只用 Emoji 15.1 及以前的完整形式（fully-qualified），不含肤色变体与国旗；系统表情字体画不出的版本由输入法另行略去。原始数据按固定版本下载并校验 SHA-256（见[来源说明](attribution/ATTRIBUTION.md)）。两张表与拼音词库相互独立，上文的词条数不包含它们。
 
 ## 外部来源与项目维护补充层（`external_broad`）
 

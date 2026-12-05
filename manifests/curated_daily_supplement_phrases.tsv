@@ -4197,7 +4197,6 @@
 发腻	發膩	0.01
 荧幕	熒幕	0.01
 步步紧逼	步步緊逼	0.34
-电板	電板	0.01
 第十八章	第十八章	0.01
 细问	細問	0.01
 一艘	一艘	0.01
@@ -4209,7 +4208,6 @@
 端茶倒水	端茶倒水	0.01
 殷勤	殷勤	0.01
 拉过来	拉過來	0.01
-一箱	一箱	0.01
 通亮	通亮	0.01
 仰慕者	仰慕者	0.01
 镜面	鏡面	0.01
@@ -4288,7 +4286,6 @@
 值班室	值班室	0.01
 不妥当	不妥當	0.01
 顾忌	顧忌	0.01
-浇上	澆上	0.01
 成团	成團	0.01
 水浪	水浪	0.01
 文印室	文印室	0.01
@@ -6294,7 +6291,6 @@
 诗性	詩性	0.01
 一盏	一盞	0.01
 冷白	冷白	0.01
-轻舟	輕舟	0.01
 卷走	捲走	0.01
 递来	遞來	0.01
 信号弹	信號彈	0.01
@@ -6914,7 +6910,6 @@
 仗着	仗著	0.01
 软枕	軟枕	0.01
 遮阳	遮陽	0.01
-匪浅	匪淺	0.01
 亦或	亦或	0.01
 意兴阑珊	意興闌珊	0.01
 一墙之隔	一牆之隔	0.01
@@ -7911,7 +7906,6 @@
 饶不了	饒不了	0.01
 中坚力量	中堅力量	0.01
 还书	還書	0.01
-补货	補貨	0.01
 借出	借出	0.01
 神仙打架	神仙打架	0.01
 小组长	小組長	0.01
@@ -7933,7 +7927,6 @@
 缀满	綴滿	0.01
 练琴	練琴	0.01
 走高	走高	0.01
-牵住	牽住	0.01
 跑丢	跑丟	0.01
 举出	舉出	0.01
 对讲	對講	0.01
@@ -9532,7 +9525,6 @@
 蓝顶	藍頂	0.01
 文思泉涌	文思泉湧	0.01
 事故调查	事故調查	0.01
-脚伤	腳傷	0.01
 勤于	勤於	0.01
 敏捷度	敏捷度	0.01
 引用量	引用量	0.01
@@ -10072,12 +10064,10 @@
 普遍利益	普遍利益	0.01
 心理医生	心理醫生	0.01
 科研所	科研所	0.01
-私聊	私聊	0.01
 灯台树	燈臺樹	0.01
 启动资金	啟動資金	0.01
 串供	串供	0.01
 相看两厌	相看兩厭	0.01
-结课	結課	0.01
 中餐厅	中餐廳	0.01
 出师未捷	出師未捷	0.01
 一把鼻涕一把泪	一把鼻涕一把淚	0.01
@@ -10503,7 +10493,6 @@
 歪路	歪路	0.01
 意气焕发	意氣煥發	0.01
 双层股权	雙層股權	0.01
-海归	海歸	0.01
 小宝贝	小寶貝	0.01
 嗲嗲	嗲嗲	0.01
 柔情百转	柔情百轉	0.01
@@ -33679,7 +33668,6 @@
 不乐	不樂	0.419	bule	exact_rank_no_contains
 常乐	常樂	0.548	changle	exact_rank_no_contains
 都乐	都樂	0.060	doule	exact_rank_no_contains
-快楽	快楽	0.281	kuaile	exact_rank_no_contains
 也乐	也樂	0.200	yele	exact_rank_no_contains
 不离	不離	0.600	buli	exact_rank_no_contains
 不立	不立	0.144	buli	exact_rank_no_contains
@@ -40108,3 +40096,911 @@
 妆点	妝點	0.400	zhuangdian	exact_rank
 壮士	壯士	0.479	zhuangshi	exact_rank
 妆饰	妝飾	0.200	zhuangshi	exact_rank
+# Everyday words, 2026-12-05, the more frequent ones: the user's 配吧, 配完, 配吗 and 配呢, and 配 before the other particles and aspect words (配啊, 配嘛, 配了, 配过), with the words of 陪 and 赔 of their keys the lexicon lacked; the user's 几帧 and 帧 after a numeral or a demonstrative (这帧, 多少帧, 上一帧, 下一帧), weighted by the general text where they stand as words (600, 400 or 200; a requested word 200 at least), under every more frequent word of their key unless everyday conversation writes them far more often.
+陪了	陪了	0.200	peile	exact_rank_no_contains
+陪玩	陪玩	0.400	peiwan	exact_rank_no_contains
+配了	配了	0.519	peile	exact_rank_no_contains
+几帧	幾幀	0.152	jizhen	exact_rank_no_contains
+配吧	配吧	0.200	peiba	exact_rank_no_contains
+配吗	配嗎	0.300	peima	exact_rank_no_contains
+配呢	配呢	0.200	peine	exact_rank_no_contains
+配完	配完	0.200	peiwan	exact_rank_no_contains
+第一帧	第一幀	0.200	diyizhen	exact_rank_no_contains
+# Everyday words, 2026-12-05, the less frequent ones (配, 陪 and 赔 before a particle or an aspect word; 帧 after a numeral or a demonstrative), that the general text seldom writes, by the same weights: at 2 or below, above a rarer word of their key where the general text writes them three times as often.
+赔啊	賠啊	0.000	peia	exact_rank_no_contains
+陪啊	陪啊	0.000	peia	exact_rank_no_contains
+赔吧	賠吧	0.002	peiba	exact_rank_no_contains
+陪吧	陪吧	0.001	peiba	exact_rank_no_contains
+赔过	賠過	0.001	peiguo	exact_rank_no_contains
+陪吗	陪嗎	0.002	peima	exact_rank_no_contains
+陪嘛	陪嘛	0.001	peima	exact_rank_no_contains
+赔呢	賠呢	0.002	peine	exact_rank_no_contains
+陪呢	陪呢	0.001	peine	exact_rank_no_contains
+赔完	賠完	0.002	peiwan	exact_rank_no_contains
+陪完	陪完	0.001	peiwan	exact_rank_no_contains
+不配吗	不配嗎	0.002	bupeima	exact_rank_no_contains
+配啊	配啊	0.002	peia	exact_rank_no_contains
+配不配	配不配	0.002	peibupei	exact_rank_no_contains
+配过	配過	0.002	peiguo	exact_rank_no_contains
+配嘛	配嘛	0.000	peima	exact_rank_no_contains
+配么	配麼	0.002	peime	exact_rank_no_contains
+多少帧	多少幀	0.002	duoshaozhen	exact_rank_no_contains
+几十帧	幾十幀	0.002	jishizhen	exact_rank_no_contains
+卡帧	卡幀	0.002	kazhen	exact_rank_no_contains
+那帧	那幀	0.001	nazhen	exact_rank_no_contains
+前一帧	前一幀	0.002	qianyizhen	exact_rank_no_contains
+三帧	三幀	0.002	sanzhen	exact_rank_no_contains
+上一帧	上一幀	0.002	shangyizhen	exact_rank_no_contains
+十帧	十幀	0.002	shizhen	exact_rank_no_contains
+下一帧	下一幀	0.002	xiayizhen	exact_rank_no_contains
+这帧	這幀	0.002	zhezhen	exact_rank_no_contains
+最后一帧	最後一幀	0.002	zuihouyizhen	exact_rank_no_contains
+# Everyday words, 2026-12-05, of everyday conversation, the more frequent ones: states, answers and particles, everyday actions and their complements, things of daily life, words that rarer entries of their keys hid, set phrases, words of cars, devices, money and games, older internet slang, places, the phrases of those keys that the words would otherwise take off the page, and measure words after a numeral, weighted by the general text where they stand as words (600, 400 or 200), under every more frequent word of their key unless everyday conversation writes them far more often.
+悲剧了	悲劇了	0.400	beijule	exact_rank_no_contains
+不动了	不動了	0.600	budongle	exact_rank_no_contains
+不敢了	不敢了	0.200	buganle	exact_rank_no_contains
+不过也	不過也	0.400	buguoye	exact_rank_no_contains
+不了了	不了了	0.600	buliaole	exact_rank_no_contains
+不买了	不買了	0.200	bumaile	exact_rank_no_contains
+不能买	不能買	0.400	bunengmai	exact_rank_no_contains
+不是药	不是藥	0.400	bushiyao	exact_rank_no_contains
+不使用	不使用	0.598	bushiyong	exact_rank_no_contains
+不实用	不實用	0.599	bushiyong	exact_rank_no_contains
+不显示	不顯示	0.599	buxianshi	exact_rank_no_contains
+不行吗	不行嗎	0.400	buxingma	exact_rank_no_contains
+不着家	不著家	0.200	buzhaojia	exact_rank_no_contains
+吃完饭	吃完飯	0.600	chiwanfan	exact_rank_no_contains
+除掉了	除掉了	0.400	chudiaole	exact_rank_no_contains
+从那里	從那裡	0.599	congnali	exact_rank_no_contains
+打多了	打多了	0.199	daduole	exact_rank_no_contains
+到哪里	到哪裡	0.600	daonali	exact_rank_no_contains
+的厉害	的厲害	0.600	delihai	exact_rank_no_contains
+定好了	定好了	0.400	dinghaole	exact_rank_no_contains
+都不卖	都不賣	0.199	doubumai	exact_rank_no_contains
+都不止	都不止	0.399	doubuzhi	exact_rank_no_contains
+都不知	都不知	0.400	doubuzhi	exact_rank_no_contains
+都买了	都買了	0.400	doumaile	exact_rank_no_contains
+该名字	該名字	0.200	gaimingzi	exact_rank_no_contains
+后来有	後來有	0.400	houlaiyou	exact_rank_no_contains
+画完了	畫完了	0.199	huawanle	exact_rank_no_contains
+机会去	機會去	0.600	jihuiqu	exact_rank_no_contains
+尽量把	儘量把	0.599	jinliangba	exact_rank_no_contains
+今天有	今天有	0.600	jintianyou	exact_rank_no_contains
+救出了	救出了	0.599	jiuchule	exact_rank_no_contains
+就买了	就買了	0.600	jiumaile	exact_rank_no_contains
+就是美	就是美	0.399	jiushimei	exact_rank_no_contains
+继续卖	繼續賣	0.199	jixumai	exact_rank_no_contains
+开始卖	開始賣	0.200	kaishimai	exact_rank_no_contains
+可以接	可以接	0.599	keyijie	exact_rank_no_contains
+可以解	可以解	0.598	keyijie	exact_rank_no_contains
+可以买	可以買	0.600	keyimai	exact_rank_no_contains
+可以烧	可以燒	0.200	keyishao	exact_rank_no_contains
+可以生	可以生	0.400	keyisheng	exact_rank_no_contains
+可以转	可以轉	0.399	keyizhuan	exact_rank_no_contains
+快乐吧	快樂吧	0.400	kuaileba	exact_rank_no_contains
+脸上了	臉上了	0.200	lianshangle	exact_rank_no_contains
+买电脑	買電腦	0.200	maidiannao	exact_rank_no_contains
+没听过	沒聽過	0.400	meitingguo	exact_rank_no_contains
+没有把	沒有把	0.599	meiyouba	exact_rank_no_contains
+没有买	沒有買	0.400	meiyoumai	exact_rank_no_contains
+明天会	明天會	0.199	mingtianhui	exact_rank_no_contains
+那方面	那方面	0.200	nafangmian	exact_rank_no_contains
+那个版本	那個版本	0.199	nagebanben	exact_rank_no_contains
+那个公司	那個公司	0.200	nagegongsi	exact_rank_no_contains
+那个好	那個好	0.200	nagehao	exact_rank_no_contains
+那个是	那個是	0.600	nageshi	exact_rank_no_contains
+那里有	那裡有	0.599	naliyou	exact_rank_no_contains
+那么就	那麼就	0.599	namejiu	exact_rank_no_contains
+那个版本	那個版本	0.199	neigebanben	exact_rank_no_contains
+那个公司	那個公司	0.200	neigegongsi	exact_rank_no_contains
+那个好	那個好	0.200	neigehao	exact_rank_no_contains
+那个是	那個是	0.600	neigeshi	exact_rank_no_contains
+能买到	能買到	0.600	nengmaidao	exact_rank_no_contains
+是那个	是那個	0.599	shinage	exact_rank_no_contains
+是那里	是那裡	0.200	shinali	exact_rank_no_contains
+是那个	是那個	0.599	shineige	exact_rank_no_contains
+受不到	受不到	0.200	shoubudao	exact_rank_no_contains
+太高了	太高了	0.600	taigaole	exact_rank_no_contains
+抬高了	抬高了	0.400	taigaole	exact_rank_no_contains
+太懒了	太懶了	0.200	tailanle	exact_rank_no_contains
+现在买	現在買	0.400	xianzaimai	exact_rank_no_contains
+现在有	現在有	0.600	xianzaiyou	exact_rank_no_contains
+也不吃	也不吃	0.400	yebuchi	exact_rank_no_contains
+也不卖	也不賣	0.199	yebumai	exact_rank_no_contains
+已经买了	已經買了	0.200	yijingmaile	exact_rank_no_contains
+又不同	又不同	0.400	youbutong	exact_rank_no_contains
+又输了	又輸了	0.199	youshule	exact_rank_no_contains
+又这样	又這樣	0.200	youzheyang	exact_rank_no_contains
+再考虑	再考慮	0.599	zaikaolv	exact_rank_no_contains
+在那个	在那個	0.600	zainage	exact_rank_no_contains
+在内阁	在內閣	0.200	zaineige	exact_rank_no_contains
+在那个	在那個	0.600	zaineige	exact_rank_no_contains
+在努力	在努力	0.600	zainuli	exact_rank_no_contains
+再研究	再研究	0.400	zaiyanjiu	exact_rank_no_contains
+怎么买	怎麼買	0.600	zenmemai	exact_rank_no_contains
+怎么有	怎麼有	0.400	zenmeyou	exact_rank_no_contains
+张大了	張大了	0.400	zhangdale	exact_rank_no_contains
+这个好	這個好	0.400	zhegehao	exact_rank_no_contains
+这个家	這個家	0.599	zhegejia	exact_rank_no_contains
+这个药	這個藥	0.600	zhegeyao	exact_rank_no_contains
+知多少	知多少	0.600	zhiduoshao	exact_rank_no_contains
+撞上了	撞上了	0.600	zhuangshangle	exact_rank_no_contains
+撞伤了	撞傷了	0.200	zhuangshangle	exact_rank_no_contains
+最多时	最多時	0.400	zuiduoshi	exact_rank_no_contains
+爆笑	爆笑	0.746	baoxiao	exact_rank_no_contains
+超快	超快	0.600	chaokuai	exact_rank_no_contains
+得多	得多	0.600	deduo	exact_rank_no_contains
+等死	等死	0.600	dengsi	exact_rank_no_contains
+多些	多些	0.421	duoxie	exact_rank_no_contains
+分啊	分啊	0.200	fena	exact_rank_no_contains
+疯掉	瘋掉	0.701	fengdiao	exact_rank_no_contains
+还贵	還貴	0.400	haigui	exact_rank_no_contains
+好贵	好貴	0.200	haogui	exact_rank_no_contains
+好累	好累	0.701	haolei	exact_rank_no_contains
+好耶	好耶	0.200	haoye	exact_rank_no_contains
+很棒	很棒	0.600	henbang	exact_rank_no_contains
+很猛	很猛	0.400	henmeng	exact_rank_no_contains
+很牛	很牛	0.400	henniu	exact_rank_no_contains
+苦啊	苦啊	0.400	ku'a	exact_rank_no_contains
+哭死	哭死	0.719	kusi	exact_rank_no_contains
+量大	量大	0.279	liangda	exact_rank_no_contains
+蛮好	蠻好	0.200	manhao	exact_rank_no_contains
+钱多	錢多	0.600	qianduo	exact_rank_no_contains
+钱少	錢少	0.400	qianshao	exact_rank_no_contains
+人少	人少	0.600	renshao	exact_rank_no_contains
+神啊	神啊	0.400	shena	exact_rank_no_contains
+太吵	太吵	0.200	taichao	exact_rank_no_contains
+太猛	太猛	0.400	taimeng	exact_rank_no_contains
+要贵	要貴	0.400	yaogui	exact_rank_no_contains
+唉呀	唉呀	0.401	aiya	exact_rank_no_contains
+车呢	車呢	0.200	chene	exact_rank_no_contains
+对哦	對哦	0.200	duio	exact_rank_no_contains
+何解	何解	0.200	hejie	exact_rank_no_contains
+哪的	哪的	0.158	nade	exact_rank_no_contains
+钱啊	錢啊	0.400	qiana	exact_rank_no_contains
+钱呢	錢呢	0.400	qianne	exact_rank_no_contains
+人呢	人呢	0.600	renne	exact_rank_no_contains
+啥啊	啥啊	0.200	shaa	exact_rank_no_contains
+上呢	上呢	0.600	shangne	exact_rank_no_contains
+是么	是麼	0.200	shime	exact_rank_no_contains
+手啊	手啊	0.200	shoua	exact_rank_no_contains
+有吧	有吧	0.200	youba	exact_rank_no_contains
+有么	有麼	0.200	youme	exact_rank_no_contains
+猪啊	豬啊	0.200	zhu'a	exact_rank_no_contains
+办了	辦了	0.600	banle	exact_rank_no_contains
+板了	板了	0.199	banle	exact_rank_no_contains
+报了	報了	0.699	baole	exact_rank_no_contains
+把钱	把錢	0.519	baqian	exact_rank_no_contains
+被盗	被盜	0.600	beidao	exact_rank_no_contains
+别被	別被	0.600	biebei	exact_rank_no_contains
+不活	不活	0.822	buhuo	exact_rank_no_contains
+不闹	不鬧	0.400	bunao	exact_rank_no_contains
+不找	不找	0.600	buzhao	exact_rank_no_contains
+炒到	炒到	0.600	chaodao	exact_rank_no_contains
+查下	查下	0.200	chaxia	exact_rank_no_contains
+吃肉	吃肉	0.600	chirou	exact_rank_no_contains
+筹钱	籌錢	0.400	chouqian	exact_rank_no_contains
+出掉	出掉	0.200	chudiao	exact_rank_no_contains
+出个	出個	0.999	chuge	exact_rank_no_contains
+凑个	湊個	0.400	couge	exact_rank_no_contains
+带个	帶個	0.600	daige	exact_rank_no_contains
+跌到	跌到	0.457	diedao	exact_rank_no_contains
+多买	多買	0.600	duomai	exact_rank_no_contains
+饭吃	飯吃	0.600	fanchi	exact_rank_no_contains
+费钱	費錢	0.600	feiqian	exact_rank_no_contains
+挂个	掛個	0.400	guage	exact_rank_no_contains
+惯了	慣了	0.600	guanle	exact_rank_no_contains
+害了	害了	0.701	haile	exact_rank_no_contains
+寒了	寒了	0.399	hanle	exact_rank_no_contains
+和人	和人	0.999	heren	exact_rank_no_contains
+喝粥	喝粥	0.400	hezhou	exact_rank_no_contains
+回了	回了	0.701	huile	exact_rank_no_contains
+汇了	匯了	0.001	huile	exact_rank_no_contains
+混到	混到	0.400	hundao	exact_rank_no_contains
+叫上	叫上	0.279	jiaoshang	exact_rank_no_contains
+寄到	寄到	0.599	jidao	exact_rank_no_contains
+寄钱	寄錢	0.400	jiqian	exact_rank_no_contains
+就缺	就缺	0.200	jiuque	exact_rank_no_contains
+就值	就值	0.419	jiuzhi	exact_rank_no_contains
+捐了	捐了	0.398	juanle	exact_rank_no_contains
+亏钱	虧錢	0.410	kuiqian	exact_rank_no_contains
+来卖	來賣	0.400	laimai	exact_rank_no_contains
+来钱	來錢	0.400	laiqian	exact_rank_no_contains
+来算	來算	0.600	laisuan	exact_rank_no_contains
+来玩	來玩	0.600	laiwan	exact_rank_no_contains
+来写	來寫	0.600	laixie	exact_rank_no_contains
+来装	來裝	0.400	laizhuang	exact_rank_no_contains
+练到	練到	0.535	liandao	exact_rank_no_contains
+留个	留個	0.600	liuge	exact_rank_no_contains
+买来	買來	0.600	mailai	exact_rank_no_contains
+毛了	毛了	0.200	maole	exact_rank_no_contains
+没货	沒貨	0.336	meihuo	exact_rank_no_contains
+没跑	沒跑	0.200	meipao	exact_rank_no_contains
+没死	沒死	0.400	meisi	exact_rank_no_contains
+拿个	拿個	0.002	nage	exact_rank_no_contains
+那叫	那叫	0.600	najiao	exact_rank_no_contains
+那买	那買	0.200	namai	exact_rank_no_contains
+拿钱	拿錢	0.600	naqian	exact_rank_no_contains
+拿住	拿住	0.399	nazhu	exact_rank_no_contains
+能出	能出	0.600	nengchu	exact_rank_no_contains
+能和	能和	0.599	nenghe	exact_rank_no_contains
+能买	能買	0.600	nengmai	exact_rank_no_contains
+能卖	能賣	0.599	nengmai	exact_rank_no_contains
+能跑	能跑	0.400	nengpao	exact_rank_no_contains
+盘了	盤了	0.399	panle	exact_rank_no_contains
+盘上	盤上	0.279	panshang	exact_rank_no_contains
+抛掉	拋掉	0.399	paodiao	exact_rank_no_contains
+抛了	拋了	0.400	paole	exact_rank_no_contains
+钱到	錢到	0.284	qiandao	exact_rank_no_contains	0.194
+钱买	錢買	0.400	qianmai	exact_rank_no_contains
+全出	全出	0.200	quanchu	exact_rank_no_contains
+全给	全給	0.400	quangei	exact_rank_no_contains
+去赌	去賭	0.351	qudu	exact_rank_no_contains
+去换	去換	0.400	quhuan	exact_rank_no_contains
+去练	去練	0.400	qulian	exact_rank_no_contains
+去拍	去拍	0.601	qupai	exact_rank_no_contains
+去赚	去賺	0.200	quzhuan	exact_rank_no_contains
+扔到	扔到	0.600	rengdao	exact_rank_no_contains
+入货	入貨	0.200	ruhuo	exact_rank_no_contains
+入了	入了	0.600	rule	exact_rank_no_contains
+扫货	掃貨	0.683	saohuo	exact_rank_no_contains
+杀了	殺了	0.699	shale	exact_rank_no_contains
+上到	上到	0.600	shangdao	exact_rank_no_contains
+上看	上看	0.600	shangkan	exact_rank_no_contains
+上买	上買	0.400	shangmai	exact_rank_no_contains
+上卖	上賣	0.399	shangmai	exact_rank_no_contains
+上跑	上跑	0.400	shangpao	exact_rank_no_contains
+上图	上圖	0.600	shangtu	exact_rank_no_contains
+上用	上用	0.447	shangyong	exact_rank_no_contains
+上找	上找	0.600	shangzhao	exact_rank_no_contains
+上做	上做	0.197	shangzuo	exact_rank_no_contains
+设了	設了	0.600	shele	exact_rank_no_contains
+生个	生個	0.600	shengge	exact_rank_no_contains
+收信	收信	0.444	shouxin	exact_rank_no_contains
+说要	說要	0.600	shuoyao	exact_rank_no_contains
+说用	說用	0.400	shuoyong	exact_rank_no_contains
+说在	說在	0.600	shuozai	exact_rank_no_contains
+私了	私了	0.290	siliao	exact_rank_no_contains
+贴过	貼過	0.200	tieguo	exact_rank_no_contains
+听歌	聽歌	0.600	tingge	exact_rank_no_contains
+踢人	踢人	0.367	tiren	exact_rank_no_contains
+拖到	拖到	0.600	tuodao	exact_rank_no_contains
+想等	想等	0.400	xiangdeng	exact_rank_no_contains
+下用	下用	0.600	xiayong	exact_rank_no_contains
+写书	寫書	0.600	xieshu	exact_rank_no_contains
+压到	壓到	0.459	yadao	exact_rank_no_contains
+养狗	養狗	0.600	yanggou	exact_rank_no_contains
+要对	要對	0.600	yaodui	exact_rank_no_contains
+也才	也才	0.114	yecai	exact_rank_no_contains
+也到	也到	0.600	yedao	exact_rank_no_contains
+也叫	也叫	0.701	yejiao	exact_rank_no_contains
+也值	也值	0.200	yezhi	exact_rank_no_contains
+又变	又變	0.107	youbian	exact_rank_no_contains
+又到	又到	0.481	youdao	exact_rank_no_contains	0.466
+有发	有發	0.401	youfa	exact_rank_no_contains
+有卖	有賣	0.701	youmai	exact_rank_no_contains
+再给	再給	0.600	zaigei	exact_rank_no_contains
+再寄	再寄	0.200	zaiji	exact_rank_no_contains
+在了	在了	0.600	zaile	exact_rank_no_contains
+站上	站上	0.279	zhanshang	exact_rank_no_contains
+这叫	這叫	0.600	zhejiao	exact_rank_no_contains
+挣了	掙了	0.600	zhengle	exact_rank_no_contains
+证了	證了	0.400	zhengle	exact_rank_no_contains
+值了	值了	0.699	zhile	exact_rank_no_contains
+赚个	賺個	0.400	zhuange	exact_rank_no_contains
+注了	注了	0.200	zhule	exact_rank_no_contains
+做点	做點	0.998	zuodian	exact_rank_no_contains
+作了	作了	0.600	zuole	exact_rank_no_contains
+把车	把車	0.600	bache	exact_rank_no_contains
+摆酒	擺酒	0.200	baijiu	exact_rank_no_contains
+财运	財運	0.431	caiyun	exact_rank_no_contains
+此致	此致	0.600	cizhi	exact_rank_no_contains
+大车	大車	0.128	dache	exact_rank_no_contains
+岛上	島上	0.600	daoshang	exact_rank_no_contains
+到时	到時	0.340	daoshi	exact_rank_no_contains	0.301
+钉鞋	釘鞋	0.200	dingxie	exact_rank_no_contains
+二姐	二姐	0.600	erjie	exact_rank_no_contains
+辅食	輔食	0.349	fushi	exact_rank_no_contains	0.344
+豪赌	豪賭	0.199	haodu	exact_rank_no_contains
+黑羊	黑羊	0.400	heiyang	exact_rank_no_contains
+虎哥	虎哥	0.200	huge	exact_rank_no_contains
+狐仙	狐仙	0.400	huxian	exact_rank_no_contains
+戒赌	戒賭	0.200	jiedu	exact_rank_no_contains
+敬礼	敬禮	0.510	jingli	exact_rank_no_contains
+卡里	卡里	0.763	kali	exact_rank_no_contains
+老炮	老炮	0.400	laopao	exact_rank_no_contains
+米糊	米糊	0.400	mihu	exact_rank_no_contains
+胖哥	胖哥	0.200	pangge	exact_rank_no_contains
+破车	破車	0.200	poche	exact_rank_no_contains
+签注	簽註	0.600	qianzhu	exact_rank_no_contains
+群号	群號	0.400	qunhao	exact_rank_no_contains
+新进	新進	0.279	xinjin	exact_rank_no_contains
+一缸	一缸	0.400	yigang	exact_rank_no_contains
+一觉	一覺	0.278	yijiao	exact_rank_no_contains
+一斤	一斤	0.600	yijin	exact_rank_no_contains
+一坨	一坨	0.999	yituo	exact_rank_no_contains	0.787
+异象	異象	0.006	yixiang	exact_rank_no_contains
+一族	一族	0.601	yizu	exact_rank_no_contains
+怨妇	怨婦	0.561	yuanfu	exact_rank_no_contains
+月入	月入	0.600	yueru	exact_rank_no_contains
+智齿	智齒	0.545	zhichi	exact_rank_no_contains
+之流	之流	0.230	zhiliu	exact_rank_no_contains
+不承认	不承認	0.642	buchengren	exact_rank_no_contains
+不晓得	不曉得	0.601	buxiaode	exact_rank_no_contains
+不用写	不用寫	0.200	buyongxie	exact_rank_no_contains
+第二张	第二張	0.600	dierzhang	exact_rank_no_contains
+好机会	好機會	0.600	haojihui	exact_rank_no_contains
+很快了	很快了	0.200	henkuaile	exact_rank_no_contains
+和时间	和時間	0.600	heshijian	exact_rank_no_contains
+建一个	建一個	0.621	jianyige	exact_rank_no_contains
+就过来	就過來	0.400	jiuguolai	exact_rank_no_contains
+可惜啊	可惜啊	0.401	kexia	exact_rank_no_contains
+可以再	可以再	0.599	keyizai	exact_rank_no_contains
+卖东西	賣東西	0.231	maidongxi	exact_rank_no_contains
+去买菜	去買菜	0.400	qumaicai	exact_rank_no_contains
+什么是	什麼是	0.231	shenmeshi	exact_rank_no_contains
+是禁止	是禁止	0.400	shijinzhi	exact_rank_no_contains
+是免费	是免費	0.600	shimianfei	exact_rank_no_contains
+受到了	受到了	0.600	shoudaole	exact_rank_no_contains
+双刃剑	雙刃劍	0.600	shuangrenjian	exact_rank_no_contains
+现在是	現在是	0.600	xianzaishi	exact_rank_no_contains
+小时后	小時後	0.563	xiaoshihou	exact_rank_no_contains
+小帅哥	小帥哥	0.400	xiaoshuaige	exact_rank_no_contains
+小星星	小星星	0.600	xiaoxingxing	exact_rank_no_contains
+一起用	一起用	0.801	yiqiyong	exact_rank_no_contains
+又一个	又一個	0.600	youyige	exact_rank_no_contains
+怎么回	怎麼回	0.200	zenmehui	exact_rank_no_contains
+被拒了	被拒了	0.200	beijule	exact_rank_no_contains
+比较熟	比較熟	0.200	bijiaoshu	exact_rank_no_contains
+不懂了	不懂了	0.200	budongle	exact_rank_no_contains
+不干了	不幹了	0.600	buganle	exact_rank_no_contains
+不过夜	不過夜	0.399	buguoye	exact_rank_no_contains
+不过瘾	不過癮	0.400	buguoyin	exact_rank_no_contains
+不卖了	不賣了	0.199	bumaile	exact_rank_no_contains
+不能卖	不能賣	0.200	bunengmai	exact_rank_no_contains
+不是要	不是要	0.600	bushiyao	exact_rank_no_contains
+不是用	不是用	0.600	bushiyong	exact_rank_no_contains
+不现实	不現實	0.600	buxianshi	exact_rank_no_contains
+踩离合	踩離合	0.200	cailihe	exact_rank_no_contains
+踩油门	踩油門	0.600	caiyoumen	exact_rank_no_contains
+吃晚饭	吃晚飯	0.599	chiwanfan	exact_rank_no_contains
+从哪里	從哪裡	0.600	congnali	exact_rank_no_contains
+大多了	大多了	0.200	daduole	exact_rank_no_contains
+到那里	到那裡	0.599	daonali	exact_rank_no_contains
+到期了	到期了	0.400	daoqile	exact_rank_no_contains
+到什么	到什麼	0.600	daoshenme	exact_rank_no_contains
+得厉害	得厲害	0.599	delihai	exact_rank_no_contains
+订好了	訂好了	0.200	dinghaole	exact_rank_no_contains
+盯上了	盯上了	0.600	dingshangle	exact_rank_no_contains
+都不买	都不買	0.200	doubumai	exact_rank_no_contains
+都不值	都不值	0.200	doubuzhi	exact_rank_no_contains
+都卖了	都賣了	0.200	doumaile	exact_rank_no_contains
+发大财	發大財	0.400	fadacai	exact_rank_no_contains
+改名叫	改名叫	0.200	gaimingjiao	exact_rank_no_contains
+改名字	改名字	0.400	gaimingzi	exact_rank_no_contains
+杠上了	槓上了	0.200	gangshangle	exact_rank_no_contains
+好事啊	好事啊	0.200	haoshia	exact_rank_no_contains
+好主意	好主意	0.600	haozhuyi	exact_rank_no_contains
+后来又	後來又	0.600	houlaiyou	exact_rank_no_contains
+花完了	花完了	0.200	huawanle	exact_rank_no_contains
+寄回去	寄回去	0.200	jihuiqu	exact_rank_no_contains
+尽人事	盡人事	0.400	jinrenshi	exact_rank_no_contains
+今天又	今天又	0.400	jintianyou	exact_rank_no_contains
+急什么	急什麼	0.200	jishenme	exact_rank_no_contains
+几十个	幾十個	0.600	jishige	exact_rank_no_contains
+几十块	幾十塊	0.400	jishikuai	exact_rank_no_contains
+就不买	就不買	0.200	jiubumai	exact_rank_no_contains
+就出了	就出了	0.600	jiuchule	exact_rank_no_contains
+就卖了	就賣了	0.400	jiumaile	exact_rank_no_contains
+就是没	就是沒	0.400	jiushimei	exact_rank_no_contains
+就赚了	就賺了	0.400	jiuzhuanle	exact_rank_no_contains
+继续买	繼續買	0.200	jixumai	exact_rank_no_contains
+开始买	開始買	0.199	kaishimai	exact_rank_no_contains
+可以借	可以借	0.600	keyijie	exact_rank_no_contains
+可以卖	可以賣	0.400	keyimai	exact_rank_no_contains
+可以少	可以少	0.600	keyishao	exact_rank_no_contains
+可以省	可以省	0.399	keyisheng	exact_rank_no_contains
+可以赚	可以賺	0.400	keyizhuan	exact_rank_no_contains
+连上了	連上了	0.199	lianshangle	exact_rank_no_contains
+留个言	留個言	0.200	liugeyan	exact_rank_no_contains
+买不买	買不買	0.400	maibumai	exact_rank_no_contains
+买哪个	買哪個	0.200	maineige	exact_rank_no_contains
+慢慢磨	慢慢磨	0.200	manmanmo	exact_rank_no_contains
+没有吧	沒有吧	0.600	meiyouba	exact_rank_no_contains
+没有卖	沒有賣	0.200	meiyoumai	exact_rank_no_contains
+哪方面	哪方面	0.600	nafangmian	exact_rank_no_contains
+那个啥	那個啥	0.200	nagesha	exact_rank_no_contains
+哪里有	哪裡有	0.600	naliyou	exact_rank_no_contains
+那么久	那麼久	0.600	namejiu	exact_rank_no_contains
+哪个好	哪個好	0.600	neigehao	exact_rank_no_contains
+哪个是	哪個是	0.599	neigeshi	exact_rank_no_contains
+能卖到	能賣到	0.400	nengmaidao	exact_rank_no_contains
+请不起	請不起	0.200	qingbuqi	exact_rank_no_contains
+确定是	確定是	0.600	quedingshi	exact_rank_no_contains
+什么呀	什麼呀	0.600	shenmeya	exact_rank_no_contains
+是哪里	是哪裡	0.600	shinali	exact_rank_no_contains
+是哪个	是哪個	0.600	shineige	exact_rank_no_contains
+世上有	世上有	0.600	shishangyou	exact_rank_no_contains
+是一家	是一家	0.600	shiyijia	exact_rank_no_contains
+太烂了	太爛了	0.199	tailanle	exact_rank_no_contains
+太猛了	太猛了	0.200	taimengle	exact_rank_no_contains
+弹出来	彈出來	0.200	tanchulai	exact_rank_no_contains
+嫌麻烦	嫌麻煩	0.600	xianmafan	exact_rank_no_contains
+现在卖	現在賣	0.200	xianzaimai	exact_rank_no_contains
+现在又	現在又	0.599	xianzaiyou	exact_rank_no_contains
+行了吧	行了吧	0.200	xingleba	exact_rank_no_contains
+选哪个	選哪個	0.400	xuanneige	exact_rank_no_contains
+养不起	養不起	0.400	yangbuqi	exact_rank_no_contains
+也不迟	也不遲	0.600	yebuchi	exact_rank_no_contains
+也不买	也不買	0.200	yebumai	exact_rank_no_contains
+有不同	有不同	0.600	youbutong	exact_rank_no_contains
+有人吗	有人嗎	0.200	yourenma	exact_rank_no_contains
+有数了	有數了	0.200	youshule	exact_rank_no_contains
+有这样	有這樣	0.600	youzheyang	exact_rank_no_contains
+在考虑	在考慮	0.600	zaikaolv	exact_rank_no_contains
+在哪个	在哪個	0.599	zaineige	exact_rank_no_contains
+再努力	再努力	0.599	zainuli	exact_rank_no_contains
+在研究	在研究	0.600	zaiyanjiu	exact_rank_no_contains
+怎么卖	怎麼賣	0.400	zenmemai	exact_rank_no_contains
+怎么又	怎麼又	0.399	zenmeyou	exact_rank_no_contains
+这个号	這個號	0.399	zhegehao	exact_rank_no_contains
+这个价	這個價	0.600	zhegejia	exact_rank_no_contains
+这个要	這個要	0.400	zhegeyao	exact_rank_no_contains
+这么低	這麼低	0.400	zhemedi	exact_rank_no_contains
+值多少	值多少	0.200	zhiduoshao	exact_rank_no_contains
+直接到	直接到	0.600	zhijiedao	exact_rank_no_contains
+装上了	裝上了	0.400	zhuangshangle	exact_rank_no_contains
+住一晚	住一晚	0.400	zhuyiwan	exact_rank_no_contains
+自己洗	自己洗	0.400	zijixi	exact_rank_no_contains
+最多是	最多是	0.600	zuiduoshi	exact_rank_no_contains
+大部分是	大部分是	0.600	dabufenshi	exact_rank_no_contains
+没关系啊	沒關係啊	0.200	meiguanxia	exact_rank_no_contains
+那叫一个	那叫一個	0.600	najiaoyige	exact_rank_no_contains
+哪个版本	哪個版本	0.200	neigebanben	exact_rank_no_contains
+哪个公司	哪個公司	0.400	neigegongsi	exact_rank_no_contains
+切记切记	切記切記	0.200	qiejiqieji	exact_rank_no_contains
+太搞笑了	太搞笑了	0.200	taigaoxiaole	exact_rank_no_contains
+温水煮青蛙	溫水煮青蛙	0.400	wenshuizhuqingwa	exact_rank_no_contains
+已经赚了	已經賺了	0.200	yijingzhuanle	exact_rank_no_contains
+越看越喜欢	越看越喜歡	0.200	yuekanyuexihuan	exact_rank_no_contains
+与君共勉	與君共勉	0.200	yujungongmian	exact_rank_no_contains
+在哪里啊	在哪裡啊	0.200	zainalia	exact_rank_no_contains
+做好准备	做好準備	0.600	zuohaozhunbei	exact_rank_no_contains
+阿门	阿門	0.999	amen	exact_rank_no_contains
+杯具	杯具	0.400	beiju	exact_rank_no_contains
+对鸟	對鳥	0.200	duiniao	exact_rank_no_contains
+可耐	可耐	0.400	kenai	exact_rank_no_contains
+么有	麼有	0.200	meyou	exact_rank_no_contains
+米有	米有	0.403	miyou	exact_rank_no_contains
+木有	木有	0.400	muyou	exact_rank_no_contains
+你装	你裝	0.399	nizhuang	exact_rank_no_contains
+偶们	偶們	0.200	oumen	exact_rank_no_contains
+不涨	不漲	0.600	buzhang	exact_rank_no_contains
+财报	財報	0.199	caibao	exact_rank_no_contains
+茶轴	茶軸	0.200	chazhou	exact_rank_no_contains
+打怪	打怪	0.600	daguai	exact_rank_no_contains
+大涨	大漲	0.495	dazhang	exact_rank_no_contains
+飞度	飛度	0.402	feidu	exact_rank_no_contains
+费油	費油	0.200	feiyou	exact_rank_no_contains
+附魔	附魔	0.439	fumo	exact_rank_no_contains
+复牌	復牌	0.600	fupai	exact_rank_no_contains
+港行	港行	0.601	ganghang	exact_rank_no_contains
+拱北	拱北	0.805	gongbei	exact_rank_no_contains
+硅脂	硅脂	0.429	guizhi	exact_rank_no_contains	0.375
+股神	股神	0.489	gushen	exact_rank_no_contains
+还亏	還虧	0.200	haikui	exact_rank_no_contains
+黑轴	黑軸	0.200	heizhou	exact_rank_no_contains
+横琴	橫琴	0.600	hengqin	exact_rank_no_contains
+红警	紅警	0.200	hongjing	exact_rank_no_contains
+红轴	紅軸	0.200	hongzhou	exact_rank_no_contains
+换手	換手	0.600	huanshou	exact_rank_no_contains
+华强北	華強北	0.400	huaqiangbei	exact_rank_no_contains
+佳美	佳美	0.629	jiamei	exact_rank_no_contains
+减档	減檔	0.200	jiandang	exact_rank_no_contains
+脚垫	腳墊	0.156	jiaodian	exact_rank_no_contains
+轿跑	轎跑	0.400	jiaopao	exact_rank_no_contains
+吉大	吉大	0.278	jida	exact_rank_no_contains
+经验值	經驗值	0.400	jingyanzhi	exact_rank_no_contains
+看空	看空	0.600	kankong	exact_rank_no_contains
+刻盘	刻盤	0.200	kepan	exact_rank_no_contains
+练车	練車	0.400	lianche	exact_rank_no_contains
+练级	練級	0.294	lianji	exact_rank_no_contains
+炼金	鍊金	0.391	lianjin	exact_rank_no_contains
+炉石	爐石	0.349	lushi	exact_rank_no_contains
+迈腾	邁騰	0.400	maiteng	exact_rank_no_contains
+魔兽	魔獸	0.587	moshou	exact_rank_no_contains	0.585
+能涨	能漲	0.400	nengzhang	exact_rank_no_contains
+欧版	歐版	0.400	ouban	exact_rank_no_contains
+齐鲁	齊魯	0.600	qilu	exact_rank_no_contains
+青轴	青軸	0.124	qingzhou	exact_rank_no_contains
+全险	全險	0.400	quanxian	exact_rank_no_contains
+荣威	榮威	0.956	rongwei	exact_rank_no_contains
+三厢	三廂	0.235	sanxiang	exact_rank_no_contains
+少赚	少賺	0.200	shaozhuan	exact_rank_no_contains
+神车	神車	0.400	shenche	exact_rank_no_contains
+圣斗士	聖鬥士	0.400	shengdoushi	exact_rank_no_contains
+省油	省油	0.313	shengyou	exact_rank_no_contains
+神兽	神獸	0.599	shenshou	exact_rank_no_contains
+术士	術士	0.327	shushi	exact_rank_no_contains
+四核	四核	0.600	sihe	exact_rank_no_contains
+苏北	蘇北	0.600	subei	exact_rank_no_contains
+苏宁	蘇寧	0.600	suning	exact_rank_no_contains
+速腾	速騰	0.400	suteng	exact_rank_no_contains
+淘客	淘客	0.400	taoke	exact_rank_no_contains
+湾仔	灣仔	0.401	wanzai	exact_rank_no_contains
+现车	現車	0.400	xianche	exact_rank_no_contains
+香洲	香洲	0.515	xiangzhou	exact_rank_no_contains
+小赚	小賺	0.200	xiaozhuan	exact_rank_no_contains
+洗车	洗車	0.600	xiche	exact_rank_no_contains
+雪佛兰	雪佛蘭	0.600	xuefolan	exact_rank_no_contains
+雅阁	雅閣	0.727	yage	exact_rank_no_contains
+养车	養車	0.400	yangche	exact_rank_no_contains
+要跌	要跌	0.200	yaodie	exact_rank_no_contains
+要涨	要漲	0.322	yaozhang	exact_rank_no_contains
+也涨	也漲	0.200	yezhang	exact_rank_no_contains
+油费	油費	0.344	youfei	exact_rank_no_contains
+涨得	漲得	0.197	zhangde	exact_rank_no_contains
+张江	張江	0.600	zhangjiang	exact_rank_no_contains
+中粮	中糧	0.535	zhongliang	exact_rank_no_contains
+主城	主城	0.414	zhucheng	exact_rank_no_contains
+不给	不給	0.600	bugei	exact_rank_no_contains
+得好	得好	0.600	dehao	exact_rank_no_contains
+都上	都上	0.400	doushang	exact_rank_no_contains
+高开	高開	0.600	gaokai	exact_rank_no_contains
+给个	給個	0.600	geige	exact_rank_no_contains
+给了	給了	0.600	geile	exact_rank_no_contains
+开在	開在	0.600	kaizai	exact_rank_no_contains
+来用	來用	0.600	laiyong	exact_rank_no_contains
+那还	那還	0.400	nahai	exact_rank_no_contains
+那要	那要	0.600	nayao	exact_rank_no_contains
+能到	能到	0.600	nengdao	exact_rank_no_contains
+能给	能給	0.600	nenggei	exact_rank_no_contains
+能开	能開	0.600	nengkai	exact_rank_no_contains
+能让	能讓	0.600	nengrang	exact_rank_no_contains
+去开	去開	0.400	qukai	exact_rank_no_contains
+人多	人多	0.600	renduo	exact_rank_no_contains
+是给	是給	0.600	shigei	exact_rank_no_contains
+是哪	是哪	0.600	shina	exact_rank_no_contains
+用在	用在	0.600	yongzai	exact_rank_no_contains
+再多	再多	0.600	zaiduo	exact_rank_no_contains
+再过	再過	0.600	zaiguo	exact_rank_no_contains
+被发现了	被發現了	0.400	beifaxianle	exact_rank_no_contains
+不错不错	不錯不錯	0.200	bucuobucuo	exact_rank_no_contains
+不得不说	不得不說	0.600	budebushuo	exact_rank_no_contains
+不去了	不去了	0.600	buqule	exact_rank_no_contains
+差不多吧	差不多吧	0.200	chabuduoba	exact_rank_no_contains
+差不多了	差不多了	0.600	chabuduole	exact_rank_no_contains
+吃不饱	吃不飽	0.600	chibubao	exact_rank_no_contains
+吃不到	吃不到	0.600	chibudao	exact_rank_no_contains
+错过了	錯過了	0.600	cuoguole	exact_rank_no_contains
+挡不住	擋不住	0.600	dangbuzhu	exact_rank_no_contains
+多吃点	多吃點	0.600	duochidian	exact_rank_no_contains
+感冒了	感冒了	0.600	ganmaole	exact_rank_no_contains
+恭喜恭喜	恭喜恭喜	0.200	gongxigongxi	exact_rank_no_contains
+够不够	夠不夠	0.600	goubugou	exact_rank_no_contains
+还不够	還不夠	0.600	haibugou	exact_rank_no_contains
+还好吧	還好吧	0.200	haihaoba	exact_rank_no_contains
+还好还好	還好還好	0.200	haihaohaihao	exact_rank_no_contains
+还没睡	還沒睡	0.200	haimeishui	exact_rank_no_contains
+好多了	好多了	0.600	haoduole	exact_rank_no_contains
+好久了	好久了	0.400	haojiule	exact_rank_no_contains
+好羡慕	好羨慕	0.200	haoxianmu	exact_rank_no_contains
+很不错	很不錯	0.600	henbucuo	exact_rank_no_contains
+加油啊	加油啊	0.400	jiayoua	exact_rank_no_contains
+加油加油	加油加油	0.200	jiayoujiayou	exact_rank_no_contains
+解决不了	解決不了	0.600	jiejuebuliao	exact_rank_no_contains
+节日快乐	節日快樂	0.600	jierikuaile	exact_rank_no_contains
+结束了	結束了	0.600	jieshule	exact_rank_no_contains
+就是就是	就是就是	0.400	jiushijiushi	exact_rank_no_contains
+看得到	看得到	0.600	kandedao	exact_rank_no_contains
+来不及了	來不及了	0.600	laibujile	exact_rank_no_contains
+没办法啊	沒辦法啊	0.200	meibanfaa	exact_rank_no_contains
+没见过	沒見過	0.600	meijianguo	exact_rank_no_contains
+年纪大了	年紀大了	0.600	nianjidale	exact_rank_no_contains
+人太多了	人太多了	0.400	rentaiduole	exact_rank_no_contains
+上不了	上不了	0.600	shangbuliao	exact_rank_no_contains
+身体健康	身體健康	0.600	shentijiankang	exact_rank_no_contains
+收不到	收不到	0.600	shoubudao	exact_rank_no_contains
+睡不好	睡不好	0.600	shuibuhao	exact_rank_no_contains
+搜不到	搜不到	0.400	soubudao	exact_rank_no_contains
+算不算	算不算	0.600	suanbusuan	exact_rank_no_contains
+算了吧	算了吧	0.600	suanleba	exact_rank_no_contains
+太过分了	太過分了	0.400	taiguofenle	exact_rank_no_contains
+太恐怖了	太恐怖了	0.200	taikongbule	exact_rank_no_contains
+太无聊了	太無聊了	0.200	taiwuliaole	exact_rank_no_contains
+天天向上	天天向上	0.600	tiantianxiangshang	exact_rank_no_contains
+无所谓了	無所謂了	0.400	wusuoweile	exact_rank_no_contains
+晓得了	曉得了	0.200	xiaodele	exact_rank_no_contains
+休息休息	休息休息	0.400	xiuxixiuxi	exact_rank_no_contains
+用不用	用不用	0.400	yongbuyong	exact_rank_no_contains
+再说吧	再說吧	0.400	zaishuoba	exact_rank_no_contains
+再说了	再說了	0.600	zaishuole	exact_rank_no_contains
+早点睡	早點睡	0.200	zaodianshui	exact_rank_no_contains
+长大了	長大了	0.600	zhangdale	exact_rank_no_contains
+找不到了	找不到了	0.600	zhaobudaole	exact_rank_no_contains
+中秋快乐	中秋快樂	0.400	zhongqiukuaile	exact_rank_no_contains
+百多	百多	0.400	baiduo	exact_rank_no_contains
+半岁	半歲	0.400	bansui	exact_rank_no_contains
+本书	本書	0.600	benshu	exact_rank_no_contains
+点半	點半	0.600	dianban	exact_rank_no_contains
+点多	點多	0.600	dianduo	exact_rank_no_contains
+点后	點後	0.600	dianhou	exact_rank_no_contains
+点前	點前	0.600	dianqian	exact_rank_no_contains
+封信	封信	0.600	fengxin	exact_rank_no_contains
+个单	個單	0.199	gedan	exact_rank_no_contains
+个点	個點	0.600	gedian	exact_rank_no_contains
+根线	根線	0.400	genxian	exact_rank_no_contains
+个群	個群	0.200	gequn	exact_rank_no_contains
+个亿	個億	0.600	geyi	exact_rank_no_contains
+个字	個字	0.598	gezi	exact_rank_no_contains
+节课	節課	0.750	jieke	exact_rank_no_contains	0.727
+句话	句話	0.481	juhua	exact_rank_no_contains
+块多	塊多	0.200	kuaiduo	exact_rank_no_contains
+两部	兩部	0.600	liangbu	exact_rank_no_contains
+辆车	輛車	0.600	liangche	exact_rank_no_contains
+毛钱	毛錢	0.600	maoqian	exact_rank_no_contains
+每吨	每噸	0.600	meidun	exact_rank_no_contains
+每份	每份	0.600	meifen	exact_rank_no_contains
+米多	米多	0.400	miduo	exact_rank_no_contains
+年半	年半	0.600	nianban	exact_rank_no_contains
+千多	千多	0.400	qianduo	exact_rank_no_contains
+千块	千塊	0.200	qiankuai	exact_rank_no_contains
+三页	三頁	0.400	sanye	exact_rank_no_contains
+天内	天內	0.600	tiannei	exact_rank_no_contains
+万多	萬多	0.600	wanduo	exact_rank_no_contains
+万块	萬塊	0.600	wankuai	exact_rank_no_contains
+亿多	億多	0.279	yiduo	exact_rank_no_contains
+亿元	億元	0.207	yiyuan	exact_rank_no_contains
+月内	月內	0.600	yuenei	exact_rank_no_contains
+买哪个	買哪個	0.200	mainage	exact_rank_no_contains
+哪个版本	哪個版本	0.200	nagebanben	exact_rank_no_contains
+哪个公司	哪個公司	0.400	nagegongsi	exact_rank_no_contains
+哪个好	哪個好	0.600	nagehao	exact_rank_no_contains
+哪个是	哪個是	0.599	nageshi	exact_rank_no_contains
+是哪个	是哪個	0.600	shinage	exact_rank_no_contains
+选哪个	選哪個	0.400	xuannage	exact_rank_no_contains
+在哪个	在哪個	0.599	zainage	exact_rank_no_contains
+问个问题	問個問題	0.200	wengewenti	exact_rank_no_contains
+# Everyday words, 2026-12-05, of everyday conversation, the less frequent ones, that the general text seldom writes, by the same weights: at 2 or below, above a rarer word of their key where the general text writes them three times as often.
+不冻了	不凍了	0.002	budongle	exact_rank_no_contains
+不甘了	不甘了	0.002	buganle	exact_rank_no_contains
+不取了	不取了	0.002	buqule	exact_rank_no_contains
+步行吗	步行嗎	0.001	buxingma	exact_rank_no_contains
+愁死了	愁死了	0.002	chousile	exact_rank_no_contains
+臭死了	臭死了	0.000	chousile	exact_rank_no_contains
+到齐了	到齊了	0.002	daoqile	exact_rank_no_contains
+顶上了	頂上了	0.002	dingshangle	exact_rank_no_contains
+刚上了	剛上了	0.002	gangshangle	exact_rank_no_contains
+借书了	借書了	0.002	jieshule	exact_rank_no_contains
+就不卖	就不賣	0.002	jiubumai	exact_rank_no_contains
+揪出了	揪出了	0.002	jiuchule	exact_rank_no_contains
+就转了	就轉了	0.002	jiuzhuanle	exact_rank_no_contains
+居然卖	居然賣	0.002	juranmai	exact_rank_no_contains
+联上了	聯上了	0.002	lianshangle	exact_rank_no_contains
+卖不卖	賣不賣	0.002	maibumai	exact_rank_no_contains
+买那个	買那個	0.002	mainage	exact_rank_no_contains
+买那个	買那個	0.002	maineige	exact_rank_no_contains
+卖早了	賣早了	0.001	maizaole	exact_rank_no_contains
+慢慢抹	慢慢抹	0.002	manmanmo	exact_rank_no_contains
+没活了	沒活了	0.002	meihuole	exact_rank_no_contains
+没火了	沒火了	0.000	meihuole	exact_rank_no_contains
+魅惑了	魅惑了	0.001	meihuole	exact_rank_no_contains
+那个傻	那個傻	0.002	nagesha	exact_rank_no_contains
+那天有空	那天有空	0.001	natianyoukong	exact_rank_no_contains
+请补齐	請補齊	0.002	qingbuqi	exact_rank_no_contains
+酸了吧	酸了吧	0.002	suanleba	exact_rank_no_contains
+太高效了	太高效了	0.002	taigaoxiaole	exact_rank_no_contains
+太懵了	太懵了	0.001	taimengle	exact_rank_no_contains
+太萌了	太萌了	0.002	taimengle	exact_rank_no_contains
+探出来	探出來	0.002	tanchulai	exact_rank_no_contains
+谈出来	談出來	0.001	tanchulai	exact_rank_no_contains
+无聊吗	無聊嗎	0.002	wuliaoma	exact_rank_no_contains
+先麻烦	先麻煩	0.002	xianmafan	exact_rank_no_contains
+醒了吧	醒了吧	0.002	xingleba	exact_rank_no_contains
+选那个	選那個	0.002	xuannage	exact_rank_no_contains
+选那个	選那個	0.002	xuanneige	exact_rank_no_contains
+要的要的	要的要的	0.001	yaodeyaode	exact_rank_no_contains
+已经转了	已經轉了	0.002	yijingzhuanle	exact_rank_no_contains
+又撤了	又撤了	0.001	youchele	exact_rank_no_contains
+有人嘛	有人嘛	0.001	yourenma	exact_rank_no_contains
+有人骂	有人罵	0.002	yourenma	exact_rank_no_contains
+有书了	有書了	0.002	youshule	exact_rank_no_contains
+在说吧	在說吧	0.002	zaishuoba	exact_rank_no_contains
+在说了	在說了	0.002	zaishuole	exact_rank_no_contains
+怎么猜	怎麼猜	0.001	zenmecai	exact_rank_no_contains
+胀大了	脹大了	0.002	zhangdale	exact_rank_no_contains
+这个买家	這個買家	0.001	zhegemaijia	exact_rank_no_contains
+转回来了	轉回來了	0.001	zhuanhuilaile	exact_rank_no_contains
+才惨	才慘	0.002	caican	exact_rank_no_contains
+惨呀	慘呀	0.002	canya	exact_rank_no_contains
+成啊	成啊	0.002	chenga	exact_rank_no_contains
+愁啊	愁啊	0.000	choua	exact_rank_no_contains
+更傻	更傻	0.002	gengsha	exact_rank_no_contains
+够啊	夠啊	0.002	goua	exact_rank_no_contains
+贵吧	貴吧	0.281	guiba	exact_rank_no_contains
+贵不	貴不	0.002	guibu	exact_rank_no_contains
+汗啊	汗啊	0.001	hana	exact_rank_no_contains
+很嗲	很嗲	0.002	hendia	exact_rank_no_contains
+卡啊	卡啊	0.002	kaa	exact_rank_no_contains
+亏啊	虧啊	0.002	kuia	exact_rank_no_contains
+帅吧	帥吧	0.002	shuaiba	exact_rank_no_contains
+太牛	太牛	0.002	tainiu	exact_rank_no_contains
+晕菜	暈菜	0.002	yuncai	exact_rank_no_contains
+真惨	真慘	0.002	zhencan	exact_rank_no_contains
+真猛	真猛	0.002	zhenmeng	exact_rank_no_contains
+真晕	真暈	0.002	zhenyun	exact_rank_no_contains
+赚啊	賺啊	0.002	zhuana	exact_rank_no_contains
+赚啦	賺啦	0.002	zhuanla	exact_rank_no_contains
+不啊	不啊	0.003	bua	exact_rank_no_contains
+等呗	等唄	0.002	dengbei	exact_rank_no_contains
+好哈	好哈	0.002	haoha	exact_rank_no_contains
+好噢	好噢	0.002	haoo	exact_rank_no_contains
+毛啊	毛啊	0.002	maoa	exact_rank_no_contains
+没啊	沒啊	0.002	meia	exact_rank_no_contains
+没呢	沒呢	0.002	meine	exact_rank_no_contains
+是哦	是哦	0.002	shio	exact_rank_no_contains
+先吧	先吧	0.201	xianba	exact_rank_no_contains
+有哦	有哦	0.002	youo	exact_rank_no_contains
+有呀	有呀	0.001	youya	exact_rank_no_contains
+晕哦	暈哦	0.002	yuno	exact_rank_no_contains
+在啊	在啊	0.002	zaia	exact_rank_no_contains
+在吧	在吧	0.002	zaiba	exact_rank_no_contains
+在嘛	在嘛	0.002	zaima	exact_rank_no_contains
+在么	在麼	0.002	zaime	exact_rank_no_contains
+早呢	早呢	0.002	zaone	exact_rank_no_contains
+早说	早說	0.002	zaoshuo	exact_rank_no_contains
+作啊	作啊	0.001	zuoa	exact_rank_no_contains
+熬吧	熬吧	0.002	aoba	exact_rank_no_contains
+传个	傳個	0.002	chuange	exact_rank_no_contains
+传完	傳完	0.001	chuanwan	exact_rank_no_contains
+凑满	湊滿	0.002	couman	exact_rank_no_contains
+汗了	汗了	0.003	hanle	exact_rank_no_contains
+快买	快買	0.002	kuaimai	exact_rank_no_contains
+狂买	狂買	0.002	kuangmai	exact_rank_no_contains
+没试	沒試	0.002	meishi	exact_rank_no_contains
+全换	全換	0.002	quanhuan	exact_rank_no_contains
+捂到	捂到	0.002	wudao	exact_rank_no_contains
+要踢	要踢	0.002	yaoti	exact_rank_no_contains
+晕到	暈到	0.002	yundao	exact_rank_no_contains
+啥车	啥車	0.400	shache	exact_rank_no_contains
+小赌	小賭	0.002	xiaodu	exact_rank_no_contains
+芯儿	芯兒	0.002	xiner	exact_rank_no_contains
+恭喜啊	恭喜啊	0.601	gongxia	exact_rank_no_contains
+太恐怖	太恐怖	0.641	taikongbu	exact_rank_no_contains
+真的嘛	真的嘛	0.002	zhendema	exact_rank_no_contains
+不聊了	不聊了	0.002	buliaole	exact_rank_no_contains
+不行嘛	不行嘛	0.002	buxingma	exact_rank_no_contains
+才几十	才幾十	0.002	caijishi	exact_rank_no_contains
+丑死了	醜死了	0.001	chousile	exact_rank_no_contains
+出掉了	出掉了	0.002	chudiaole	exact_rank_no_contains
+回来聊	回來聊	0.002	huilailiao	exact_rank_no_contains
+尽量吧	儘量吧	0.600	jinliangba	exact_rank_no_contains
+居然买	居然買	0.001	juranmai	exact_rank_no_contains
+看看先	看看先	0.002	kankanxian	exact_rank_no_contains
+考理论	考理論	0.002	kaolilun	exact_rank_no_contains
+快了吧	快了吧	0.002	kuaileba	exact_rank_no_contains
+卖电脑	賣電腦	0.002	maidiannao	exact_rank_no_contains
+买早了	買早了	0.002	maizaole	exact_rank_no_contains
+冒个泡	冒個泡	0.002	maogepao	exact_rank_no_contains
+没货了	沒貨了	0.003	meihuole	exact_rank_no_contains
+没停过	沒停過	0.002	meitingguo	exact_rank_no_contains
+明天回	明天回	0.200	mingtianhui	exact_rank_no_contains
+哪个啊	哪個啊	0.002	neigea	exact_rank_no_contains
+然后咧	然後咧	0.002	ranhoulie	exact_rank_no_contains
+太搞了	太搞了	0.002	taigaole	exact_rank_no_contains
+无聊嘛	無聊嘛	0.001	wuliaoma	exact_rank_no_contains
+下下周	下下週	0.002	xiaxiazhou	exact_rank_no_contains
+辛苦哦	辛苦哦	0.002	xinkuo	exact_rank_no_contains
+一定见	一定見	0.002	yidingjian	exact_rank_no_contains
+一下先	一下先	0.002	yixiaxian	exact_rank_no_contains
+有不有	有不有	0.002	youbuyou	exact_rank_no_contains
+有车了	有車了	0.002	youchele	exact_rank_no_contains
+怎么才	怎麼才	0.002	zenmecai	exact_rank_no_contains
+不急不急	不急不急	0.002	bujibuji	exact_rank_no_contains
+不清楚哦	不清楚哦	0.002	buqingchuo	exact_rank_no_contains
+不着急啊	不著急啊	0.002	buzhaojia	exact_rank_no_contains
+快到期了	快到期了	0.002	kuaidaoqile	exact_rank_no_contains
+买不起啊	買不起啊	0.002	maibuqia	exact_rank_no_contains
+没问题啊	沒問題啊	0.002	meiwentia	exact_rank_no_contains
+哪里的消息	哪裡的消息	0.002	nalidexiaoxi	exact_rank_no_contains
+那是那是	那是那是	0.002	nashinashi	exact_rank_no_contains
+哪天有空	哪天有空	0.002	natianyoukong	exact_rank_no_contains
+伤自尊了	傷自尊了	0.002	shangzizunle	exact_rank_no_contains
+小赌怡情	小賭怡情	0.002	xiaoduyiqing	exact_rank_no_contains
+洗洗更健康	洗洗更健康	0.002	xixigengjiankang	exact_rank_no_contains
+要得要得	要得要得	0.002	yaodeyaode	exact_rank_no_contains
+已经卖了	已經賣了	0.002	yijingmaile	exact_rank_no_contains
+有道理啊	有道理啊	0.002	youdaolia	exact_rank_no_contains
+这个卖家	這個賣家	0.002	zhegemaijia	exact_rank_no_contains
+赚回来了	賺回來了	0.002	zhuanhuilaile	exact_rank_no_contains
+昨晚通宵	昨晚通宵	0.002	zuowantongxiao	exact_rank_no_contains
+阿哦	阿哦	0.002	a'o	exact_rank_no_contains
+奥对	奧對	0.002	aodui	exact_rank_no_contains
+八错	八錯	0.002	bacuo	exact_rank_no_contains
+杯具了	杯具了	0.002	beijule	exact_rank_no_contains
+表急	表急	0.002	biaoji	exact_rank_no_contains
+表怕	表怕	0.002	biaopa	exact_rank_no_contains
+都木有	都木有	0.002	doumuyou	exact_rank_no_contains
+给偶	給偶	0.002	geiou	exact_rank_no_contains
+还木有	還木有	0.002	haimuyou	exact_rank_no_contains
+狂汗	狂汗	0.002	kuanghan	exact_rank_no_contains
+狂晕	狂暈	0.002	kuangyun	exact_rank_no_contains
+勒个	勒個	0.002	leige	exact_rank_no_contains
+米兔	米兔	0.970	mitu	exact_rank_no_contains
+鸟毛	鳥毛	0.002	niaomao	exact_rank_no_contains
+偶去	偶去	0.002	ouqu	exact_rank_no_contains
+偶是	偶是	0.002	oushi	exact_rank_no_contains
+偶也	偶也	0.002	ouye	exact_rank_no_contains
+偶在	偶在	0.002	ouzai	exact_rank_no_contains
+去鸟	去鳥	0.002	quniao	exact_rank_no_contains
+是滴	是滴	0.598	shidi	exact_rank_no_contains
+算鸟	算鳥	0.002	suanniao	exact_rank_no_contains
+完鸟	完鳥	0.002	wanniao	exact_rank_no_contains
+我挂	我掛	0.001	wogua	exact_rank_no_contains
+我汗	我汗	0.002	wohan	exact_rank_no_contains
+洋盘	洋盤	0.002	yangpan	exact_rank_no_contains
+走鸟	走鳥	0.002	zouniao	exact_rank_no_contains
+倒桩	倒樁	0.498	daozhuang	exact_rank_no_contains
+玩魔兽	玩魔獸	0.002	wanmoshou	exact_rank_no_contains
+无敌兔	無敵兔	0.002	wuditu	exact_rank_no_contains
+多谢多谢	多謝多謝	0.002	duoxieduoxie	exact_rank_no_contains
+还不睡	還不睡	0.002	haibushui	exact_rank_no_contains
+可怜的娃	可憐的娃	0.002	keliandewa	exact_rank_no_contains
+厉害厉害	厲害厲害	0.002	lihailihai	exact_rank_no_contains
+佩服佩服	佩服佩服	0.002	peifupeifu	exact_rank_no_contains
+期待期待	期待期待	0.002	qidaiqidai	exact_rank_no_contains
+辛苦辛苦	辛苦辛苦	0.002	xinkuxinku	exact_rank_no_contains
+哪个啊	哪個啊	0.002	nagea	exact_rank_no_contains
+佩吗	佩嗎	0.000	peima	exact_rank_no_contains
+培完	培完	0.000	peiwan	exact_rank_no_contains
+# Weighted anew on 2026-12-05 (the conversation batch): words of its keys that an old hand list or a source weighted far above their use (㧟了, 报效, 补货, 电板, 第二章, 匪浅, 拂拭, 浮尸, 浮石, 个子, 歌子, 鸽子, 海归, 海龟, 核仁, 浇上, 脚伤, 结课, 极前, 极浅, 旧制, 咖哩, 苦思, 美事, 跑调, 牵住, 钳住, 轻舟, 煞车, 神手, 身手, 授信, 收心, 私聊, 薪金, 要跪, 椰菜, 医托, 一箱, 异香, 一员, 议院, 译员, 遗愿, 异族, 遗族, 莜麦, 运道, 再急, 作乐).
+㧟了	擓了	0.001	kuaile	exact_rank
+报效	報效	0.745	baoxiao	exact_rank
+补货	補貨	0.823	buhuo	exact_rank
+电板	電板	0.200	dianban	exact_rank
+第二章	第二章	0.599	dierzhang	exact_rank
+匪浅	匪淺	0.400	feiqian	exact_rank
+拂拭	拂拭	0.221	fushi	exact_rank
+浮尸	浮屍	0.222	fushi	exact_rank
+浮石	浮石	0.223	fushi	exact_rank
+个子	個子	0.599	gezi	exact_rank
+歌子	歌子	0.597	gezi	exact_rank
+鸽子	鴿子	0.600	gezi	exact_rank
+海归	海歸	0.600	haigui	exact_rank
+海龟	海龜	0.599	haigui	exact_rank
+核仁	核仁	0.400	heren	exact_rank
+浇上	澆上	0.277	jiaoshang	exact_rank
+脚伤	腳傷	0.278	jiaoshang	exact_rank
+结课	結課	0.259	jieke	exact_rank
+极前	極前	0.002	jiqian	exact_rank
+极浅	極淺	0.200	jiqian	exact_rank
+旧制	舊制	0.357	jiuzhi	exact_rank
+咖哩	咖哩	0.600	kali	exact_rank
+苦思	苦思	0.400	kusi	exact_rank
+美事	美事	0.400	meishi	exact_rank
+跑调	跑調	0.400	paodiao	exact_rank
+牵住	牽住	0.400	qianzhu	exact_rank
+钳住	鉗住	0.200	qianzhu	exact_rank
+轻舟	輕舟	0.125	qingzhou	exact_rank
+煞车	煞車	0.399	shache	exact_rank
+神手	神手	0.200	shenshou	exact_rank
+身手	身手	0.600	shenshou	exact_rank
+授信	授信	0.445	shouxin	exact_rank
+收心	收心	0.600	shouxin	exact_rank
+私聊	私聊	0.600	siliao	exact_rank
+薪金	薪金	0.278	xinjin	exact_rank
+要跪	要跪	0.002	yaogui	exact_rank
+椰菜	椰菜	0.113	yecai	exact_rank
+医托	醫托	0.400	yituo	exact_rank
+一箱	一箱	0.238	yixiang	exact_rank
+异香	異香	0.005	yixiang	exact_rank
+一员	一員	0.208	yiyuan	exact_rank
+议院	議院	0.204	yiyuan	exact_rank
+译员	譯員	0.205	yiyuan	exact_rank
+遗愿	遺願	0.206	yiyuan	exact_rank
+异族	異族	0.598	yizu	exact_rank
+遗族	遺族	0.200	yizu	exact_rank
+莜麦	莜麥	0.400	youmai	exact_rank
+运道	運道	0.200	yundao	exact_rank
+再急	再急	0.199	zaiji	exact_rank
+作乐	作樂	0.400	zuole	exact_rank
