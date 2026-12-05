@@ -4069,7 +4069,6 @@
 第十一章	第十一章	0.01
 余辉	餘輝	0.01
 西下	西下	0.01
-斜照	斜照	0.01
 二零一二年	二零一二年	0.01
 一颤	一顫	0.01
 下学期	下學期	0.01
@@ -4623,7 +4622,6 @@
 凉菜	涼菜	0.01
 小锤子	小錘子	0.01
 湿巾	濕巾	0.01
-补妆	補妝	0.01
 二十七号	二十七號	0.01
 轮不到	輪不到	0.01
 高挂	高掛	0.01
@@ -4821,7 +4819,6 @@
 跟读	跟讀	0.01
 认真劲	認真勁	0.01
 盘头发	盤頭發	0.01
-盘发	盤發	0.01
 手酸	手痠	0.01
 蓝莓汁	藍莓汁	0.01
 美剧	美劇	0.01
@@ -4898,7 +4895,6 @@
 蒙对	蒙對	0.01
 年尾	年尾	0.01
 草莓糖	草莓糖	0.01
-唇色	唇色	0.01
 白葡萄酒	白葡萄酒	0.01
 枝梢	枝梢	0.01
 现卖现做	現賣現做	0.01
@@ -6878,7 +6874,6 @@
 窃窃	竊竊	0.01
 换汇	換匯	0.01
 金框	金框	0.01
-发饰	髮飾	0.01
 矢车菊	矢車菊	0.01
 偏头	偏頭	0.01
 帆布包	帆布包	0.01
@@ -7032,7 +7027,6 @@
 弥久	彌久	0.01
 滑入	滑入	0.01
 扳倒	扳倒	0.01
-遮瑕	遮瑕	0.01
 闷气	悶氣	0.01
 微酸	微酸	0.01
 未平	未平	0.01
@@ -7105,7 +7099,6 @@
 为本	爲本	0.01
 双手合十	雙手合十	0.01
 摘清	摘清	0.01
-烟味	煙味	0.01
 微颤	微顫	0.01
 绞紧	絞緊	0.01
 徒留	徒留	0.01
@@ -7137,7 +7130,6 @@
 温声细语	溫聲細語	0.01
 四口	四口	0.01
 猛子	猛子	0.01
-脱妆	脫妝	0.01
 肤若凝脂	膚若凝脂	0.01
 指缝	指縫	0.01
 侧厅	側廳	0.01
@@ -8714,7 +8706,6 @@
 留评	留評	0.01
 安全系数	安全係數	0.01
 跑没了	跑沒了	0.01
-编发	編髮	0.01
 长歪	長歪	0.01
 无语凝噎	無語凝噎	0.01
 避而不答	避而不答	0.01
@@ -9763,7 +9754,6 @@
 同档次	同檔次	0.01
 迷失自我	迷失自我	0.01
 冲天炮	沖天炮	0.01
-裸妆	裸妝	0.01
 长舒一口气	長舒一口氣	0.01
 越挫越勇	越挫越勇	0.01
 老实人	老實人	0.01
@@ -10449,7 +10439,6 @@
 距离感	距離感	0.01
 胡天胡地	胡天胡地	0.01
 水润	水潤	0.01
-粉底液	粉底液	0.01
 妆成	妝成	0.01
 急报	急報	0.01
 购书卡	購書卡	0.01
@@ -10607,7 +10596,6 @@
 挡板	擋板	0.01
 滑不溜手	滑不溜手	0.01
 强雷阵雨	強雷陣雨	0.01
-春招	春招	0.01
 闻道有先后	聞道有先後	0.01
 术业有专攻	術業有專攻	0.01
 强强合并	強強合並	0.01
@@ -39912,3 +39900,211 @@
 译介	譯介	0.279	yijie	exact_rank
 暂代	暫代	0.200	zandai	exact_rank
 攒动	攢動	0.600	zandong	exact_rank
+# Everyday words, 2026-12-04, the more frequent ones: the user's 大招, 小招, 无招, 有招, 憋大招, 放大招, 用大招, 见招 and 拆招, the saying 无招胜有招 and 定妆 and 试妆, and their kinds the lexicon lacked: 招 as a move or a trick after what kind of move it is, a verb, a numeral or a demonstrative, and a verb before 大招, the ultimate move of a game (单招 and 教招 of admissions and recruitment among them), and 想找 and 老赵, which their keys lacked; makeup and styling: 妆 after a verb, after what kind of makeup it is and before what it has (上妆, 眼妆, 美妆, 妆面), and the tools, products and terms of makeup (定妆粉, 卸妆油, 化妆刷, 修容, 服化道), with 防撞, 晚装 and 素装 of their keys, weighted by the general text where they stand as words (600, 400 or 200; a requested word 200 at least), under every more frequent word of their key unless everyday conversation writes them far more often.
+憋大招	憋大招	0.200	biedazhao	exact_rank_no_contains
+放大招	放大招	0.400	fangdazhao	exact_rank_no_contains
+用大招	用大招	0.200	yongdazhao	exact_rank_no_contains
+单招	單招	0.600	danzhao	exact_rank_no_contains
+几招	幾招	0.600	jizhao	exact_rank_no_contains
+两招	兩招	0.400	liangzhao	exact_rank_no_contains
+三招	三招	0.400	sanzhao	exact_rank_no_contains
+怪招	怪招	0.200	guaizhao	exact_rank_no_contains
+狠招	狠招	0.200	henzhao	exact_rank_no_contains
+昏招	昏招	0.200	hunzhao	exact_rank_no_contains
+奇招	奇招	0.400	qizhao	exact_rank_no_contains
+杀招	殺招	0.200	shazhao	exact_rank_no_contains
+实招	實招	0.600	shizhao	exact_rank_no_contains
+损招	損招	0.200	sunzhao	exact_rank_no_contains
+硬招	硬招	0.200	yingzhao	exact_rank_no_contains
+阴招	陰招	0.200	yinzhao	exact_rank_no_contains
+真招	真招	0.380	zhenzhao	exact_rank_no_contains
+半永久	半永久	0.400	banyongjiu	exact_rank_no_contains
+唇彩	唇彩	0.999	chuncai	exact_rank_no_contains
+搓泥	搓泥	0.200	cuoni	exact_rank_no_contains
+定妆照	定妝照	0.200	dingzhuangzhao	exact_rank_no_contains
+豆沙色	豆沙色	0.200	doushase	exact_rank_no_contains
+粉底霜	粉底霜	0.200	fendishuang	exact_rank_no_contains
+服化道	服化道	0.200	fuhuadao	exact_rank_no_contains
+化妆镜	化妝鏡	0.200	huazhuangjing	exact_rank_no_contains
+化妆技巧	化妝技巧	0.200	huazhuangjiqiao	exact_rank_no_contains
+化妆棉	化妝棉	0.600	huazhuangmian	exact_rank_no_contains
+化妆刷	化妝刷	0.200	huazhuangshua	exact_rank_no_contains
+化妆台	化妝臺	0.200	huazhuangtai	exact_rank_no_contains
+假睫毛	假睫毛	0.400	jiajiemao	exact_rank_no_contains
+卡粉	卡粉	0.200	kafen	exact_rank_no_contains
+眉粉	眉粉	0.104	meifen	exact_rank_no_contains
+美睫	美睫	0.698	meijie	exact_rank_no_contains
+眉形	眉形	0.400	meixing	exact_rank_no_contains
+美妆博主	美妝博主	0.400	meizhuangbozhu	exact_rank_no_contains
+美妆蛋	美妝蛋	0.200	meizhuangdan	exact_rank_no_contains
+蜜粉	蜜粉	0.400	mifen	exact_rank_no_contains
+散粉	散粉	0.400	sanfen	exact_rank_no_contains
+试色	試色	0.561	shise	exact_rank_no_contains
+双眼皮贴	雙眼皮貼	0.200	shuangyanpitie	exact_rank_no_contains
+素颜霜	素顏霜	0.200	suyanshuang	exact_rank_no_contains
+纹眉	紋眉	0.400	wenmei	exact_rank_no_contains
+卸妆膏	卸妝膏	0.200	xiezhuanggao	exact_rank_no_contains
+卸妆水	卸妝水	0.200	xiezhuangshui	exact_rank_no_contains
+卸妆油	卸妝油	0.400	xiezhuangyou	exact_rank_no_contains
+修眉	修眉	0.910	xiumei	exact_rank_no_contains
+修容	修容	0.400	xiurong	exact_rank_no_contains
+眼影盘	眼影盤	0.200	yanyingpan	exact_rank_no_contains
+眼影刷	眼影刷	0.200	yanyingshua	exact_rank_no_contains
+妆前乳	妝前乳	0.200	zhuangqianru	exact_rank_no_contains
+防撞	防撞	0.600	fangzhuang	exact_rank_no_contains
+老赵	老趙	0.600	laozhao	exact_rank_no_contains
+素装	素裝	0.200	suzhuang	exact_rank_no_contains
+晚装	晚裝	0.200	wanzhuang	exact_rank_no_contains
+想找	想找	0.600	xiangzhao	exact_rank_no_contains
+大招	大招	0.600	dazhao	exact_rank_no_contains
+无招	無招	0.200	wuzhao	exact_rank_no_contains
+无招胜有招	無招勝有招	0.200	wuzhaoshengyouzhao	exact_rank_no_contains
+小招	小招	0.114	xiaozhao	exact_rank_no_contains
+有招	有招	0.710	youzhao	exact_rank_no_contains
+拆招	拆招	0.200	chaizhao	exact_rank_no_contains
+见招	見招	0.200	jianzhao	exact_rank_no_contains
+教招	教招	0.600	jiaozhao	exact_rank_no_contains
+想招	想招	0.200	xiangzhao	exact_rank_no_contains
+妆发	妝發	0.200	zhuangfa	exact_rank_no_contains
+妆感	妝感	0.200	zhuanggan	exact_rank_no_contains
+妆后	妝後	0.200	zhuanghou	exact_rank_no_contains
+妆镜	妝鏡	0.200	zhuangjing	exact_rank_no_contains
+妆面	妝面	0.400	zhuangmian	exact_rank_no_contains
+妆前	妝前	0.200	zhuangqian	exact_rank_no_contains
+妆台	妝臺	0.200	zhuangtai	exact_rank_no_contains
+妆效	妝效	0.200	zhuangxiao	exact_rank_no_contains
+残妆	殘妝	0.200	canzhuang	exact_rank_no_contains
+唇妆	唇妝	0.400	chunzhuang	exact_rank_no_contains
+底妆	底妝	0.600	dizhuang	exact_rank_no_contains
+美妆	美妝	0.999	meizhuang	exact_rank_no_contains
+晚妆	晚妝	0.199	wanzhuang	exact_rank_no_contains
+新妆	新妝	0.177	xinzhuang	exact_rank_no_contains
+眼妆	眼妝	0.600	yanzhuang	exact_rank_no_contains
+艳妆	豔妝	0.200	yanzhuang	exact_rank_no_contains
+持妆	持妝	0.200	chizhuang	exact_rank_no_contains
+带妆	帶妝	0.200	daizhuang	exact_rank_no_contains
+定妆	定妝	0.437	dingzhuang	exact_rank_no_contains
+上妆	上妝	0.400	shangzhuang	exact_rank_no_contains
+试妆	試妝	0.200	shizhuang	exact_rank_no_contains
+# Everyday words, 2026-12-04, the less frequent ones (招 as a move after what kind of move it is, a verb, a numeral or a demonstrative, and a verb before 大招; makeup and styling words), that the general text seldom writes, by the same weights: at 2 or below, above a rarer word of their key where the general text writes them three times as often.
+出大招	出大招	0.002	chudazhao	exact_rank_no_contains
+发大招	發大招	0.002	fadazhao	exact_rank_no_contains
+开大招	開大招	0.002	kaidazhao	exact_rank_no_contains
+攒大招	攢大招	0.002	zandazhao	exact_rank_no_contains
+每招	每招	0.002	meizhao	exact_rank_no_contains
+暗招	暗招	0.001	anzhao	exact_rank_no_contains
+臭招	臭招	0.002	chouzhao	exact_rank_no_contains
+蠢招	蠢招	0.002	chunzhao	exact_rank_no_contains
+毒招	毒招	0.002	duzhao	exact_rank_no_contains
+好招	好招	0.281	haozhao	exact_rank_no_contains
+贱招	賤招	0.002	jianzhao	exact_rank_no_contains
+旧招	舊招	0.002	jiuzhao	exact_rank_no_contains
+快招	快招	0.002	kuaizhao	exact_rank_no_contains
+烂招	爛招	0.002	lanzhao	exact_rank_no_contains
+老招	老招	0.002	laozhao	exact_rank_no_contains
+猛招	猛招	0.002	mengzhao	exact_rank_no_contains
+明招	明招	0.002	mingzhao	exact_rank_no_contains
+前招	前招	0.002	qianzhao	exact_rank_no_contains
+巧招	巧招	0.002	qiaozhao	exact_rank_no_contains
+软招	軟招	0.002	ruanzhao	exact_rank_no_contains
+歪招	歪招	0.002	waizhao	exact_rank_no_contains
+先招	先招	0.002	xianzhao	exact_rank_no_contains
+险招	險招	0.003	xianzhao	exact_rank_no_contains
+邪招	邪招	0.002	xiezhao	exact_rank_no_contains
+虚招	虛招	0.002	xuzhao	exact_rank_no_contains
+彩妆盘	彩妝盤	0.002	caizhuangpan	exact_rank_no_contains
+持妆力	持妝力	0.002	chizhuangli	exact_rank_no_contains
+唇泥	唇泥	0.002	chunni	exact_rank_no_contains
+定装	定裝	0.002	dingzhuang	exact_rank_no_contains
+定妆粉	定妝粉	0.002	dingzhuangfen	exact_rank_no_contains
+定妆喷雾	定妝噴霧	0.002	dingzhuangpenwu	exact_rank_no_contains
+定装照	定裝照	0.002	dingzhuangzhao	exact_rank_no_contains
+浮粉	浮粉	0.002	fufen	exact_rank_no_contains
+跟妆师	跟妝師	0.002	genzhuangshi	exact_rank_no_contains
+化妆蛋	化妝蛋	0.002	huazhuangdan	exact_rank_no_contains
+化妆教程	化妝教程	0.002	huazhuangjiaocheng	exact_rank_no_contains
+化妆箱	化妝箱	0.002	huazhuangxiang	exact_rank_no_contains
+美妆店	美妝店	0.002	meizhuangdian	exact_rank_no_contains
+腮红刷	腮紅刷	0.002	saihongshua	exact_rank_no_contains
+试妆照	試妝照	0.002	shizhuangzhao	exact_rank_no_contains
+伪素颜	偽素顏	0.002	weisuyan	exact_rank_no_contains
+卸妆巾	卸妝巾	0.002	xiezhuangjin	exact_rank_no_contains
+卸妆棉	卸妝棉	0.002	xiezhuangmian	exact_rank_no_contains
+卸妆乳	卸妝乳	0.002	xiezhuangru	exact_rank_no_contains
+新娘跟妆	新娘跟妝	0.002	xinnianggenzhuang	exact_rank_no_contains
+修容盘	修容盤	0.002	xiurongpan	exact_rank_no_contains
+遮瑕液	遮瑕液	0.002	zhexiaye	exact_rank_no_contains
+直板夹	直板夾	0.002	zhibanjia	exact_rank_no_contains
+变招	變招	0.002	bianzhao	exact_rank_no_contains
+藏招	藏招	0.002	cangzhao	exact_rank_no_contains
+放招	放招	0.002	fangzhao	exact_rank_no_contains
+发招	發招	0.002	fazhao	exact_rank_no_contains
+亮招	亮招	0.002	liangzhao	exact_rank_no_contains
+留招	留招	0.002	liuzhao	exact_rank_no_contains
+破招	破招	0.002	pozhao	exact_rank_no_contains
+使招	使招	0.002	shizhao	exact_rank_no_contains
+套招	套招	0.002	taozhao	exact_rank_no_contains
+偷招	偷招	0.002	touzhao	exact_rank_no_contains
+喂招	喂招	0.002	weizhao	exact_rank_no_contains
+学招	學招	0.002	xuezhao	exact_rank_no_contains
+用招	用招	0.002	yongzhao	exact_rank_no_contains
+妆娘	妝娘	0.002	zhuangniang	exact_rank_no_contains
+妆品	妝品	0.002	zhuangpin	exact_rank_no_contains
+半妆	半妝	0.002	banzhuang	exact_rank_no_contains
+晨妆	晨妝	0.002	chenzhuang	exact_rank_no_contains
+复古妆	復古妝	0.002	fuguzhuang	exact_rank_no_contains
+韩妆	韓妝	0.002	hanzhuang	exact_rank_no_contains
+花妆	花妝	0.002	huazhuang	exact_rank_no_contains
+面妆	面妝	0.002	mianzhuang	exact_rank_no_contains
+欧美妆	歐美妝	0.002	oumeizhuang	exact_rank_no_contains
+全妆	全妝	0.002	quanzhuang	exact_rank_no_contains
+日常妆	日常妝	0.002	richangzhuang	exact_rank_no_contains
+晒伤妆	曬傷妝	0.002	shaishangzhuang	exact_rank_no_contains
+少女妆	少女妝	0.002	shaonvzhuang	exact_rank_no_contains
+生活妆	生活妝	0.002	shenghuozhuang	exact_rank_no_contains
+素颜妆	素顏妝	0.002	suyanzhuang	exact_rank_no_contains
+素妆	素妝	0.002	suzhuang	exact_rank_no_contains
+特效妆	特效妝	0.002	texiaozhuang	exact_rank_no_contains
+晚宴妆	晚宴妝	0.002	wanyanzhuang	exact_rank_no_contains
+舞台妆	舞臺妝	0.002	wutaizhuang	exact_rank_no_contains
+心机妆	心機妝	0.002	xinjizhuang	exact_rank_no_contains
+新娘妆	新娘妝	0.002	xinniangzhuang	exact_rank_no_contains
+戏妆	戲妝	0.002	xizhuang	exact_rank_no_contains
+学生妆	學生妝	0.002	xueshengzhuang	exact_rank_no_contains
+宴会妆	宴會妝	0.002	yanhuizhuang	exact_rank_no_contains
+影视妆	影視妝	0.002	yingshizhuang	exact_rank_no_contains
+掉妆	掉妝	0.002	diaozhuang	exact_rank_no_contains
+仿妆	仿妝	0.002	fangzhuang	exact_rank_no_contains
+改妆	改妝	0.002	gaizhuang	exact_rank_no_contains
+跟妆	跟妝	0.002	genzhuang	exact_rank_no_contains
+换妆	換妝	0.002	huanzhuang	exact_rank_no_contains
+晕妆	暈妝	0.002	yunzhuang	exact_rank_no_contains
+# Weighted anew on 2026-12-04: the words of the batch's keys at an import weight by the general text (编发, 补妆, 蠢才, 蠢材, 唇色, 春色, 纯色, 春招, 发式, 发饰, 法事, 粉底液, 化装, 裸妆, 盘发, 头饰, 投师, 投石, 脱妆, 斜照, 烟味, 眼尾, 眼影, 遮瑕, 妆扮, 妆点, 壮士, 妆饰).
+编发	編髮	0.999	bianfa	exact_rank
+补妆	補妝	0.239	buzhuang	exact_rank
+蠢才	蠢才	0.200	chuncai	exact_rank
+蠢材	蠢材	0.199	chuncai	exact_rank
+唇色	唇色	0.400	chunse	exact_rank
+春色	春色	0.600	chunse	exact_rank
+纯色	純色	0.599	chunse	exact_rank
+春招	春招	0.600	chunzhao	exact_rank
+发式	髮式	0.400	fashi	exact_rank
+发饰	髮飾	0.479	fashi	exact_rank
+法事	法事	0.478	fashi	exact_rank
+粉底液	粉底液	0.600	fendiye	exact_rank
+化装	化裝	0.600	huazhuang	exact_rank
+裸妆	裸妝	0.185	luozhuang	exact_rank
+盘发	盤發	0.372	panfa	exact_rank
+头饰	頭飾	0.600	toushi	exact_rank
+投师	投師	0.200	toushi	exact_rank
+投石	投石	0.400	toushi	exact_rank
+脱妆	脫妝	0.400	tuozhuang	exact_rank
+斜照	斜照	0.400	xiezhao	exact_rank
+烟味	煙味	0.600	yanwei	exact_rank
+眼尾	眼尾	0.599	yanwei	exact_rank
+眼影	眼影	0.991	yanying	exact_rank
+遮瑕	遮瑕	0.600	zhexia	exact_rank
+妆扮	妝扮	0.400	zhuangban	exact_rank
+妆点	妝點	0.400	zhuangdian	exact_rank
+壮士	壯士	0.479	zhuangshi	exact_rank
+妆饰	妝飾	0.200	zhuangshi	exact_rank

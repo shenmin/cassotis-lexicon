@@ -8285,7 +8285,7 @@ bianduoyubao	贬多于褒	260
 biane	匾额	965
 biane	扁额	1
 bianfa	变法	1000
-bianfa	编发	10
+bianfa	编发	999
 bianfan	便饭	612
 bianfang	变方	700
 bianfang	边防	533
@@ -13942,7 +13942,7 @@ buzhu	不住	1000
 buzhu	补助	440
 buzhu	不注	117
 buzhu	不主	61
-buzhuang	补妆	10
+buzhuang	补妆	239
 buzhuangnanqiangbuhuitou	不撞南墙不回头	348
 buzhuguchang	不主故常	387
 buzhuhao	不拄好	640
@@ -21348,8 +21348,8 @@ chunbian	唇边	10
 chunbing	春饼	366
 chunbo	春播	421
 chuncai	莼菜	1000
-chuncai	蠢才	1
-chuncai	蠢材	1
+chuncai	蠢才	200
+chuncai	蠢材	199
 chuncan	春蚕	482
 chuncandaosisifangjin	春蚕到死丝方尽	647
 chuncen	春岑	198
@@ -21509,9 +21509,9 @@ chunrikuangre	春日狂热	580
 chunrixiang	春日乡	174
 chunrizao	春日造	600
 chunrongdanbai	醇溶蛋白	570
-chunse	春色	85
-chunse	纯色	46
-chunse	唇色	10
+chunse	春色	600
+chunse	纯色	599
+chunse	唇色	400
 chunsemanyuan	春色满园	531
 chunseyanyan	纯色岩燕	260
 chunseyinglai	春色樱濑	534
@@ -21607,7 +21607,7 @@ chunyu	淳于	587
 chunyu	春雨	407
 chunyun	春运	403
 chunyuyi	淳于意	469
-chunzhao	春招	10
+chunzhao	春招	600
 chunzhen	纯真	551
 chunzhenbowuguan	纯真博物馆	526
 chunzhenchuanqi	纯真传奇	538
@@ -38064,10 +38064,10 @@ fashexingyun	发射星云	260
 fashezhan	发射站	394
 fashi	发誓	775
 fashi	法式	480
-fashi	法事	81
+fashi	法事	478
 fashi	法师	776
-fashi	发饰	10
-fashi	发式	1
+fashi	发饰	479
+fashi	发式	400
 fashicaozuo	伐氏操作	570
 fashihuxifa	伐氏呼吸法	640
 fashinang	法氏囊	464
@@ -39386,7 +39386,7 @@ fendian	分店	294
 fendiao	分掉	198
 fendiaoyuzuo	粉雕玉琢	10
 fendie	粉蝶	335
-fendiye	粉底液	10
+fendiye	粉底液	600
 fendou	奋斗	502
 fendu	分度	396
 fenduan	分段	439
@@ -58752,7 +58752,7 @@ huazhoushi	化州市	176
 huazhu	花烛	560
 huazhuan	花砖	420
 huazhuang	化妆	1000
-huazhuang	化装	1
+huazhuang	化装	600
 huazhuangbao	化妆包	280
 huazhuangjian	化妆间	600
 huazhuangpin	化妆品	556
@@ -87773,7 +87773,7 @@ luozhiqiang	罗智强	620
 luozhixiang	罗志祥	777
 luozhou	洛州	212
 luozhuang	罗庄	186
-luozhuang	裸妆	10
+luozhuang	裸妆	185
 luozhuangqu	罗庄区	165
 luozi	骡子	1000
 luozi	落子	1
@@ -101000,7 +101000,7 @@ paneier	帕内尔	232
 paneitexibao	帕内特细胞	640
 paneng	帕能	198
 panfa	判罚	373
-panfa	盘发	10
+panfa	盘发	372
 panfei	盘费	404
 panfei	叛匪	341
 panfen	判分	10
@@ -136607,9 +136607,9 @@ tousheng	偷生	1000
 tousheng	头绳	1
 toushexianwei	投射纤维	540
 toushi	透视	1000
-toushi	头饰	1
-toushi	投师	1
-toushi	投石	1
+toushi	头饰	600
+toushi	投师	200
+toushi	投石	400
 toushifa	透视法	232
 toushihua	透视画	379
 toushihuafa	透视画法	405
@@ -137890,7 +137890,7 @@ tuozhongzhuang	橐中装	230
 tuozhu	拖住	727
 tuozhu	托住	10
 tuozhuai	拖拽	305
-tuozhuang	脱妆	10
+tuozhuang	脱妆	400
 tuozi	驼子	533
 tuozijue	拖字诀	228
 tuozou	拖走	323
@@ -150033,7 +150033,7 @@ xiezai	卸载	1
 xieze	卸责	311
 xiezhanrong	谢展荣	620
 xiezhao	写照	925
-xiezhao	斜照	10
+xiezhao	斜照	400
 xiezhaolan	蟹爪兰	228
 xiezhe	写着	1000
 xiezhe	歇着	280
@@ -158303,8 +158303,8 @@ yanwangdian	阎王殿	213
 yanwangye	阎王爷	624
 yanwangyeshuo	阎王爷说	527
 yanwangyeshuohuang	阎王爷说谎	569
-yanwei	眼尾	64
-yanwei	烟味	10
+yanwei	眼尾	599
+yanwei	烟味	600
 yanweidie	燕尾蝶	167
 yanweifu	燕尾服	341
 yanweixinsheng	言为心声	408
@@ -158437,7 +158437,7 @@ yanyilvji	严以律己	264
 yanyin	宴饮	431
 yanyin	烟瘾	387
 yanying	掩映	990
-yanying	眼影	1
+yanying	眼影	991
 yanyinxian	延音线	232
 yanyiquan	演艺圈	575
 yanyirenyuan	演艺人员	260
@@ -175852,7 +175852,7 @@ zhetuoshi	着脱式	640
 zhewei	这位	700
 zhewodaoshi	这我倒是	420	no_contains
 zhexia	这下	700
-zhexia	遮瑕	10
+zhexia	遮瑕	600
 zhexiagao	遮瑕膏	193
 zhexian	折线	876
 zhexiang	这项	1009
@@ -180130,7 +180130,7 @@ zhuangao	转告	724
 zhuangao	撰稿	664
 zhuangaoren	撰稿人	494
 zhuangban	装扮	978
-zhuangban	妆扮	95
+zhuangban	妆扮	400
 zhuangbei	装备	487
 zhuangbi	装屄	452
 zhuangbi	装逼	280
@@ -180154,7 +180154,7 @@ zhuangdao	撞倒	694
 zhuangdao	撞到	695
 zhuangdayun	撞大运	406
 zhuangdian	装点	560
-zhuangdian	妆点	90
+zhuangdian	妆点	400
 zhuangdianmenmian	装点门面	430
 zhuangding	装订	971
 zhuangdingxin	庄锭欣	620
@@ -180271,8 +180271,8 @@ zhuangshengci	状声词	232
 zhuangshennonggui	装神弄鬼	473
 zhuangshi	装饰	1000
 zhuangshi	壮实	548
-zhuangshi	壮士	13
-zhuangshi	妆饰	1
+zhuangshi	壮士	479
+zhuangshi	妆饰	200
 zhuangshichuangboli	装饰窗玻璃	723
 zhuangshidaoju	装饰道具	260
 zhuangshiduanwan	壮士断腕	683
@@ -249064,3 +249064,180 @@ zongche	总扯	2	no_contains
 zonggao	总搞	2	no_contains
 zongnong	总弄	2	no_contains
 zuiche	最扯	2	no_contains
+anzhao	暗招	1	no_contains
+banyongjiu	半永久	400	no_contains
+banzhuang	半妆	2	no_contains
+bianzhao	变招	2	no_contains
+biedazhao	憋大招	200	no_contains
+caizhuangpan	彩妆盘	2	no_contains
+cangzhao	藏招	2	no_contains
+canzhuang	残妆	200	no_contains
+chaizhao	拆招	200	no_contains
+chenzhuang	晨妆	2	no_contains
+chizhuang	持妆	200	no_contains
+chizhuangli	持妆力	2	no_contains
+chouzhao	臭招	2	no_contains
+chudazhao	出大招	2	no_contains
+chuncai	唇彩	999	no_contains
+chunni	唇泥	2	no_contains
+chunzhao	蠢招	2	no_contains
+chunzhuang	唇妆	400	no_contains
+cuoni	搓泥	200	no_contains
+daizhuang	带妆	200	no_contains
+danzhao	单招	600	no_contains
+dazhao	大招	600	no_contains
+diaozhuang	掉妆	2	no_contains
+dingzhuang	定妆	437	no_contains
+dingzhuang	定装	2	no_contains
+dingzhuangfen	定妆粉	2	no_contains
+dingzhuangpenwu	定妆喷雾	2	no_contains
+dingzhuangzhao	定妆照	200	no_contains
+dingzhuangzhao	定装照	2	no_contains
+dizhuang	底妆	600	no_contains
+doushase	豆沙色	200	no_contains
+duzhao	毒招	2	no_contains
+fadazhao	发大招	2	no_contains
+fangdazhao	放大招	400	no_contains
+fangzhao	放招	2	no_contains
+fangzhuang	仿妆	2	no_contains
+fangzhuang	防撞	600	no_contains
+fazhao	发招	2	no_contains
+fendishuang	粉底霜	200	no_contains
+fufen	浮粉	2	no_contains
+fuguzhuang	复古妆	2	no_contains
+fuhuadao	服化道	200	no_contains
+gaizhuang	改妆	2	no_contains
+genzhuang	跟妆	2	no_contains
+genzhuangshi	跟妆师	2	no_contains
+guaizhao	怪招	200	no_contains
+hanzhuang	韩妆	2	no_contains
+haozhao	好招	281	no_contains
+henzhao	狠招	200	no_contains
+huanzhuang	换妆	2	no_contains
+huazhuang	花妆	2	no_contains
+huazhuangdan	化妆蛋	2	no_contains
+huazhuangjiaocheng	化妆教程	2	no_contains
+huazhuangjing	化妆镜	200	no_contains
+huazhuangjiqiao	化妆技巧	200	no_contains
+huazhuangmian	化妆棉	600	no_contains
+huazhuangshua	化妆刷	200	no_contains
+huazhuangtai	化妆台	200	no_contains
+huazhuangxiang	化妆箱	2	no_contains
+hunzhao	昏招	200	no_contains
+jiajiemao	假睫毛	400	no_contains
+jianzhao	见招	200	no_contains
+jianzhao	贱招	2	no_contains
+jiaozhao	教招	600	no_contains
+jiuzhao	旧招	2	no_contains
+jizhao	几招	600	no_contains
+kafen	卡粉	200	no_contains
+kaidazhao	开大招	2	no_contains
+kuaizhao	快招	2	no_contains
+lanzhao	烂招	2	no_contains
+laozhao	老招	2	no_contains
+laozhao	老赵	600	no_contains
+liangzhao	两招	400	no_contains
+liangzhao	亮招	2	no_contains
+liuzhao	留招	2	no_contains
+meifen	眉粉	104	no_contains
+meijie	美睫	698	no_contains
+meixing	眉形	400	no_contains
+meizhao	每招	2	no_contains
+meizhuang	美妆	999	no_contains
+meizhuangbozhu	美妆博主	400	no_contains
+meizhuangdan	美妆蛋	200	no_contains
+meizhuangdian	美妆店	2	no_contains
+mengzhao	猛招	2	no_contains
+mianzhuang	面妆	2	no_contains
+mifen	蜜粉	400	no_contains
+mingzhao	明招	2	no_contains
+oumeizhuang	欧美妆	2	no_contains
+pozhao	破招	2	no_contains
+qianzhao	前招	2	no_contains
+qiaozhao	巧招	2	no_contains
+qizhao	奇招	400	no_contains
+quanzhuang	全妆	2	no_contains
+richangzhuang	日常妆	2	no_contains
+ruanzhao	软招	2	no_contains
+saihongshua	腮红刷	2	no_contains
+sanfen	散粉	400	no_contains
+sanzhao	三招	400	no_contains
+shaishangzhuang	晒伤妆	2	no_contains
+shangzhuang	上妆	400	no_contains
+shaonvzhuang	少女妆	2	no_contains
+shazhao	杀招	200	no_contains
+shenghuozhuang	生活妆	2	no_contains
+shise	试色	561	no_contains
+shizhao	使招	2	no_contains
+shizhao	实招	600	no_contains
+shizhuang	试妆	200	no_contains
+shizhuangzhao	试妆照	2	no_contains
+shuangyanpitie	双眼皮贴	200	no_contains
+sunzhao	损招	200	no_contains
+suyanshuang	素颜霜	200	no_contains
+suyanzhuang	素颜妆	2	no_contains
+suzhuang	素妆	2	no_contains
+suzhuang	素装	200	no_contains
+taozhao	套招	2	no_contains
+texiaozhuang	特效妆	2	no_contains
+touzhao	偷招	2	no_contains
+waizhao	歪招	2	no_contains
+wanyanzhuang	晚宴妆	2	no_contains
+wanzhuang	晚妆	199	no_contains
+wanzhuang	晚装	200	no_contains
+weisuyan	伪素颜	2	no_contains
+weizhao	喂招	2	no_contains
+wenmei	纹眉	400	no_contains
+wutaizhuang	舞台妆	2	no_contains
+wuzhao	无招	200	no_contains
+wuzhaoshengyouzhao	无招胜有招	200	no_contains
+xiangzhao	想找	600	no_contains
+xiangzhao	想招	200	no_contains
+xianzhao	先招	2	no_contains
+xianzhao	险招	3	no_contains
+xiaozhao	小招	114	no_contains
+xiezhao	邪招	2	no_contains
+xiezhuanggao	卸妆膏	200	no_contains
+xiezhuangjin	卸妆巾	2	no_contains
+xiezhuangmian	卸妆棉	2	no_contains
+xiezhuangru	卸妆乳	2	no_contains
+xiezhuangshui	卸妆水	200	no_contains
+xiezhuangyou	卸妆油	400	no_contains
+xinjizhuang	心机妆	2	no_contains
+xinnianggenzhuang	新娘跟妆	2	no_contains
+xinniangzhuang	新娘妆	2	no_contains
+xinzhuang	新妆	177	no_contains
+xiumei	修眉	910	no_contains
+xiurong	修容	400	no_contains
+xiurongpan	修容盘	2	no_contains
+xizhuang	戏妆	2	no_contains
+xueshengzhuang	学生妆	2	no_contains
+xuezhao	学招	2	no_contains
+xuzhao	虚招	2	no_contains
+yanhuizhuang	宴会妆	2	no_contains
+yanyingpan	眼影盘	200	no_contains
+yanyingshua	眼影刷	200	no_contains
+yanzhuang	眼妆	600	no_contains
+yanzhuang	艳妆	200	no_contains
+yingshizhuang	影视妆	2	no_contains
+yingzhao	硬招	200	no_contains
+yinzhao	阴招	200	no_contains
+yongdazhao	用大招	200	no_contains
+yongzhao	用招	2	no_contains
+youzhao	有招	710	no_contains
+yunzhuang	晕妆	2	no_contains
+zandazhao	攒大招	2	no_contains
+zhenzhao	真招	380	no_contains
+zhexiaye	遮瑕液	2	no_contains
+zhibanjia	直板夹	2	no_contains
+zhuangfa	妆发	200	no_contains
+zhuanggan	妆感	200	no_contains
+zhuanghou	妆后	200	no_contains
+zhuangjing	妆镜	200	no_contains
+zhuangmian	妆面	400	no_contains
+zhuangniang	妆娘	2	no_contains
+zhuangpin	妆品	2	no_contains
+zhuangqian	妆前	200	no_contains
+zhuangqianru	妆前乳	200	no_contains
+zhuangtai	妆台	200	no_contains
+zhuangxiao	妆效	200	no_contains
