@@ -165,6 +165,10 @@ v1.16.0 引入了基於語料統計的補全熱門度先驗與預先建立的 To
 
 `data/generated/wubi86_table.txt` 是 Cassotis IME「五筆混輸」方案（五筆 86 編碼與全拼混合輸入）的碼表，由 `scripts/build_wubi86_table.py` 依據孫海峰的五筆 86 單字與詞組碼表（BSD 3-Clause，見[來源說明](attribution/ATTRIBUTION.md)）產生；原始檔案依固定提交下載並驗證 SHA-256。碼表共 129,839 筆、107,199 個編碼，包含單字的全碼與各級簡碼，以及 65,166 個詞組，皆維持原表順序。原表留空的編碼補入單字的五筆 86 容錯碼，以及依五筆 86 組詞規則編碼的 38,567 個常用詞庫詞條；補入的條目只佔空碼，不改變任何原有條目的位置。碼表與拼音詞庫彼此獨立：拼音詞庫的建置步驟不讀取它，上文的詞條數不包含它，Cassotis IME 只在五筆混輸方案下載入。
 
+### 筆畫與拆字表
+
+`data/generated/shape_input_sc.txt` 與 `shape_input_tc.txt` 供 Cassotis IME 輸入不知道讀音的字：依筆畫，或依部件拆字。`scripts/build_shape_input_table.py` 為詞庫的單字產生這兩張表，簡體 23,798 字、繁體 24,037 字。筆畫依國家筆順規範的五類（橫、豎、撇、點、折）記錄。簡體表中 18,349 字採用 Wiktionary 附錄「Stroke orders of CJK Unified Ideographs in YES order」的大陸筆順（CC BY-SA 4.0）；附錄未收的 4,507 字依 BabelStone IDS 的字形結構由部件筆順拼出；其餘 942 字採用全字庫（CNS11643）的筆順。繁體表採用全字庫的臺灣筆順。拆字取自 kfcd/chaizi（CC BY 3.0）與 BabelStone IDS 的第一層結構；每個部件都能以詞庫讀音或 `manifests/shape_component_names.tsv` 中的慣用名稱（偏旁名稱）輸入的拆法才收錄，97% 的字至少有一種。原始資料依固定版本下載並驗證 SHA-256（見[來源說明](attribution/ATTRIBUTION.md)）。兩張表與拼音詞庫彼此獨立：拼音詞庫的建置步驟不讀取它們，上文的詞條數不包含它們。
+
 ## 外部來源與專案維護補充層（`external_broad`）
 
 ### 外部來源
@@ -195,6 +199,10 @@ v1.16.0 引入了基於語料統計的補全熱門度先驗與預先建立的 To
 | Wikidata 中文醫學實體（MeSH 關聯） | CC0-1.0 | 關聯 MeSH 的中文醫學名稱與別名，作為醫學領域層的主要詞源匯入 |
 | 過濾後的 `THUOCL_medical` 子集 | THUOCL custom open terms | 醫學領域層（`medicine`）補充詞源，過濾後採用低於 MeSH 主詞源的保守權重 |
 | 孫海峰五筆 86 碼表（ibus-table-chinese） | BSD-3-Clause | 獨立的五筆 86 碼表所用的單字與詞組編碼 |
+| Wiktionary 附錄「Stroke orders of CJK Unified Ideographs in YES order」 | CC BY-SA 4.0 | 獨立筆畫表的大陸筆順 |
+| 全字庫 CNS11643（數位發展部） | 政府資料開放授權條款第1版 | 筆畫表的臺灣筆順 |
+| kfcd/chaizi | CC BY 3.0 | 獨立拆字表的拆分 |
+| BabelStone IDS | 自由使用（作者放棄權利） | 拆分，以及由部件拼出的筆順 |
 
 ### 專案維護補充層
 

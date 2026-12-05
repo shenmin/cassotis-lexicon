@@ -1,0 +1,39 @@
+# Names of components for typing a character by its components (拆字), beside the lexicon's readings of the
+# component: the name people call a radical form by (辶 zou of 走之, 灬 huo of 四点底), or a reading for a component the
+# lexicon holds none for (𥫗 zhu, 𧾷 zu). scripts/build_shape_input_table.py adds them to the component's readings.
+# component	names	usual name
+辶	zou	走之
+辵	zou	走之
+阝	er	耳刀
+攵	wen	反文
+攴	wen	反文
+灬	huo	四点底
+疒	bing	病字头
+罒	si	四字头
+𥫗	zhu	竹字头
+⺮	zhu	竹字头
+𤣩	wang yu	王字旁
+𧾷	zu	足字旁
+⻊	zu	足字旁
+𠆢	ren	人字头
+㇒	pie	撇
+𧘇	yi	衣字底
+⺼	rou yue	肉月
+⺝	yue	月字旁
+龹	juan	卷字头
+𠂤	dui	追字边
+𤇾	ying	营字头
+𠮟	chi	叱
+𠂢	pai	派字边
+⺊	bu	卜字头
+⺌	xiao	小字头
+⺗	xin	心字底
+⺈	dao	刀字头
+𦍌	yang	羊字头
+丨	shu	竖
+丶	dian	点
+亅	gou	竖钩
+囗	kou	大口框
+糸	si	绞丝
+歺	dai	歹字旁
+尢	you	尤字旁

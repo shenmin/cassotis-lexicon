@@ -321,6 +321,23 @@ catch {
     Write-Warning ("The Wubi 86 code table was not rebuilt: " + $_.Exception.Message)
 }
 
+# The tables for typing a character by its strokes or its components (u in the IME): the single characters of the
+# lexicon with the Wiktionary YES stroke orders (mainland), CNS11643's (Taiwan), kfcd/chaizi and BabelStone's IDS,
+# downloaded into data/cache and checked by their SHA-256. Nothing of the pinyin build reads them. Without the
+# downloads the committed tables stay as they are.
+Write-Host "Writing the stroke and component tables..."
+try {
+    Invoke-PythonScript -ScriptPath (Join-Path $Root "scripts\build_shape_input_table.py") -ScriptArgs @(
+        "--chars-sc", (Join-Path $Root "data\generated\dict_unihan_sc.txt"),
+        "--chars-tc", (Join-Path $Root "data\generated\dict_unihan_tc.txt"),
+        "--names", (Join-Path $Root "manifests\shape_component_names.tsv"),
+        "--output-dir", (Join-Path $Root "data\generated")
+    )
+}
+catch {
+    Write-Warning ("The stroke and component tables were not rebuilt: " + $_.Exception.Message)
+}
+
 if (-not $SkipReadmeSnapshot) {
     Write-Host "Updating README dictionary snapshot from generated file row counts..."
     Invoke-PythonScript -ScriptPath $readmeSnapshotScript -ScriptArgs @(

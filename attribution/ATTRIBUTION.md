@@ -268,3 +268,81 @@ Notes:
   reads it, and it is not counted in the lexicon's size.
 - The source files are downloaded at a fixed commit and checked against their
   SHA-256; they are not committed in this repository.
+
+## Wiktionary: Stroke orders of CJK Unified Ideographs in YES order
+
+- Name: Appendix "Stroke orders of CJK Unified Ideographs in YES order", parts 1 to 4
+- Homepage: https://en.wiktionary.org/wiki/Appendix:Stroke_orders_of_CJK_Unified_Ideographs_(YES_order)
+- Download: the wikitext of the four parts at revisions 80463142, 86791900,
+  86791907 and 86791917 (`index.php?title=...&oldid=...&action=raw`)
+- License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+- Copyright holder: Wiktionary contributors
+
+Notes:
+
+- The appendix gives the stroke order of each character in the CJK stroke
+  symbols, after the PRC standards. The build maps each symbol to the five
+  classes of the GB stroke order standard (horizontal, vertical, left-falling,
+  dot, turning) and writes the mainland orders of the simplified stroke table,
+  `data/generated/shape_input_sc.txt` (`scripts/build_shape_input_table.py`).
+  Rows whose symbols do not add up to their stroke count, or hold an unknown
+  symbol, are left out, and one row is corrected.
+- The source files are not committed in this repository.
+
+## CNS11643 全字庫
+
+- Name: 全字庫 (CNS11643 中文標準交換碼全字庫) open data: `Properties.zip`
+  (stroke orders, `CNS_strokes_sequence.txt`) and `MapingTables.zip` (CNS to
+  Unicode), release 20261028
+- Homepage: https://www.cns11643.gov.tw/ (open data: https://data.cns11643.gov.tw/opendata/)
+- License: 政府資料開放授權條款第1版 (Open Government Data License, version 1.0,
+  https://data.gov.tw/license)
+- Provider: 數位發展部 (Ministry of Digital Affairs, Taiwan)
+
+Notes:
+
+- 本資料庫的繁體筆畫表使用數位發展部「全字庫」開放資料（2026年，版本
+  20261028）之筆順屬性與 Unicode 對照表，依政府資料開放授權條款第1版利用。
+- They give the stroke orders of the traditional stroke table,
+  `data/generated/shape_input_tc.txt`, and of the simplified characters that
+  the Wiktionary appendix lacks and that cannot be composed from their parts.
+- The source files are downloaded and checked against their SHA-256; they are
+  not committed in this repository.
+
+## kfcd/chaizi
+
+- Name: 漢語拆字字典 (`chaizi-jt.txt`, `chaizi-ft.txt`)
+- Homepage: https://github.com/kfcd/chaizi
+- Download: https://raw.githubusercontent.com/kfcd/chaizi/e177ab54ce4edf255315a60593ffecbd8167e96b/
+- License: CC BY 3.0 (see [included notice](CHAIZI-LICENSE.txt))
+- Copyright holder: kfcd (開放詞典)
+
+Notes:
+
+- They give the decompositions of the component tables
+  (`data/generated/shape_input_{sc,tc}.txt`). A decomposition is kept only
+  where every component can be typed by a reading; the rows are otherwise
+  unchanged.
+- The source files are downloaded at a fixed commit and checked against their
+  SHA-256; they are not committed in this repository.
+
+## BabelStone IDS
+
+- Name: Ideographic Description Sequences for CJK Unified Ideographs (`IDS.TXT`, file date 2025-06-27)
+- Homepage: https://www.babelstone.co.uk/CJK/IDS.HTML
+- Download: https://www.babelstone.co.uk/CJK/IDS.TXT
+- License: free use; the author, Andrew West, states that IDS sequences are
+  facts not eligible for copyright and waives any copyright claims to the
+  file's presentation format (see the file's header)
+- Copyright holder: none claimed
+
+Notes:
+
+- The first level of each character's description (its mainland description
+  for the simplified table, its Taiwan description for the traditional one)
+  adds decompositions to the component tables, and a character of the
+  simplified table that the Wiktionary appendix lacks takes its stroke order
+  composed from its parts (side by side or stacked) where the appendix holds
+  every part.
+- The source file is downloaded and checked against its SHA-256; it is not
+  committed in this repository.
