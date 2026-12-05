@@ -346,3 +346,23 @@ Notes:
   every part.
 - The source file is downloaded and checked against its SHA-256; it is not
   committed in this repository.
+
+## Unicode CLDR annotations and emoji-test.txt
+
+- Name: Unicode Common Locale Data Repository, release 49: the Chinese emoji
+  annotations (`common/annotations/zh.xml`, `zh_Hant.xml` and
+  `common/annotationsDerived/zh.xml`, `zh_Hant.xml`), and `emoji-test.txt` of
+  Emoji 18.0 as CLDR's tools carry it
+- Homepage: https://cldr.unicode.org/
+- Download: https://raw.githubusercontent.com/unicode-org/cldr/release-49/
+- License: Unicode-3.0 (see [included notice](UNICODE-LICENSE.txt))
+- Copyright holder: Unicode, Inc.
+
+Notes:
+
+- They give the emoji tables (`data/generated/emoji_{sc,tc}.txt`): the emoji
+  whose Chinese name a word is, or whose keywords hold it, with the Emoji
+  version of each; the words typed most take the emoji of a reviewed list
+  (`manifests/emoji_words.tsv`) instead.
+- The source files are downloaded at a fixed release and checked against their
+  SHA-256; they are not committed in this repository.

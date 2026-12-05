@@ -169,6 +169,10 @@ v1.16.0 引入了基於語料統計的補全熱門度先驗與預先建立的 To
 
 `data/generated/shape_input_sc.txt` 與 `shape_input_tc.txt` 供 Cassotis IME 輸入不知道讀音的字：依筆畫，或依部件拆字。`scripts/build_shape_input_table.py` 為詞庫的單字產生這兩張表，簡體 23,798 字、繁體 24,037 字。筆畫依國家筆順規範的五類（橫、豎、撇、點、折）記錄。簡體表中 18,349 字採用 Wiktionary 附錄「Stroke orders of CJK Unified Ideographs in YES order」的大陸筆順（CC BY-SA 4.0）；附錄未收的 4,507 字依 BabelStone IDS 的字形結構由部件筆順拼出；其餘 942 字採用全字庫（CNS11643）的筆順。繁體表採用全字庫的臺灣筆順。拆字取自 kfcd/chaizi（CC BY 3.0）與 BabelStone IDS 的第一層結構；每個部件都能以詞庫讀音或 `manifests/shape_component_names.tsv` 中的慣用名稱（偏旁名稱）輸入的拆法才收錄，97% 的字至少有一種。原始資料依固定版本下載並驗證 SHA-256（見[來源說明](attribution/ATTRIBUTION.md)）。兩張表與拼音詞庫彼此獨立：拼音詞庫的建置步驟不讀取它們，上文的詞條數不包含它們。
 
+### 表情表
+
+`data/generated/emoji_sc.txt` 與 `emoji_tc.txt` 列出 Cassotis IME 可以跟在詞後顯示的表情（emoji；選項，預設關閉）：詞、表情，以及引入該表情的 Emoji 版本，簡體 1,539 詞、繁體 1,832 詞。`scripts/build_emoji_table.py` 依據 Unicode CLDR release 49 的中文註解與 `emoji-test.txt`（Unicode License v3）產生。一個詞取中文名稱就是該詞的表情，或關鍵詞與名稱都包含該詞的表情；最常用的詞依人工審閱的清單（`manifests/emoji_words.tsv`）取表情，清單也去掉了關鍵詞只是在描述畫面的表情。繁體詞先依其簡體形式取表情，再依繁體註解的名稱補充。只用 Emoji 15.1 及以前的完整形式（fully-qualified），不含膚色變體與國旗；系統表情字型畫不出的版本由輸入法另行略去。原始資料依固定版本下載並驗證 SHA-256（見[來源說明](attribution/ATTRIBUTION.md)）。兩張表與拼音詞庫彼此獨立，上文的詞條數不包含它們。
+
 ## 外部來源與專案維護補充層（`external_broad`）
 
 ### 外部來源
@@ -203,6 +207,7 @@ v1.16.0 引入了基於語料統計的補全熱門度先驗與預先建立的 To
 | 全字庫 CNS11643（數位發展部） | 政府資料開放授權條款第1版 | 筆畫表的臺灣筆順 |
 | kfcd/chaizi | CC BY 3.0 | 獨立拆字表的拆分 |
 | BabelStone IDS | 自由使用（作者放棄權利） | 拆分，以及由部件拼出的筆順 |
+| Unicode CLDR 中文註解（zh、zh_Hant）與 `emoji-test.txt` | Unicode-3.0 | 獨立表情表所用的表情中文名稱、關鍵詞及 Emoji 版本 |
 
 ### 專案維護補充層
 

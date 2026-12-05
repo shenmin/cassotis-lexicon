@@ -338,6 +338,24 @@ catch {
     Write-Warning ("The stroke and component tables were not rebuilt: " + $_.Exception.Message)
 }
 
+# The tables of emoji that follow a word on the candidate page (the IME's emoji option): the lexicon's words with the
+# emoji of Unicode CLDR's Chinese annotations and manifests/emoji_words.tsv, downloaded into data/cache and checked
+# by their SHA-256. Nothing of the pinyin build reads them. Without the downloads the committed tables stay.
+Write-Host "Writing the emoji tables..."
+try {
+    Invoke-PythonScript -ScriptPath (Join-Path $Root "scripts\build_emoji_table.py") -ScriptArgs @(
+        "--words-sc", (Join-Path $Root "data\generated\dict_clean_sc.txt"),
+        "--words-tc", (Join-Path $Root "data\generated\dict_clean_tc.txt"),
+        "--chars-sc", (Join-Path $Root "data\generated\dict_unihan_sc.txt"),
+        "--chars-tc", (Join-Path $Root "data\generated\dict_unihan_tc.txt"),
+        "--review", (Join-Path $Root "manifests\emoji_words.tsv"),
+        "--output-dir", (Join-Path $Root "data\generated")
+    )
+}
+catch {
+    Write-Warning ("The emoji tables were not rebuilt: " + $_.Exception.Message)
+}
+
 if (-not $SkipReadmeSnapshot) {
     Write-Host "Updating README dictionary snapshot from generated file row counts..."
     Invoke-PythonScript -ScriptPath $readmeSnapshotScript -ScriptArgs @(

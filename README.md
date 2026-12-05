@@ -169,6 +169,10 @@ Since v1.17.0, competition priors and pairwise switch-audit records have guided 
 
 `data/generated/shape_input_sc.txt` and `shape_input_tc.txt` let Cassotis IME type a character whose reading the user does not know, by its strokes or by its components. `scripts/build_shape_input_table.py` builds them for the lexicon's single characters: 23,798 simplified and 24,037 traditional. Strokes are the five classes of the GB stroke order standard (horizontal, vertical, left-falling, dot, turning). The simplified table takes the mainland orders of the Wiktionary appendix "Stroke orders of CJK Unified Ideographs in YES order" (CC BY-SA 4.0) for 18,349 characters, composes the order from a character's parts (BabelStone's IDS) for 4,507 characters the appendix lacks, and takes the CNS11643 order for the remaining 942; the traditional table takes the CNS11643 orders (Taiwan's). Components come from kfcd/chaizi (CC BY 3.0) and the first level of BabelStone's IDS; a decomposition is kept where every component can be typed by a reading of the lexicon or by a usual name of `manifests/shape_component_names.tsv` (the names of radical forms), which gives 97% of the characters at least one. The sources are downloaded at fixed revisions and checked against their SHA-256 (see the [attribution](attribution/ATTRIBUTION.md)). The tables are kept apart from the Pinyin dictionaries: no Pinyin build step reads them, and the entry counts above do not include them.
 
+### Emoji tables
+
+`data/generated/emoji_sc.txt` and `emoji_tc.txt` list the emoji Cassotis IME can show after a word (an option, off by default): a word, an emoji and the Emoji version that introduced it, 1,539 simplified and 1,832 traditional words. `scripts/build_emoji_table.py` builds them from the Chinese annotations of Unicode CLDR release 49 and `emoji-test.txt` (Unicode License v3). A word takes an emoji whose Chinese name it is, or one whose keywords and name both contain it; the words typed most take their emoji from a reviewed list (`manifests/emoji_words.tsv`), which also drops emoji whose keywords only describe a picture. A traditional word goes by its simplified form, then by the names of the traditional annotations. Only fully qualified emoji of Emoji 15.1 or earlier are used, with no skin-tone variants or national flags; the IME also leaves out what the system's emoji font is too old to draw. The sources are downloaded at a fixed release and checked against their SHA-256 (see the [attribution](attribution/ATTRIBUTION.md)). The tables are kept apart from the Pinyin dictionaries, and the entry counts above do not include them.
+
 ## External sources and project-maintained supplements (`external_broad`)
 
 ### External sources
@@ -203,6 +207,7 @@ Since v1.17.0, competition priors and pairwise switch-audit records have guided 
 | CNS11643 全字庫 (數位發展部) | 政府資料開放授權條款第1版 (Open Government Data License, version 1.0) | Taiwan stroke orders of the stroke table |
 | kfcd/chaizi | CC BY 3.0 | Character decompositions of the separate component table |
 | BabelStone IDS | Free use (the author waives his rights) | Character decompositions, and stroke orders composed from a character's parts |
+| Unicode CLDR annotations (zh, zh_Hant) and `emoji-test.txt` | Unicode-3.0 | Chinese names and keywords of emoji, and their Emoji versions, for the separate emoji tables |
 
 ### Project-maintained supplements
 
