@@ -39937,7 +39937,7 @@
 防撞	防撞	0.600	fangzhuang	exact_rank_no_contains
 老赵	老趙	0.600	laozhao	exact_rank_no_contains
 素装	素裝	0.200	suzhuang	exact_rank_no_contains
-晚装	晚裝	0.200	wanzhuang	exact_rank_no_contains
+晚装	晚裝	0.199	wanzhuang	exact_rank_no_contains
 想找	想找	0.600	xiangzhao	exact_rank_no_contains
 大招	大招	0.600	dazhao	exact_rank_no_contains
 无招	無招	0.200	wuzhao	exact_rank_no_contains
@@ -39960,7 +39960,7 @@
 唇妆	唇妝	0.400	chunzhuang	exact_rank_no_contains
 底妆	底妝	0.600	dizhuang	exact_rank_no_contains
 美妆	美妝	0.999	meizhuang	exact_rank_no_contains
-晚妆	晚妝	0.199	wanzhuang	exact_rank_no_contains
+晚妆	晚妝	0.200	wanzhuang	exact_rank_no_contains
 新妆	新妝	0.177	xinzhuang	exact_rank_no_contains
 眼妆	眼妝	0.600	yanzhuang	exact_rank_no_contains
 艳妆	豔妝	0.200	yanzhuang	exact_rank_no_contains
@@ -40140,7 +40140,7 @@
 不能买	不能買	0.400	bunengmai	exact_rank_no_contains
 不是药	不是藥	0.400	bushiyao	exact_rank_no_contains
 不使用	不使用	0.598	bushiyong	exact_rank_no_contains
-不实用	不實用	0.599	bushiyong	exact_rank_no_contains
+不实用	不實用	0.400	bushiyong	exact_rank_no_contains
 不显示	不顯示	0.599	buxianshi	exact_rank_no_contains
 不行吗	不行嗎	0.400	buxingma	exact_rank_no_contains
 不着家	不著家	0.200	buzhaojia	exact_rank_no_contains
@@ -40309,7 +40309,7 @@
 留个	留個	0.600	liuge	exact_rank_no_contains
 买来	買來	0.600	mailai	exact_rank_no_contains
 毛了	毛了	0.200	maole	exact_rank_no_contains
-没货	沒貨	0.336	meihuo	exact_rank_no_contains
+没货	沒貨	0.294	meihuo	exact_rank_no_contains
 没跑	沒跑	0.200	meipao	exact_rank_no_contains
 没死	沒死	0.400	meisi	exact_rank_no_contains
 拿个	拿個	0.002	nage	exact_rank_no_contains
@@ -40491,7 +40491,7 @@
 就赚了	就賺了	0.400	jiuzhuanle	exact_rank_no_contains
 继续买	繼續買	0.200	jixumai	exact_rank_no_contains
 开始买	開始買	0.199	kaishimai	exact_rank_no_contains
-可以借	可以借	0.600	keyijie	exact_rank_no_contains
+可以借	可以借	0.400	keyijie	exact_rank_no_contains
 可以卖	可以賣	0.400	keyimai	exact_rank_no_contains
 可以少	可以少	0.600	keyishao	exact_rank_no_contains
 可以省	可以省	0.399	keyisheng	exact_rank_no_contains
@@ -41623,3 +41623,4 @@
 万把	萬把	0.400	wanba	exact_rank
 作案	作案	0.924	zuoan	exact_rank
 做市	做市	0.183	zuoshi	exact_rank
+# Weighted anew on 2026-12-07 by their corrected counts (不实用, 可以借, 没货, 晚妆, 晚装).

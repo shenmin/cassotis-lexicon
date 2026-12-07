@@ -251739,8 +251739,8 @@ texiaozhuang	特效妝	2	no_contains
 touzhao	偷招	2	no_contains
 waizhao	歪招	2	no_contains
 wanyanzhuang	晚宴妝	2	no_contains
-wanzhuang	晚妝	199	no_contains
-wanzhuang	晚裝	200	no_contains
+wanzhuang	晚妝	200	no_contains
+wanzhuang	晚裝	199	no_contains
 weisuyan	偽素顏	2	no_contains
 weizhao	喂招	2	no_contains
 wenmei	紋眉	400	no_contains
@@ -251889,7 +251889,7 @@ buqule	不取了	2	no_contains
 bushiyao	不是藥	400	no_contains
 bushiyao	不是要	600	no_contains
 bushiyong	不使用	598	no_contains
-bushiyong	不實用	599	no_contains
+bushiyong	不實用	400	no_contains
 bushiyong	不是用	600	no_contains
 buxianshi	不現實	600	no_contains
 buxianshi	不顯示	599	no_contains
@@ -252142,7 +252142,7 @@ keliandewa	可憐的娃	2	no_contains
 kenai	可耐	400	no_contains
 kepan	刻盤	200	no_contains
 kexia	可惜啊	401	no_contains
-keyijie	可以借	600	no_contains
+keyijie	可以借	400	no_contains
 keyijie	可以接	599	no_contains
 keyijie	可以解	598	no_contains
 keyimai	可以買	600	no_contains
@@ -252216,7 +252216,7 @@ meibanfaa	沒辦法啊	200	no_contains
 meidun	每噸	600	no_contains
 meifen	每份	600	no_contains
 meiguanxia	沒關係啊	200	no_contains
-meihuo	沒貨	336	no_contains
+meihuo	沒貨	294	no_contains
 meihuole	沒活了	2	no_contains
 meihuole	沒火了	0	no_contains
 meihuole	沒貨了	3	no_contains

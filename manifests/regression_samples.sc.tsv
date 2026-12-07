@@ -7868,7 +7868,7 @@ zhuangqianru	妆前乳	1
 fangzhuang	防撞	1
 laozhao	老赵	1
 suzhuang	素装	2
-wanzhuang	晚装	2
+wanzhuang	晚装	3
 xiangzhao	想找	1
 dazhao	大招	1
 wuzhao	无招	2
@@ -7997,7 +7997,7 @@ bunengmai	不能买	1
 buqule	不取了	2
 bushiyao	不是药	2
 bushiyong	不使用	3
-bushiyong	不实用	2
+bushiyong	不实用	3
 buxianshi	不显示	2
 buxingma	不行吗	1
 buxingma	步行吗	3
@@ -8308,7 +8308,7 @@ liandao	练到	2
 liuge	留个	2
 mailai	买来	1
 maole	毛了	2
-meihuo	没货	1
+meihuo	没货	2
 meipao	没跑	1
 meishi	没试	6
 meisi	没死	1
@@ -8511,7 +8511,7 @@ juranmai	居然买	2
 kaishimai	开始买	2
 kankanxian	看看先	1
 kaolilun	考理论	1
-keyijie	可以借	1
+keyijie	可以借	3
 keyimai	可以卖	2
 keyishao	可以少	1
 keyisheng	可以省	2
@@ -9475,3 +9475,10 @@ zuoxi	做细	5
 zuoying	做硬	2
 zuozhai	做窄	1
 zuozhong	做重	2
+
+# Words weighted anew on 2026-12-07 by their corrected counts: the rank each has by weight among the words of its key.
+bushiyong	不实用	3
+keyijie	可以借	3
+meihuo	没货	2
+wanzhuang	晚妆	2
+wanzhuang	晚装	3
