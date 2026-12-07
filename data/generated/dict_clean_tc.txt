@@ -4967,7 +4967,7 @@ banjizhuomuniao	斑姬啄木鳥	288
 banjuesai	半決賽	561
 banjunrubanhu	伴君如伴虎	289
 banjuzhen	伴矩陣	230
-bankai	半開	10
+bankai	半開	600
 bankai	瓣開	10
 bankaibanguan	半開半關	260
 bankaihua	半開化	362
@@ -28522,7 +28522,6 @@ dianzufuzai	電阻負載	660
 dianzukang	電阻抗	500
 dianzuo	典座	198
 dianzuqi	電阻器	437
-diaoan	調暗	700
 diaoban	雕版	432
 diaobang	吊綁	10
 diaobangzi	吊膀子	352
@@ -28554,7 +28553,6 @@ diaochu	調出	280
 diaochu	掉出	10
 diaochuang	吊窗	985
 diaochuang	吊床	986
-diaoda	調大	700
 diaoda	吊打	126
 diaodai	吊帶	581
 diaodai	雕帶	215
@@ -28565,7 +28563,6 @@ diaodangku	吊襠褲	378
 diaodao	掉到	1000
 diaodao	調到	700
 diaodeng	吊燈	380
-diaodi	調低	700
 diaodiandi	吊點滴	230
 diaodianr	掉點兒	232
 diaoding	吊頂	420
@@ -28590,7 +28587,6 @@ diaogan	吊杆	458
 diaogan	釣竿	421
 diaogang	吊槓	228
 diaogansheng	調幹生	248
-diaogao	調高	700
 diaogong	雕工	10
 diaogou	釣鉤	402
 diaogour	釣鉤兒	228
@@ -28631,7 +28627,6 @@ diaokejia	雕刻家	456
 diaokeng	掉坑	10
 diaokepin	雕刻品	400
 diaokou	吊扣	363
-diaokuai	調快	700
 diaokun	吊捆	10
 diaolan	吊籃	623
 diaolanyuqi	雕欄玉砌	619
@@ -28639,7 +28634,6 @@ diaole	掉了	700	no_contains
 diaolei	掉淚	413
 diaolexialai	掉了下來	10
 diaoli	調離	10
-diaoliang	調亮	700
 diaolianghuadong	雕樑畫棟	645
 diaolianghuadong	雕梁畫棟	605
 diaolianzi	掉鏈子	232
@@ -28652,7 +28646,6 @@ diaoluo	凋落	1
 diaoluoshi	掉落石	720
 diaoluoxiong	掉落熊	716
 diaomai	吊麥	10
-diaoman	調慢	700
 diaoman	刁蠻	1
 diaomaodeci	掉毛的磁	527
 diaomaodecilin	掉毛的磁鱗	569
@@ -29693,7 +29686,7 @@ dingkoulizhongwan	丁蔻理中丸	610
 dingkuake	頂夸克	230
 dinglao	釘牢	329
 dingle	定了	700
-dingle	盯了	658
+dingle	盯了	636
 dingle	訂了	658
 dingle	叮了	639
 dinglei	丁磊	234
@@ -41285,7 +41278,7 @@ fupimianbao	麩皮面包	275
 fupimianbao	麩皮麵包	243
 fupin	扶貧	1000
 fuping	浮萍	511
-fuping	富平	1
+fuping	富平	510
 fupingjiaonang	婦平膠囊	540
 fupingmian	復平面	232
 fupingxian	阜平縣	97
@@ -42415,7 +42408,7 @@ ganbao	干寶	198
 ganbaochongbing	肝包蟲病	540
 ganbashi	甘拔士	496
 ganbei	乾杯	1000
-ganbei	乾貝	1
+ganbei	乾貝	400
 ganbian	乾煸	179
 ganbiandoujiao	乾煸豆角	262
 ganbiansijidou	乾煸四季豆	290
@@ -61208,7 +61201,7 @@ jiangban	槳板	305
 jiangbanxia	姜半夏	470
 jiangbei	獎盃	1000
 jiangbei	獎杯	957
-jiangbei	江北	148
+jiangbei	江北	998
 jiangbeiqu	江北區	184
 jiangbenqiuli	將本求利	646
 jiangbian	江邊	419
@@ -64654,7 +64647,7 @@ jieaobuxun	桀驁不馴	779
 jieaobuxun	桀驁不遜	352
 jieaoyanshen	桀驁眼神	10
 jieba	街霸	279
-jieba	結巴	88
+jieba	結巴	400
 jiebai	結拜	918
 jiebai	潔白	397
 jiebaina	解百納	167
@@ -64743,8 +64736,8 @@ jiechu	接觸	1000
 jiechu	傑出	592
 jiechu	解除	592
 jiechu	結出	580
-jiechu	借出	10
-jiechu	戒除	1
+jiechu	借出	578
+jiechu	戒除	579
 jiechuan	揭穿	436
 jiechuang	疥瘡	430
 jiechuanlongzhijie	芥川龍之介	587
@@ -99062,7 +99055,7 @@ paibancheng	拍板成	556
 paibanchengjiao	拍板成交	597
 paibanding'an	拍板定案	637
 paibandingan	拍板定案	637
-paibei	拍背	10
+paibei	拍背	400
 paibi	排比	421
 paibian	排便	972
 paibian	牌匾	1
@@ -122356,7 +122349,7 @@ shou'erhongchaguan	獸耳紅茶館	613
 shou'erta	首爾塔	533
 shou'ertebieshi	首爾特別市	136
 shouba	瘦吧	280
-shouba	手把	46
+shouba	手把	279
 shoubaba	瘦巴巴	232
 shouban	手辦	113
 shoubanhulu	手板葫蘆	266
@@ -136581,7 +136574,7 @@ wanashou	膃肭獸	397
 wanazuo'er	瓦納佐爾	583
 wanazuoer	瓦納佐爾	583
 wanba	玩吧	700
-wanba	萬把	10
+wanba	萬把	400
 wanbai	完敗	372
 wanban	萬般	918
 wanban	玩伴	10
@@ -181528,7 +181521,7 @@ zuo'erlundao	坐而論道	433
 zuo'ou	作嘔	410
 zuoai	做愛	965
 zuoan	左岸	923
-zuoan	作案	1
+zuoan	作案	924
 zuoba	做吧	280
 zuoba	坐吧	280
 zuoba	作罷	279
@@ -182207,7 +182200,6 @@ buzuo	不坐	1
 chenzhe	抻著	1
 dagai	大改	0
 dajie	大解	0
-diaoxiao	調小	0
 erdang	二擋	200
 erta	而他	0
 erta	而她	0
@@ -240688,7 +240680,7 @@ zuorenke	做人客	620
 zuosankui	做散喟	591
 zuosheng	做聲	130
 zuoshengli	做生理	620
-zuoshi	做市	88
+zuoshi	做市	183
 zuotianren	做田人	620
 zuotou	座頭	470
 zuowen	做文	277
@@ -251809,7 +251801,7 @@ bupeima	不配嗎	2	no_contains
 diyizhen	第一幀	200	no_contains
 duoshaozhen	多少幀	2	no_contains
 jishizhen	幾十幀	2	no_contains
-jizhen	幾幀	152	no_contains
+jizhen	幾幀	156	no_contains
 kazhen	卡幀	2	no_contains
 nazhen	那幀	1	no_contains
 peia	賠啊	0	no_contains
@@ -252658,3 +252650,611 @@ zuodian	做點	998	no_contains
 zuohaozhunbei	做好準備	600	no_contains
 zuole	作了	600	no_contains
 zuowantongxiao	昨晚通宵	2	no_contains
+andunhao	安頓好	400	no_contains
+andunhaole	安頓好了	2	no_contains
+anpaihaole	安排好了	400	no_contains
+anzhihao	安置好	200	no_contains
+baihaole	擺好了	200	no_contains
+banba	搬吧	2	no_contains
+banbei	搬唄	1	no_contains
+banchulai	搬出來	400	no_contains
+banghaole	綁好了	2	no_contains
+banguolai	搬過來	200	no_contains
+banguoqu	搬過去	200	no_contains
+banhaole	拌好了	2	no_contains
+banhaole	搬好了	1	no_contains
+banhaole	辦好了	400	no_contains
+banhuilai	扳回來	2	no_contains
+banhuilai	搬回來	200	no_contains
+banhuiqu	搬回去	2	no_contains
+banjiale	半價了	2	no_contains
+banjiale	搬家了	200	no_contains
+banjinlai	搬進來	200	no_contains
+banjinqu	搬進去	200	no_contains
+bankai	搬開	200	no_contains
+banqi	搬起	128	no_contains
+banqu	搬去	400	no_contains
+banshang	搬上	600	no_contains
+banshanglai	搬上來	2	no_contains
+banshangqu	搬上去	2	no_contains
+banshangqu	板上去	0	no_contains
+banshangqu	班上去	1	no_contains
+banwanle	搬完了	2	no_contains
+banwanle	辦完了	200	no_contains
+banxia	搬下	200	no_contains
+banxialai	搬下來	199	no_contains
+banxialai	辦下來	200	no_contains
+banxiaqu	搬下去	2	no_contains
+banzhi	搬至	313	no_contains
+banzoule	伴奏了	2	no_contains
+banzoule	搬走了	400	no_contains
+baohaole	包好了	400	no_contains
+baohaole	報好了	2	no_contains
+baohaole	抱好了	1	no_contains
+beidingle	被定了	2	no_contains
+beidingle	被頂了	1	no_contains
+beihaole	備好了	200	no_contains
+beihaole	背好了	2	no_contains
+bendibushu	本地部署	200	no_contains
+bushuhao	部署好	2	no_contains
+bushuhaole	部署好了	2	no_contains
+bushushang	部署上	200	no_contains
+bushuwan	部署完	2	no_contains
+buzhihaole	不知好了	1	no_contains
+buzhihaole	佈置好了	2	no_contains
+caiba	猜吧	3	no_contains
+caibei	猜唄	1	no_contains
+canba	慘吧	2	no_contains
+ceshihaole	測試好了	2	no_contains
+chaoba	吵吧	2	no_contains
+chensijian	沉思間	2	no_contains
+chibei	吃唄	199	no_contains
+chiyijian	遲疑間	2	no_contains
+chongba	衝吧	200	no_contains
+chongbei	衝唄	2	no_contains
+chuanhaole	串號了	2	no_contains
+chuanhaole	傳好了	1	no_contains
+chuanhaole	穿好了	200	no_contains
+chuanzai	串在	197	no_contains
+chuba	出吧	2	no_contains
+chubei	出唄	2	no_contains
+congjiedian	從節點	200	no_contains
+cunba	存吧	2	no_contains
+cunhaole	存好了	2	no_contains
+dabei	打唄	2	no_contains
+dahaole	大號了	2	no_contains
+dahaole	打好了	400	no_contains
+dahaole	搭好了	200	no_contains
+dahaole	答好了	1	no_contains
+daiba	帶吧	2	no_contains
+daibei	帶唄	2	no_contains
+dajianhaole	搭建好了	2	no_contains
+dalihao	大理好	2	no_contains
+dalihao	打理好	200	no_contains
+danbiao	單表	200	no_contains
+danku	單庫	200	no_contains
+dingbuzhule	頂不住了	200	no_contains
+dingdaole	訂到了	2	no_contains
+dingdaole	頂到了	1	no_contains
+dingdiaole	定調了	2	no_contains
+dingdiaole	頂掉了	1	no_contains
+dinghuiqu	頂回去	2	no_contains
+dingle	頂了	657	no_contains
+dingshangqu	頂上去	200	no_contains
+dingtile	頂替了	200	no_contains
+dingzhule	叮囑了	200	no_contains
+dingzhule	定住了	2	no_contains
+dingzhule	盯住了	199	no_contains
+dingzhule	頂住了	400	no_contains
+ditoujian	低頭間	2	no_contains
+duba	讀吧	247	no_contains
+dubei	讀唄	2	no_contains
+duishijian	對時間	600	no_contains
+duishijian	對視間	2	no_contains
+duobiao	多表	200	no_contains
+duoku	多庫	2	no_contains
+duzhanshi	獨佔式	2	no_contains
+duzhanxing	獨佔性	200	no_contains
+duzhanxing	獨佔行	2	no_contains
+fabei	發唄	2	no_contains
+fanba	煩吧	2	no_contains
+fangba	放吧	2	no_contains
+fangbei	放唄	2	no_contains
+fanghaole	放好了	200	no_contains
+feiziying	非自營	2	no_contains
+fenghaole	封好了	1	no_contains
+fenghaole	封號了	3	no_contains
+fenghaole	縫好了	2	no_contains
+fenghaole	風好了	0	no_contains
+fua	付啊	1	no_contains
+fuba	付吧	200	no_contains
+fuba	扶吧	1	no_contains
+fuba	服吧	2	no_contains
+fubei	付唄	200	no_contains
+fuhaohua	符號化	600	no_contains
+fukuanba	付款吧	2	no_contains
+fuluyou	副路由	2	no_contains
+fuluyouqi	副路由器	200	no_contains
+fuma	付嘛	1	no_contains
+fune	付呢	2	no_contains
+fuping	副屏	2	no_contains
+fuqianba	付錢吧	2	no_contains
+fuqianba	膚淺吧	1	no_contains
+fuwan	付完	400	no_contains
+fuxianshiqi	副顯示器	2	no_contains
+fuzhiguolai	複製過來	200	no_contains
+fuzhiguoqu	複製過去	2	no_contains
+gaibei	改唄	2	no_contains
+gaihaole	蓋好了	200	no_contains
+gaihuilai	改回來	2	no_contains
+gaihuilai	該回來	1	no_contains
+gaihuiqu	改回去	2	no_contains
+gaihuiqu	該回去	1	no_contains
+ganbei	幹唄	2	no_contains
+geibei	給唄	2	no_contains
+gejitian	隔幾天	400	no_contains
+gekaile	隔開了	200	no_contains
+gele	擱了	2	no_contains
+gele	隔了	600	no_contains
+gelehenjiu	隔了很久	2	no_contains
+geleyitian	隔了一天	2	no_contains
+geyitian	隔一天	400	no_contains
+guanbei	關唄	2	no_contains
+guanhaole	管好了	2	no_contains
+guanhaole	關好了	1	no_contains
+guanxuanzhao	官宣照	2	no_contains
+guihuahao	規劃好	600	no_contains
+gushihua	故事化	200	no_contains
+hebei	喝唄	2	no_contains
+hengtiao	橫跳	200	no_contains
+hengzhetiao	橫著跳	2	no_contains
+huamianhua	畫面化	2	no_contains
+huanbei	換唄	2	no_contains
+huangluanjian	慌亂間	2	no_contains
+huanguolai	換過來	2	no_contains
+huanguolai	緩過來	200	no_contains
+huanguoqu	換過去	200	no_contains
+huanguoqu	還過去	2	no_contains
+huanhuilai	換回來	200	no_contains
+huanhuiqu	換回去	2	no_contains
+huanku	換庫	2	no_contains
+jiahaole	加好了	200	no_contains
+jiahaole	加號了	2	no_contains
+jianba	剪吧	279	no_contains
+jiangba	講吧	200	no_contains
+jiangbei	講唄	2	no_contains
+jianhaole	剪好了	2	no_contains
+jianhaole	建好了	400	no_contains
+jianhaole	見好了	1	no_contains
+jiaoba	交吧	198	no_contains
+jiaoba	叫吧	199	no_contains
+jiaoba	嚼吧	2	no_contains
+jiaoba	攪吧	0	no_contains
+jiaoba	教吧	200	no_contains
+jiaoba	澆吧	1	no_contains
+jiaoba	繳吧	197	no_contains
+jiaobei	交唄	200	no_contains
+jiaobei	叫唄	2	no_contains
+jiaobei	教唄	199	no_contains
+jiaole	繳了	276	no_contains
+jiaoma	繳嗎	195	no_contains
+jiaone	交呢	2	no_contains
+jiaoqianba	交錢吧	2	no_contains
+jiaotanjian	交談間	2	no_contains
+jiaowan	繳完	2	no_contains
+jieba	借吧	86	no_contains
+jiechu	接出	200	no_contains
+jiechuqu	接出去	2	no_contains
+jiehaole	借好了	0	no_contains
+jiehaole	接好了	2	no_contains
+jiehaole	結好了	1	no_contains
+jiejinlai	接近來	1	no_contains
+jiejinlai	接進來	2	no_contains
+jiezai	接在	599	no_contains
+jiezhangba	結賬吧	2	no_contains
+jihaole	幾號了	2	no_contains
+jihaole	極好了	0	no_contains
+jihaole	繫好了	3	no_contains
+jihaole	記好了	4	no_contains
+jihaole	記號了	1	no_contains
+jihuahao	計劃好	400	no_contains
+jinba	勁吧	1	no_contains
+jinba	盡吧	2	no_contains
+jinba	緊吧	199	no_contains
+jinba	進吧	200	no_contains
+jingxiutu	精修圖	2	no_contains
+jiubata	就把他	400	no_contains
+jiubata	就把她	200	no_contains
+jiubata	就把它	600	no_contains
+jiuku	舊庫	2	no_contains
+kaibei	開唄	2	no_contains
+kanbei	看唄	2	no_contains
+kaoguolai	拷過來	0	no_contains
+kaoguolai	考過來	1	no_contains
+kaoguolai	靠過來	2	no_contains
+kelihua	顆粒化	166	no_contains
+kouyuhua	口語化	600	no_contains
+kuba	酷吧	200	no_contains
+kubei	哭唄	2	no_contains
+laba	拉吧	2	no_contains
+laba	辣吧	1	no_contains
+lachejian	拉扯間	2	no_contains
+laguoqu	拉過去	2	no_contains
+lahuilai	拉回來	400	no_contains
+laibei	來唄	2	no_contains
+laihuihengtiao	來回橫跳	2	no_contains
+lengba	冷吧	601	no_contains
+lianba	練吧	200	no_contains
+lianbei	練唄	2	no_contains
+lianchu	連出	200	no_contains
+lianchuqu	連出去	2	no_contains
+lianru	連入	400	no_contains
+liaobei	聊唄	2	no_contains
+luanba	亂吧	2	no_contains
+lutoutu	路透圖	2	no_contains
+lutouzhao	路透照	2	no_contains
+luyouguize	路由規則	2	no_contains
+maba	罵吧	2	no_contains
+mabei	罵唄	2	no_contains
+mafanba	麻煩吧	2	no_contains
+maibei	買唄	2	no_contains
+maibei	賣唄	1	no_contains
+maidanba	買單吧	2	no_contains
+maihaole	買好了	400	no_contains
+maihaole	賣好了	2	no_contains
+manba	慢吧	2	no_contains
+manba	滿吧	1	no_contains
+mangba	忙吧	2	no_contains
+meiba	美吧	421	no_contains
+nabei	拿唄	1	no_contains
+nagai	哪該	2	no_contains
+nagai	那該	400	no_contains
+nagaiduohao	那該多好	200	no_contains
+nagairuhe	那該如何	200	no_contains
+nagaishi	那該是	200	no_contains
+nagaisi	那該死	200	no_contains
+nagaiyouduo	那該有多	2	no_contains
+nagaizaban	那該咋辦	2	no_contains
+nagaizenmeban	那該怎麼辦	400	no_contains
+najiuba	那就吧	2	no_contains
+najiuba	那就把	400	no_contains
+najiubata	那就把他	1	no_contains
+najiubata	那就把她	0	no_contains
+najiubata	那就把它	2	no_contains
+najiubie	那就別	200	no_contains
+najiudengdeng	那就等等	2	no_contains
+najiugei	那就給	200	no_contains
+najiulai	那就來	400	no_contains
+najiumafan	那就麻煩	200	no_contains
+najiuqu	那就去	400	no_contains
+najiurang	那就讓	400	no_contains
+najiushishi	那就試試	200	no_contains
+najiuxian	那就先	400	no_contains
+najiuxinku	那就辛苦	2	no_contains
+najiuyong	那就用	400	no_contains
+najiuzai	那就再	200	no_contains
+najiuzai	那就在	400	no_contains
+najiuzhemeban	那就這麼辦	2	no_contains
+najiuzhemedingle	那就這麼定了	2	no_contains
+nidinghao	你定好	1	no_contains
+nidinghao	擬定好	2	no_contains
+nihao	擬好	200	no_contains
+nihaole	你好了	2	no_contains
+nihaole	擬好了	1	no_contains
+nuoguolai	挪過來	2	no_contains
+nuoguoqu	挪過去	2	no_contains
+nuohuilai	挪回來	2	no_contains
+nuohuiqu	挪回去	2	no_contains
+paba	怕吧	2	no_contains
+paiba	拍吧	2	no_contains
+paibei	拍唄	2	no_contains
+pangluyou	旁路由	2	no_contains
+paobei	跑唄	2	no_contains
+peihaole	配好了	2	no_contains
+peihaole	陪好了	1	no_contains
+peizhihaole	配置好了	2	no_contains
+pianyiba	便宜吧	2	no_contains
+pinba	拼吧	2	no_contains
+pinzai	拼在	2	no_contains
+puhaole	鋪好了	200	no_contains
+qiangba	搶吧	2	no_contains
+qianguolai	前過來	0	no_contains
+qianguolai	牽過來	1	no_contains
+qianguolai	遷過來	3	no_contains
+qianguolai	錢過來	2	no_contains
+qianguoqu	前過去	0	no_contains
+qianguoqu	遷過去	2	no_contains
+qianguoqu	錢過去	1	no_contains
+qianhaole	牽好了	0	no_contains
+qianhaole	簽好了	2	no_contains
+qianhaole	錢好了	1	no_contains
+qieguolai	切過來	2	no_contains
+qieguoqu	且過去	2	no_contains
+qieguoqu	切過去	1	no_contains
+qiehuilai	切回來	2	no_contains
+qiehuiqu	切回去	2	no_contains
+quanku	全庫	2	no_contains
+quba	取吧	2	no_contains
+qubei	去唄	199	no_contains
+raoguoqu	繞過去	200	no_contains
+reba	熱吧	2	no_contains
+renbei	忍唄	2	no_contains
+rengba	扔吧	2	no_contains
+ruanluyou	軟路由	200	no_contains
+ruba	入吧	200	no_contains
+ruyou	如有	701	no_contains
+ruyoububian	如有不便	2	no_contains
+ruyoucuowu	如有錯誤	400	no_contains
+ruyouleitong	如有雷同	400	no_contains
+ruyouqinquan	如有侵權	600	no_contains
+ruyouwenti	如有問題	600	no_contains
+ruyouxuyao	如有需要	600	no_contains
+ruyouyiwai	如有意外	2	no_contains
+ruyouyiwen	如有疑問	600	no_contains
+saoba	掃吧	281	no_contains
+saobei	掃唄	2	no_contains
+saomaba	掃碼吧	2	no_contains
+shanbei	刪唄	2	no_contains
+shangbei	上唄	2	no_contains
+shanglianghaole	商量好了	200	no_contains
+shanku	刪庫	2	no_contains
+shehaole	設好了	2	no_contains
+shengba	剩吧	0	no_contains
+shengba	勝吧	1	no_contains
+shengba	升吧	2	no_contains
+shengba	生吧	200	no_contains
+shengba	省吧	3	no_contains
+shengbei	生唄	193	no_contains
+shengbei	省唄	2	no_contains
+shenghuohua	生活化	600	no_contains
+shenghuohua	生活話	2	no_contains
+shezhihaole	設置好了	200	no_contains
+shibei	試唄	2	no_contains
+shishixing	實時性	600	no_contains
+shouba	收吧	2	no_contains
+shoubei	收唄	2	no_contains
+shouhaole	收好了	200	no_contains
+shoushihaole	收拾好了	200	no_contains
+shuaba	刷吧	2	no_contains
+shuabei	刷唄	2	no_contains
+shuagujian	刷固件	2	no_contains
+shuahui	刷回	200	no_contains
+shuahuilai	刷回來	2	no_contains
+shuahuiqu	刷回去	2	no_contains
+shuajin	刷進	2	no_contains
+shuakaba	刷卡吧	2	no_contains
+shuangbiao	雙表	2	no_contains
+shuangku	雙庫	200	no_contains
+shuangxie	雙寫	200	no_contains
+shuawanle	刷完了	200	no_contains
+shuawanle	刷碗了	2	no_contains
+shuaxie	刷寫	200	no_contains
+shuaxitong	刷系統	2	no_contains
+shufuba	束縛吧	1	no_contains
+shufuba	舒服吧	2	no_contains
+shuibei	睡唄	1	no_contains
+shumianhua	書面化	200	no_contains
+shumianhua	書面話	2	no_contains
+shuobei	說唄	2	no_contains
+shuohuajian	說話間	400	no_contains
+shuoxiaojian	說笑間	2	no_contains
+shutiao	豎跳	200	no_contains
+sisuojian	思索間	2	no_contains
+siyouhuabushu	私有化部署	200	no_contains
+songba	松吧	2	no_contains
+songbei	送唄	2	no_contains
+suanbei	算唄	2	no_contains
+suohaole	鎖好了	2	no_contains
+taitoujian	抬頭見	200	no_contains
+taitoujian	抬頭間	2	no_contains
+tanhuajian	談話間	200	no_contains
+tengba	疼吧	2	no_contains
+tiaoan	調暗	583	no_contains
+tiaochang	調長	2	no_contains
+tiaocu	調粗	2	no_contains
+tiaoda	調大	400	no_contains
+tiaodan	調淡	2	no_contains
+tiaodi	調低	600	no_contains
+tiaoduan	調短	2	no_contains
+tiaoduo	調多	2	no_contains
+tiaogao	調高	600	no_contains
+tiaohaole	挑好了	2	no_contains
+tiaohaole	調好了	200	no_contains
+tiaohaole	跳好了	1	no_contains
+tiaojin	調緊	2	no_contains
+tiaojin	調近	1	no_contains
+tiaokuai	調快	200	no_contains
+tiaokuan	調寬	2	no_contains
+tiaoleng	調冷	2	no_contains
+tiaoliang	調亮	999	no_contains
+tiaoman	調慢	200	no_contains
+tiaonong	調濃	2	no_contains
+tiaonuan	調暖	2	no_contains
+tiaoqian	調淺	2	no_contains
+tiaoqiang	調強	200	no_contains
+tiaoqing	調輕	2	no_contains
+tiaoruan	調軟	2	no_contains
+tiaoruo	調弱	200	no_contains
+tiaoshao	調少	2	no_contains
+tiaoshen	調深	2	no_contains
+tiaoshihaole	調試好了	2	no_contains
+tiaosong	調松	2	no_contains
+tiaoxi	調細	2	no_contains
+tiaoxiao	調小	427	no_contains
+tiaoyuan	調遠	2	no_contains
+tiaozhong	調重	2	no_contains
+tieguoqu	貼過去	2	no_contains
+tiehaole	貼好了	2	no_contains
+tingba	停吧	2	no_contains
+tingbei	聽唄	2	no_contains
+tingyiting	停一停	400	no_contains
+tongba	痛吧	2	no_contains
+tongbuguolai	同步過來	2	no_contains
+tongbuguoqu	同步過去	1	no_contains
+tongbuguoqu	通不過去	2	no_contains
+touba	偷吧	199	no_contains
+touba	投吧	200	no_contains
+toubei	投唄	200	no_contains
+tuibei	退唄	2	no_contains
+tuihuiqu	退回去	200	no_contains
+tuoguoqu	拖過去	2	no_contains
+tuxianghua	圖像化	200	no_contains
+wanba	晚吧	2	no_contains
+wanbei	玩唄	598	no_contains
+wanbi	挽臂	2	no_contains
+wangebo	挽胳膊	2	no_contains
+wanqixiuzi	挽起袖子	200	no_contains
+wanshou	挽手	400	no_contains
+wanshoubi	挽手臂	200	no_contains
+wanxiuzi	挽袖子	2	no_contains
+wanzhegebo	挽著胳膊	2	no_contains
+wanzheshoubi	挽著手臂	2	no_contains
+wenba	穩吧	2	no_contains
+wenbei	問唄	2	no_contains
+wuxianzhongji	無線中繼	2	no_contains
+xiangbei	想唄	2	no_contains
+xianliaojian	閒聊間	2	no_contains
+xiaobei	笑唄	2	no_contains
+xiba	洗吧	199	no_contains
+xibei	洗唄	2	no_contains
+xiebei	寫唄	2	no_contains
+xiehaole	寫好了	400	no_contains
+xiezhenzhao	寫真照	2	no_contains
+xinku	新庫	2	no_contains
+xinkuba	辛苦吧	2	no_contains
+xiubei	修唄	2	no_contains
+xuanbei	選唄	2	no_contains
+xuanchuanzhao	宣傳照	200	no_contains
+xuanhaole	選好了	400	no_contains
+xueba	學吧	197	no_contains
+xuebei	學唄	2	no_contains
+yangba	養吧	601	no_contains
+yangbei	養唄	2	no_contains
+yantanjian	言談間	2	no_contains
+yiguoqu	一過去	200	no_contains
+yiguoqu	以過去	199	no_contains
+yiguoqu	已過去	600	no_contains
+yiguoqu	移過去	2	no_contains
+yijianbushu	一鍵部署	2	no_contains
+yijinghua	以淨化	200	no_contains
+yijinghua	已經化	2	no_contains
+yijinghua	意境化	1	no_contains
+yingluyou	硬路由	2	no_contains
+yixianghua	一向話	2	no_contains
+yixianghua	意象化	200	no_contains
+yongbei	用唄	2	no_contains
+youyujian	有遇見	2	no_contains
+youyujian	有預見	200	no_contains
+youyujian	猶豫間	1	no_contains
+yuehaole	約好了	400	no_contains
+yuehaole	越好了	200	no_contains
+yunduanbushu	雲端部署	2	no_contains
+zaiting	再停	200	no_contains
+zangba	髒吧	2	no_contains
+zaoba	早吧	2	no_contains
+zaoxingzhao	造型照	2	no_contains
+zhaoba	找吧	200	no_contains
+zhaobei	找唄	2	no_contains
+zhegai	這該	200	no_contains
+zhegairuhe	這該如何	2	no_contains
+zhegaishi	這該是	200	no_contains
+zhegaiyouduo	這該有多	2	no_contains
+zhegaizaban	這該咋辦	2	no_contains
+zhegaizazheng	這該咋整	2	no_contains
+zhegaizenmeban	這該怎麼辦	200	no_contains
+zhejiuba	這就把	400	no_contains
+zhejiuba	這酒吧	2	no_contains
+zhuanba	轉吧	2	no_contains
+zhuanbei	轉唄	2	no_contains
+zhuanghaole	裝好了	200	no_contains
+zhuanshenjian	轉身間	2	no_contains
+zhucangku	主倉庫	1	no_contains
+zhucangku	貯藏庫	2	no_contains
+zhucongku	主從庫	2	no_contains
+zhufuwuqi	主服務器	200	no_contains
+zhuguidao	主軌道	200	no_contains
+zhuhaole	住好了	2	no_contains
+zhuhaole	煮好了	200	no_contains
+zhujiedian	主節點	400	no_contains
+zhujincheng	主進程	2	no_contains
+zhuluyou	主路由	200	no_contains
+zhuluyouqi	主路由器	200	no_contains
+zhumoxing	主模型	2	no_contains
+zhumoxing	鑄模型	1	no_contains
+zhuping	主屏	400	no_contains
+zhupingmu	主屏幕	400	no_contains
+zhuxianshiqi	主顯示器	2	no_contains
+zhuyuming	主域名	200	no_contains
+zibushu	自部署	200	no_contains
+zifenzhi	子分支	2	no_contains
+zifenzhi	自分支	0	no_contains
+zifenzhi	自焚之	1	no_contains
+zigengxin	字更新	1	no_contains
+zigengxin	自更新	2	no_contains
+ziluyou	子路有	1	no_contains
+ziluyou	子路由	2	no_contains
+ziluyouqi	子路由器	2	no_contains
+ziqi	自啟	200	no_contains
+ziqian	自籤	2	no_contains
+ziqianming	字簽名	1	no_contains
+ziqianming	自簽名	2	no_contains
+zituoguan	自託管	2	no_contains
+ziyingcang	自營倉	2	no_contains
+ziyingdian	自營店	200	no_contains
+ziyingpingtai	自營平臺	2	no_contains
+ziyingpinpai	自營品牌	2	no_contains
+ziyingshangpin	自營商品	200	no_contains
+ziyunying	自運營	200	no_contains
+zizhanghao	子賬號	200	no_contains
+zongcishu	總詞數	2	no_contains
+zongdaxiao	總大小	200	no_contains
+zongfeiyong	總費用	600	no_contains
+zonghangshu	總行數	2	no_contains
+zonghaoshi	總耗時	2	no_contains
+zonghuafei	總花費	200	no_contains
+zongjiage	總價格	200	no_contains
+zongjine	總金額	600	no_contains
+zongkaixiao	總開銷	2	no_contains
+zonglicheng	總理稱	2	no_contains
+zonglicheng	總里程	600	no_contains
+zongliuliang	總流量	400	no_contains
+zongrongliang	總容量	400	no_contains
+zongtiaoshu	總條數	2	no_contains
+zongxiaoliang	總銷量	600	no_contains
+zongyongliang	總用量	200	no_contains
+zongyusuan	總預算	400	no_contains
+zongzhichu	總支出	600	no_contains
+zongzishu	總字數	200	no_contains
+zoubei	走唄	2	no_contains
+zuba	租吧	2	no_contains
+zubei	租唄	2	no_contains
+zuoan	做暗	2	no_contains
+zuobao	做薄	2	no_contains
+zuobei	做唄	2	no_contains
+zuobei	坐唄	1	no_contains
+zuochang	做長	200	no_contains
+zuocu	做粗	2	no_contains
+zuodi	做低	200	no_contains
+zuoduan	做短	200	no_contains
+zuogao	做高	400	no_contains
+zuohou	做厚	2	no_contains
+zuohuai	做壞	2	no_contains
+zuojing	做精	600	no_contains
+zuokuai	做快	2	no_contains
+zuokuan	做寬	2	no_contains
+zuoliang	做亮	2	no_contains
+zuoman	做慢	2	no_contains
+zuoqian	做淺	2	no_contains
+zuoqiang	做強	600	no_contains
+zuoqing	做輕	2	no_contains
+zuoruan	做軟	2	no_contains
+zuoruo	做弱	200	no_contains
+zuoshen	做深	600	no_contains
+zuoshi	做實	279	no_contains
+zuotou	做透	471	no_contains
+zuowen	做穩	2	no_contains
+zuoxi	做細	234	no_contains
+zuoying	做硬	2	no_contains
+zuoyouhengtiao	左右橫跳	2	no_contains
+zuozhai	做窄	2	no_contains
+zuozhong	做重	200	no_contains
