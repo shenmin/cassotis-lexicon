@@ -26,6 +26,8 @@
 # The words of the everyday conversation batch of 2026-12-05 are counted only where they stand as words, the other words keep their counts.
 # The words of the 付吧 / 交吧 / 投吧 / 生呗 and 自营店 / 主路由 / 调弱 / 那就把 batch of 2026-12-06 are counted only where they stand as words, the other words keep their counts.
 # Counts corrected on 2026-12-07 for the words added from 2026-12-04 to 2026-12-06: a word that ends a line had been counted again for each longer word being counted with the same first character.
+# The words of the batch of 毫无保留地 of 2026-12-08 are counted only where they stand as words, the other words keep their counts.
+# The words of the import weights by the counts of 2026-12-08 are counted only where they stand as words, the other words keep their counts.
 一一	1836
 一一对应	20
 一丁	85
@@ -67464,6 +67466,7 @@
 毫无价值	2
 毫无作用	30
 毫无保留	182
+毫无保留地	23
 毫无关系	18
 毫无办法	77
 毫无压力	729
