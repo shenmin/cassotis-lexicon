@@ -3,13 +3,15 @@ from pathlib import Path
 import sys
 import unittest
 
+from test_completion_count_prior import count_prior
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_external_cedict as builder
 
 ROWS = (
     ("xiping", "\u606f\u5c4f", "\u606f\u5c4f", 560),
-    ("haoji", "\u597d\u8bb0", "\u597d\u8a18", 0),
+    ("haoji", "\u597d\u8bb0", "\u597d\u8a18", 600),
     ("yiji", "\u6613\u8bb0", "\u6613\u8a18", 360),
     ("liangping", "\u4eae\u5c4f", "\u4eae\u5c4f", 420),
     ("zheliangxiang", "\u8fd9\u4e24\u9879", "\u9019\u5169\u9805", 520),
@@ -60,7 +62,7 @@ class DailyScreenPhraseTests(unittest.TestCase):
                 fields = line.split("\t")
                 priors[tuple(fields[:2])] = tuple(map(int, fields[2:]))
             for row in ROWS:
-                self.assertEqual((80, 0, 0, 0, 0, 0, 0), priors[(row[0], row[index])])
+                self.assertEqual(count_prior(variant, (row[0], row[index])), priors[(row[0], row[index])])
 
 
 if __name__ == "__main__":

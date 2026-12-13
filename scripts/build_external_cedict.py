@@ -22133,6 +22133,125 @@ def _build_completion_vertical_layer_maps(
     return sc_layers, tc_layers
 
 
+# The completion prior of a word of the curated daily supplement comes from the
+# lexicon's own counts of the general text and of everyday conversation, as the
+# rows of a lexicon batch do (tools/lexicon_batch/delta.py of the IME calls
+# completion_count_prior_row), so that a full build and a batch give the same
+# row. The supplement lists words to be typeable, not their use: its usage
+# scores, its two sources and a floor of 200 had put every such word above the
+# commoner words of its prefix in the one-key choice, while a batch's words had
+# 80. jieba's frequency f enters the prior as r = log1p(f) / max_log; r is read
+# off the general text's count by the median r of the words jieba holds at that
+# count (fitted on the dictionary of 2026-12-10, words in neither curated
+# manifest and in no vertical layer), so a daily word counts as a word jieba
+# holds at its use. Conversation's count goes on the general text's scale by
+# the two totals.
+COMPLETION_COUNT_PRIOR_KNOTS = (
+    (0.0, 0.0), (2.0, 0.193), (3.0, 0.210), (4.0, 0.228), (5.0, 0.236),
+    (6.0, 0.268), (7.0, 0.319), (8.0, 0.385), (9.0, 0.465), (10.0, 0.540),
+    (11.0, 0.619), (12.0, 0.713), (13.0, 0.793), (14.0, 0.870), (16.0, 1.0),
+)
+# max_log / cap99 of jieba's two normalizations (its direct frequency signal and
+# its usage signal), the median over the words only jieba holds.
+COMPLETION_COUNT_PRIOR_USAGE_SCALE = 1.606
+# A word no source holds (no jieba frequency, document, persistence or usage
+# source, no vertical layer) takes the count rule's row as well, so that the
+# general text's and conversation's counts rate it as they rate a daily word.
+COMPLETION_COUNT_BARE_WORDS = False
+
+
+def load_completion_counts(
+    repo_root: pathlib.Path,
+) -> Tuple[Dict[str, int], Dict[str, int], float]:
+    """The general text's and conversation's counts of words (simplified), and
+    the factor that puts a conversation count on the general text's scale."""
+
+    def load(path: pathlib.Path) -> Dict[str, int]:
+        counts: Dict[str, int] = {}
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line and not line.startswith("#"):
+                word, count = line.split("\t")
+                counts[word] = int(count)
+        return counts
+
+    general = load(repo_root / "manifests/general_word_counts.tsv")
+    conversation = load(repo_root / "manifests/conversation_word_counts.tsv")
+    return general, conversation, sum(general.values()) / max(1, sum(conversation.values()))
+
+
+_COUNT_PRIOR_TW2S = None
+
+
+def completion_count_prior_row(
+    text: str,
+    *,
+    traditional: bool,
+    general_counts: Dict[str, int],
+    conversation_counts: Dict[str, int],
+    conversation_scale: float,
+    layer_kind: int,
+    path_score: int,
+) -> Tuple[int, int, int, int, int, int, int]:
+    """The prior row of a curated supplement word from the counts alone: the
+    row of a word only jieba holds, at the frequency jieba would give its use
+    (corpus = r^3, usage of one source, one source where jieba's usage signal
+    reaches its hit level). A traditional word takes the counts of its
+    simplified form (tw2s, as the word-frequency tables do). No document,
+    persistence, curated usage, curated sources or floor; the vertical penalty
+    as for any word."""
+
+    global _COUNT_PRIOR_TW2S
+    word = text
+    if traditional:
+        if _COUNT_PRIOR_TW2S is None:
+            import opencc
+
+            _COUNT_PRIOR_TW2S = opencc.OpenCC("tw2s")
+        word = _COUNT_PRIOR_TW2S.convert(text)
+    frequency = max(
+        float(general_counts.get(word, 0)),
+        conversation_scale * conversation_counts.get(word, 0),
+    )
+    x = math.log1p(frequency)
+    knots = COMPLETION_COUNT_PRIOR_KNOTS
+    r = 1.0
+    for (x0, y0), (x1, y1) in zip(knots, knots[1:]):
+        if x < x1:
+            r = y0 + (y1 - y0) * (x - x0) / (x1 - x0)
+            break
+    corpus_component = r ** 1.5
+    jieba_usage = min(1.0, COMPLETION_COUNT_PRIOR_USAGE_SCALE * r)
+    source_count = int(jieba_usage >= 0.06)
+    # _build_usage_signal_map: jieba's weight, shaped for a single source.
+    usage = 0.31 * jieba_usage * 0.72 if source_count else 0.0
+    popularity = (
+        0.08
+        + usage * 0.26
+        + corpus_component * 0.31
+        + min(1.0, source_count / 3.0) * 0.10
+    )
+    layer_kind = min(3, max(0, layer_kind))
+    vertical_penalty = 0
+    if layer_kind > 0:
+        general_support = max(
+            usage * 0.85, corpus_component, min(1.0, source_count / 3.0)
+        )
+        relief = min(0.90, general_support * 0.82)
+        vertical_penalty = int(
+            round({1: 150, 2: 240, 3: 340}[layer_kind] * (1.0 - relief))
+        )
+    popularity_prior = min(1000, max(1, int(round(popularity * 1000.0)) - vertical_penalty))
+    return (
+        popularity_prior,
+        int(round(corpus_component * 1000.0)),
+        0,
+        source_count,
+        vertical_penalty,
+        layer_kind,
+        min(1000, max(0, path_score)),
+    )
+
+
 def _build_completion_popularity_prior(
     dictionary_path: pathlib.Path,
     *,
@@ -22149,10 +22268,16 @@ def _build_completion_popularity_prior(
     exact_only_keys: Set[Tuple[str, str]] | None = None,
     specialist_common_terms: Dict[str, int] | None = None,
     catalogue_terms: Set[str] | None = None,
+    completion_counts: Tuple[Dict[str, int], Dict[str, int], float] | None = None,
+    traditional: bool = False,
+    count_bare_words: bool = False,
 ) -> Tuple[Dict[Tuple[str, str], Tuple[int, int, int, int, int, int, int]], Dict[str, int]]:
     """Build a completion popularity prior without reusing dictionary weight.
     A catalogue term of the medicine layer (catalogue_terms) is exact only,
-    like a reviewed specialist entry."""
+    like a reviewed specialist entry. A word of the curated supplement
+    (curated_low_terms, not a hot term) takes its row from the counts alone
+    (completion_count_prior_row; completion_counts is load_completion_counts'
+    answer, required with curated_low_terms)."""
 
     output: Dict[Tuple[str, str], Tuple[int, int, int, int, int, int, int]] = {}
     stats = {
@@ -22161,7 +22286,10 @@ def _build_completion_popularity_prior(
         f"{stats_prefix}_completion_prior_vertical_rows": 0,
         f"{stats_prefix}_completion_prior_cold_vertical_rows": 0,
         f"{stats_prefix}_completion_prior_medicine_catalogue_rows": 0,
+        f"{stats_prefix}_completion_prior_count_rows": 0,
     }
+    if curated_low_terms and completion_counts is None:
+        raise ValueError("curated_low_terms take their prior from completion_counts")
 
     with dictionary_path.open("r", encoding="utf-8-sig") as handle:
         for line_number, raw_line in enumerate(handle, start=1):
@@ -22216,8 +22344,27 @@ def _build_completion_popularity_prior(
                         popularity, 0.45 + min(0.10, usage * 0.10)
                     )
                 layer_kind = 0
-            elif text in curated_low_terms:
-                popularity = max(popularity, 0.20 + min(0.20, usage * 0.20))
+            elif text in curated_low_terms or (
+                count_bare_words
+                and completion_counts is not None
+                and layer_kind == 0
+                and not (usage or corpus or document or persistence or source_count)
+            ):
+                value = completion_count_prior_row(
+                    text,
+                    traditional=traditional,
+                    general_counts=completion_counts[0],
+                    conversation_counts=completion_counts[1],
+                    conversation_scale=completion_counts[2],
+                    layer_kind=layer_kind,
+                    path_score=path_score,
+                )
+                stats[f"{stats_prefix}_completion_prior_count_rows"] += 1
+                key = (pinyin, text)
+                current = output.get(key)
+                if current is None or value > current:
+                    output[key] = value
+                continue
 
             vertical_penalty = 0
             if layer_kind > 0:
@@ -22291,6 +22438,9 @@ def _write_completion_popularity_prior(
                 f"{pinyin}\t{text}\t{values[0]}\t{values[1]}\t{values[2]}\t"
                 f"{values[3]}\t{values[4]}\t{values[5]}\t{values[6]}\n"
             )
+
+
+COMPLETION_LOOKUP_TAIL_WEIGHT = 20
 
 
 def _build_completion_exact_lookup(
@@ -22457,10 +22607,16 @@ def _build_completion_exact_lookup(
             ],
             *,
             popularity: bool,
-        ) -> Tuple[int, int, str, str]:
+        ) -> Tuple[int, int, int, str, str]:
+            # A word of COMPLETION_LOOKUP_TAIL_WEIGHT or less ranks behind
+            # every heavier word by popularity as well as by weight, so that it
+            # takes a place of the prefix only where the heavier words leave
+            # one: added at such a weight, a word must not push a heavier one
+            # out of the one-key pool.
             primary = candidate[3] if popularity else candidate[2]
             primary += 80 if candidate[10] else 0
-            return (-primary, len(_split_text_units(candidate[1])), candidate[1], candidate[0])
+            return (int(candidate[2] <= COMPLETION_LOOKUP_TAIL_WEIGHT), -primary,
+                    len(_split_text_units(candidate[1])), candidate[1], candidate[0])
 
         ranked_weight = sorted(
             candidates, key=lambda item: rank_key(item, popularity=False)
@@ -27443,6 +27599,7 @@ def main() -> int:
                 ),
             )
         )
+        completion_counts = load_completion_counts(repo_root)
         completion_sc_path_scores = _build_completion_path_score_map(
             baseline_lm_transition_sc, sc_lm_transition_priors
         )
@@ -27466,6 +27623,9 @@ def main() -> int:
                     exact_only_keys=specialist_sc_keys | curated_exact_only_sc_keys,
                     specialist_common_terms=specialist_common_terms,
                     catalogue_terms=medicine_catalogue_sc_terms,
+                    completion_counts=completion_counts,
+                    traditional=False,
+                    count_bare_words=COMPLETION_COUNT_BARE_WORDS,
                 )
             )
             if output_completion_prior_sc is not None:
@@ -27504,6 +27664,9 @@ def main() -> int:
                     exact_only_keys=specialist_tc_keys | curated_exact_only_tc_keys,
                     specialist_common_terms=specialist_common_terms,
                     catalogue_terms=medicine_catalogue_tc_terms,
+                    completion_counts=completion_counts,
+                    traditional=True,
+                    count_bare_words=COMPLETION_COUNT_BARE_WORDS,
                 )
             )
             if output_completion_prior_tc is not None:

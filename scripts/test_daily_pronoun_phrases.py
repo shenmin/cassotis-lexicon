@@ -3,6 +3,8 @@ from pathlib import Path
 import sys
 import unittest
 
+from test_completion_count_prior import count_prior
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_external_cedict as builder
@@ -85,7 +87,7 @@ class DailyPronounPhrasesTests(unittest.TestCase):
                           for row in (line.rstrip().split("\t") for line in stream)}
             for row in ROWS:
                 with self.subTest(variant=variant, word=row[index]):
-                    self.assertEqual((80, 0, 0, 0, 0, 0, 0), priors[(row[0], row[index])])
+                    self.assertEqual(count_prior(variant, (row[0], row[index])), priors[(row[0], row[index])])
 
 
 if __name__ == "__main__":

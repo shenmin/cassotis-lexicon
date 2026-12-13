@@ -3,6 +3,8 @@ from pathlib import Path
 import sys
 import unittest
 
+from test_completion_count_prior import count_prior
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_external_cedict as builder
@@ -46,7 +48,7 @@ class DailyCryptoKeyTests(unittest.TestCase):
             for filename, expected in (
                 (f"dict_clean_{variant}.txt", {k: [str(v)] for k, v in self.maps[index].items()}),
                 (f"dict_completion_prior_{variant}.txt",
-                 {k: ["80", "0", "0", "0", "0", "0", "0"] for k in self.maps[index]}),
+                 {k: count_prior(variant, k, strings=True) for k in self.maps[index]}),
             ):
                 found = {}
                 with (ROOT / "data/generated" / filename).open(encoding="utf-8") as stream:

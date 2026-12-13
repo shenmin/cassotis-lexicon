@@ -10,6 +10,8 @@ from pathlib import Path
 import sys
 import unittest
 
+from test_completion_count_prior import count_prior
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_external_cedict as builder
@@ -216,7 +218,7 @@ class DailyClassicalPoetryTests(unittest.TestCase):
                 if row[1] in MERGED:
                     self.assertIn((row[0], text), rows)
                     continue
-                self.assertEqual((80, 0, 0, 0, 0, 0, 0), tuple(map(int, rows[(row[0], text)])), row[1])
+                self.assertEqual(count_prior(variant, (row[0], text)), tuple(map(int, rows[(row[0], text)])), row[1])
 
     def test_completions(self):
         for index, variant in enumerate(("sc", "tc"), 1):

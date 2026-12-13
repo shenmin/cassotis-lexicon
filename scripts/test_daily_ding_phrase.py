@@ -3,6 +3,8 @@ from pathlib import Path
 import sys
 import unittest
 
+from test_completion_count_prior import count_prior
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_external_cedict as builder
@@ -35,7 +37,7 @@ class DailyDingPhraseTests(unittest.TestCase):
     def test_generated_entry_and_no_invented_corpus_evidence(self):
         for variant, word in zip(("sc", "tc"), WORDS):
             for kind, suffix in (("clean", ["180", "no_contains"]),
-                                 ("completion_prior", ["80", "0", "0", "0", "0", "0", "0"])):
+                                 ("completion_prior", count_prior(variant, (PINYIN, word), strings=True))):
                 matches = []
                 with (ROOT / f"data/generated/dict_{kind}_{variant}.txt").open(
                         encoding="utf-8") as stream:
@@ -65,8 +67,11 @@ class DailyDingPhraseTests(unittest.TestCase):
             self.assertEqual({"dingzai", "dingzaipi", "dingzaipigu", "dingzaipiguhou"},
                              {row[0] for row in matches})
             self.assertEqual(4, len(matches))
+            prior = count_prior(variant, (PINYIN, word), strings=True)
+            # The lookup's columns: weight, popularity, corpus, document, sources, path, penalty, layer,
+            # anchored.
             for row in matches:
-                self.assertEqual(["180", "80", "0", "0", "0", "0", "0", "0", "0"], row[3:12])
+                self.assertEqual(["180", *prior[:4], prior[6], prior[4], prior[5], "0"], row[3:12])
 
 
 if __name__ == "__main__":

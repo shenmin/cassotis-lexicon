@@ -11,6 +11,8 @@ from pathlib import Path
 import sys
 import unittest
 
+from test_completion_count_prior import count_prior
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_external_cedict as builder
@@ -130,7 +132,7 @@ class DailyReadingsErhuaTests(unittest.TestCase):
             shown = taiwan_text if variant == "tc" else str
             for row in ROWS:
                 self.assertEqual([str(row[3]), "no_contains"], rows[(row[0], shown(row[index]))])
-                self.assertEqual(["80", "0", "0", "0", "0", "0", "0"], prior[(row[0], shown(row[index]))])
+                self.assertEqual(count_prior(variant, (row[0], shown(row[index])), strings=True), prior[(row[0], shown(row[index]))])
 
     def test_readings_that_were_errors(self):
         for wrong, right, sc, tc in REKEYED:

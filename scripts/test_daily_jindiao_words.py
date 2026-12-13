@@ -11,6 +11,8 @@ from pathlib import Path
 import sys
 import unittest
 
+from test_completion_count_prior import count_prior
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_external_cedict as builder
@@ -98,7 +100,7 @@ class DailyJindiaoWordsTests(unittest.TestCase):
             for row in ROWS:
                 key = (written_key(rows, row[0], row[index]), row[index])
                 self.assertEqual([str(row[3]), "no_contains"], rows[key])
-                self.assertEqual(["80", "0", "0", "0", "0", "0", "0"], prior[key])
+                self.assertEqual(count_prior(variant, key, strings=True), prior[key])
             for row in FORCED:
                 self.assertEqual(str(row[3]), rows[(written_key(rows, row[0], row[index]), row[index])][0])
 

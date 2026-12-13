@@ -3,6 +3,8 @@ from pathlib import Path
 import sys
 import unittest
 
+from test_completion_count_prior import count_prior
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_external_cedict as builder
@@ -54,7 +56,7 @@ class DailyVerbLeTests(unittest.TestCase):
                     if key in mapping:
                         self.assertNotIn(key, priors)
                         priors[key] = row[2:]
-            self.assertEqual({key: ["80", "0", "0", "0", "0", "0", "0"] for key in mapping}, priors)
+            self.assertEqual({key: count_prior(variant, key, strings=True) for key in mapping}, priors)
 
     def test_requested_words_are_present_once(self):
         for py, text in (

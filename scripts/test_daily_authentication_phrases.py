@@ -3,6 +3,8 @@ from pathlib import Path
 import sys
 import unittest
 
+from test_completion_count_prior import count_prior
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_external_cedict as builder
@@ -41,7 +43,7 @@ class DailyAuthenticationTests(unittest.TestCase):
         for index, variant in enumerate(("sc", "tc"), 1):
             rows = read_rows(f"dict_completion_prior_{variant}.txt")
             for row in ROWS:
-                self.assertEqual((80, 0, 0, 0, 0, 0, 0),
+                self.assertEqual(count_prior(variant, (row[0], row[index])),
                                  tuple(map(int, rows[(row[0], row[index])])))
 
 

@@ -3,6 +3,8 @@ from pathlib import Path
 import sys
 import unittest
 
+from test_completion_count_prior import count_prior
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import build_external_cedict as builder
@@ -98,7 +100,7 @@ class DailyUiPhraseTests(unittest.TestCase):
                     if tuple(row[:2]) in expected:
                         self.assertNotIn(tuple(row[:2]), prior)
                         prior[tuple(row[:2])] = tuple(map(int, row[2:]))
-            self.assertEqual({key: (80, 0, 0, 0, 0, 0, 0) for key in expected}, prior)
+            self.assertEqual({key: count_prior(variant, key) for key in expected}, prior)
 
     def test_new_words_are_available_to_completion_lookup(self):
         for variant, expected in zip(('sc', 'tc'), self.maps):

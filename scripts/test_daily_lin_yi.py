@@ -4,6 +4,8 @@ import sys
 import tempfile
 import unittest
 
+from test_completion_count_prior import count_prior
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import build_external_cedict as builder
@@ -105,7 +107,7 @@ class DailyLinYiTests(unittest.TestCase):
                     self.assertIn((text, weight), rows[original_py])
                     self.assertEqual(prior[(original_py, text)], prior[(py, text)])
                 else:
-                    self.assertEqual((80, 0, 0, 0, 0, 0, 0), prior[(py, text)])
+                    self.assertEqual(count_prior(variant, (py, text)), prior[(py, text)])
             self.assertNotIn(LIN + ('\u7740' if variant == 'sc' else '\u8457'),
                              [text for text, _ in rows.get('lingzhe', [])])
             if variant == 'sc':

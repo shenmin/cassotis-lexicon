@@ -1416,9 +1416,9 @@ andelieyeweiqi	安德烈耶维奇	316
 andelu	安德鲁	277
 andemo	安的摩	556
 andemoni	安的摩尼	597
-andi	暗地	598
+andi	暗地	599
 andi	安迪	600
-andi	案底	599
+andi	案底	598
 andi'aojiyasheng	安蒂奥基亚省	304
 andian	鞍点	305
 andiantong	胺碘酮	470
@@ -1624,7 +1624,7 @@ anjian	案件	1000
 anjian	按件	200
 anjian	暗箭	199
 anjiankou	安检口	200
-anjianmen	安检门	400
+anjianmen	安检门	260
 anjiannanfang	暗箭难防	624
 anjianqudong	按键驱动	672
 anjianr	暗间儿	232
@@ -2343,7 +2343,7 @@ aolinpike	奥林匹克	656
 aolinpikecun	奥林匹克村	262
 aolinpikegongyuan	奥林匹克公园	332
 aolinpikejiangbei	奥林匹克奖杯	811
-aolinpikejingsai	奥林匹克竞赛	600
+aolinpikejingsai	奥林匹克竞赛	200
 aolinpikesai	奥林匹克赛	274
 aolinpiketiyuchang	奥林匹克体育场	348
 aolinpikeyundong	奥林匹克运动	356
@@ -4990,7 +4990,7 @@ banhui	扳回	1000
 banhui	搬回	280
 banhui	班会	999
 banhuiyicheng	扳回一城	260
-banhuiyiju	扳回一局	200
+banhuiyiju	扳回一局	185
 banhuo	搬货	700
 banhuo	拌和	388
 banhuo	办货	329
@@ -6226,8 +6226,8 @@ baoweibu	保卫部	400
 baoweier	鲍威尔	250
 baoweierhu	鲍威尔湖	482
 baoweiheceshi	包围盒测试	723
-baoweike	保卫科	400
-baoweiquan	包围圈	600
+baoweike	保卫科	156
+baoweiquan	包围圈	216
 baoweixibao	保卫细胞	540
 baoweizhe	保卫者	460
 baoweizuguo	保卫祖国	405
@@ -6389,7 +6389,7 @@ baozheng	保证	1000
 baozheng	暴政	600
 baozhengjin	保证金	504
 baozhengren	保证人	232
-baozhengshu	保证书	600
+baozhengshu	保证书	503
 baozhi	报纸	982
 baozhi	保值	132
 baozhi	薄纸	131
@@ -6411,8 +6411,8 @@ baozhu	保住	208
 baozhu	包住	188
 baozhu	爆竹	187
 baozhuang	包装	551
-baozhuangdai	包装袋	600
-baozhuanghe	包装盒	600
+baozhuangdai	包装袋	309
+baozhuanghe	包装盒	309
 baozhuangwu	包装物	394
 baozhuangzhi	包装纸	432
 baozhun	保准	423
@@ -6957,7 +6957,7 @@ beiduan	北端	421
 beiduanchiying	北短翅莺	260
 beidui	背对	433
 beiduibei	背对背	409
-beiduizhe	背对着	400
+beiduizhe	背对着	143
 beidunniecihe	北顿涅茨河	258
 beiduo	贝多	194
 beiduofen	贝多芬	281
@@ -7049,8 +7049,8 @@ beiguanqu	北关区	165
 beiguanyanshi	悲观厌世	638
 beiguanzhuyi	悲观主义	570
 beiguo	背锅	1000
-beiguo	背过	10
-beiguo	北国	1
+beiguo	背过	230
+beiguo	北国	231
 beiguoxia	背锅侠	1000
 beihai	被害	997
 beihai	北海	783
@@ -7067,7 +7067,7 @@ beihaiwangxiang	被害妄想	597
 beihaiwangxiangzheng	被害妄想症	200
 beihaizhe	被害者	677
 beihan	北汉	493
-beihan	北韩	361
+beihan	北韩	12
 beihandai	北寒带	198
 beihao	备好	600
 beihei	被黑	600
@@ -7105,7 +7105,7 @@ beijian	卑贱	952
 beijian	焙煎	273
 beijian	备件	600
 beijiang	备降	999
-beijiang	北江	600
+beijiang	北江	279
 beijiangzhuanqu	北江专区	482
 beijianshu	被减数	379
 beijiao	北角	600
@@ -7361,7 +7361,7 @@ beikaobei	背靠背	438
 beikaodashuhaochengliang	背靠大树好乘凉	200
 beike	备课	960
 beike	贝克	744
-beike	贝壳	749
+beike	贝壳	654
 beike	碑刻	600
 beike'er	贝克尔	240
 beikeer	贝克尔	240
@@ -8207,7 +8207,7 @@ biance	鞭策	397
 biancha	变差	700
 bianchan	变产	323
 bianchang	变长	700
-bianchang	边长	1
+bianchang	边长	279
 bianchangmoji	鞭长莫及	455
 bianchao	煸炒	305
 bianche	便车	331
@@ -8953,7 +8953,7 @@ biaopai	标牌	628
 biaopan	表盘	387
 biaopei	标配	323
 biaopi	表皮	454
-biaopiceng	表皮层	400
+biaopiceng	表皮层	184
 biaopimao	表皮毛	500
 biaopinangzhong	表皮囊肿	540
 biaopiputaoqiujun	表皮葡萄球菌	661
@@ -9660,8 +9660,8 @@ bilixidaitan	俾利希袋毯	719
 bilou	鄙陋	403
 bilu	壁炉	582
 bilu	秘鲁	497
-bilu	毕露	10
-bilu	笔录	1
+bilu	毕露	93
+bilu	笔录	94
 bilubei	壁炉背	600
 biludianshi	闭路电视	451
 bilugejia	壁炉搁架	665
@@ -10290,11 +10290,11 @@ bingyinxue	病因学	470
 bingyou	病友	370
 bingyu	病愈	411
 bingyuan	病原	470
-bingyuan	兵员	469
+bingyuan	兵员	399
 bingyuan	冰原	400
-bingyuan	兵源	398
-bingyuan	病员	399
-bingyuan	病源	468
+bingyuan	兵源	396
+bingyuan	病员	397
+bingyuan	病源	398
 bingyuanjun	病原菌	486
 bingyuanlixianji	冰原历险记	613
 bingyuanshengwuxue	病原生物学	610
@@ -10961,7 +10961,7 @@ boganqing	搏感情	232
 boge	博格	996
 boge	鹁鸽	1
 bogeda	博格达	730
-bogeda	波哥大	400
+bogeda	波哥大	217
 bogedafeng	博格达峰	269
 bogedashanmai	博格达山脉	289
 bogeduo	博格多	232
@@ -11075,7 +11075,7 @@ bolangning	勃朗宁	217
 bolangongheguo	波兰共和国	275
 bolangre	波浪热	500
 bolanguohuijianzhuqun	波兰国会建筑群	660
-bolangxing	波浪形	400
+bolangxing	波浪形	231
 bolanhuashajuyuan	波兰华沙剧院	660
 bolanhui	博览会	602
 bolanjunduizhujiaozuotang	波兰军队主教座堂	660
@@ -11403,7 +11403,7 @@ boxingfashengqi	波形发生器	371
 boxingxian	博兴县	165
 boxiyashiguang	波西亚时光	613
 boxue	剥削	1000
-boxue	博学	600
+boxue	博学	244
 boxueduocai	博学多才	300
 boxueduoshi	博学多识	200
 boxueduowen	博学多闻	519
@@ -11627,7 +11627,7 @@ buchang	不长	280
 buchang	补偿	184
 buchang	不畅	183
 buchangfei	补偿费	450
-buchangjin	补偿金	600
+buchangjin	补偿金	333
 buchangshiwu	补偿事务	657
 buchao	不吵	700
 buchao	不抄	700
@@ -11708,7 +11708,7 @@ buci'erbie	不辞而别	473
 bucierbie	不辞而别	473
 bucilaoku	不辞劳苦	464
 bucixinku	不辞辛苦	450
-bucixinlao	不辞辛劳	600
+bucixinlao	不辞辛劳	473
 bucouqiao	不凑巧	232
 bucu	不粗	280
 bucunzai	不存在	1000
@@ -12023,7 +12023,7 @@ bufushu	不服输	600
 bufushui	不服水	556
 bufushuitu	不服水土	616
 bufusuotuo	不负所托	552
-bufuzeren	不负责任	600
+bufuzeren	不负责任	568
 bufuzhi	不符值	640
 bufuzhongwang	不负众望	509
 bufuzhongwang	不孚众望	367
@@ -12230,7 +12230,7 @@ bujiandangnian	不减当年	461
 bujiande	不见得	552
 bujianduan	不间断	280
 bujiang	不讲	1000
-bujiangli	不讲理	600
+bujiangli	不讲理	200
 bujianguancaibudiaolei	不见棺材不掉泪	467
 bujianguancaibuluolei	不见棺材不落泪	348
 bujianjing	不见经	556
@@ -13090,7 +13090,7 @@ buruqi	哺乳期	625
 bururenyi	不如人意	437
 burushiming	不辱使命	655
 burushiyi	不入时宜	387
-burushuo	不如说	600
+burushuo	不如说	200
 buruxingwei	哺乳行为	570
 buruyan	不入眼	640
 buruyi	不如意	647
@@ -13256,7 +13256,7 @@ bushushi	不舒适	232
 bushutan	不舒坦	640
 bushutu	部署图	628
 bushuxiangmu	部署项目	700
-bushuyu	不属于	600
+bushuyu	不属于	488
 busi	不死	521
 busibu	不死不	556
 busibuhuo	不死不活	599
@@ -13378,7 +13378,7 @@ butubu	不吐不	556
 butubukuai	不吐不快	597
 butubuyang	不土不洋	535
 butuo	不妥	1000
-butuodang	不妥当	400
+butuodang	不妥当	145
 butuofeinuo	布托啡诺	540
 butuoxian	布拖县	174
 butuoxie	不妥协	232
@@ -13518,7 +13518,7 @@ buxie	补泻	417
 buxiedai	不懈怠	230
 buxiehe	不协和	640
 buxielihui	不屑理会	800
-buxienuli	不懈努力	600
+buxienuli	不懈努力	232
 buxietiao	不协调	232
 buxieyigu	不屑一顾	487
 buxieyu	不屑于	800
@@ -14117,7 +14117,7 @@ caifaxian	才发现	280
 caifen	才分	198
 caifendie	菜粉蝶	470
 caifeng	裁缝	784
-caifeng	采风	600
+caifeng	采风	214
 caifengdeding	裁缝的顶	527
 caifengdedingzhen	裁缝的顶针	569
 caifengdejian	裁缝的肩	527
@@ -14378,7 +14378,7 @@ caiwu	财务	1000
 caiwu	财物	999
 caiwubaobiao	财务报表	600
 caiwubaogao	财务报告	600
-caiwubu	财务部	600
+caiwubu	财务部	200
 caiwudachen	财务大臣	260
 caiwuguanli	财务管理	729
 caiwumishu	财务秘书	260
@@ -14918,7 +14918,7 @@ canyindian	餐饮店	419
 canying	残影	438
 canyinye	餐饮业	606
 canyiyuan	参议院	1000
-canyiyuan	参议员	600
+canyiyuan	参议员	279
 canyiyuanta	参议院塔	600
 canyizhong	残遗种	470
 canyizhongbaohuqu	残遗种保护区	700
@@ -15214,7 +15214,7 @@ caozuochengxu	操作程序	746
 caozuodiannao	操作电脑	746
 caozuofu	操作符	253
 caozuoguicheng	操作规程	387
-caozuoguifan	操作规范	600
+caozuoguifan	操作规范	200
 caozuohuanjing	操作环境	260
 caozuojian	操作间	400
 caozuomingling	操作命令	732
@@ -15808,7 +15808,7 @@ chaju	茶具	688
 chajue	察觉	700
 chajuedao	察觉到	280
 chakai	岔开	709
-chakai	叉开	10
+chakai	叉开	202
 chakan	查看	994
 chakan	察看	695
 chakan	查勘	312
@@ -15996,7 +15996,7 @@ changdui	长队	398
 changduitaixi	唱对台戏	449
 changduo	长多	198
 changduotangpian	肠多糖片	540
-changdushi	昌都市	400
+changdushi	昌都市	232
 changdusu	肠毒素	470
 change	嫦娥	433
 changerxiao	长耳鸮	230
@@ -16591,7 +16591,7 @@ chanmian	缠绵	449
 chanmianbuyi	缠绵不已	260
 chanmianfeice	缠绵悱恻	427
 chanming	阐明	1000
-chanming	蝉鸣	600
+chanming	蝉鸣	12
 chanmingshifen	蝉鸣时分	538
 chanmingzhishi	蝉鸣之时	538
 channeng	产能	475
@@ -17465,8 +17465,8 @@ chazhe	插着	280
 chazheng	查证	429
 chazhenwanggezhenlie	插针网格阵列	791
 chazhenwanggezhenliefengzhuang	插针网格阵列封装	754
-chazhi	插值	599
-chazhi	差值	600
+chazhi	插值	600
+chazhi	差值	599
 chazhihaoli	差之毫厘	637
 chazhihaolimiuyiqianli	差之毫厘谬以千里	718
 chazhuan	茶砖	581
@@ -17874,7 +17874,7 @@ chenghua	成化	1000
 chenghuan	承欢	438
 chenghuang	城隍	704
 chenghuang	澄黄	10
-chenghuang	橙黄	1
+chenghuang	橙黄	469
 chenghuangchengkong	诚惶诚恐	475
 chenghuangdeshan	城隍的扇	527
 chenghuangdeshanzi	城隍的扇子	569
@@ -18435,7 +18435,7 @@ chengyuanduixiang	成员对象	701
 chengyuanguo	成员国	574
 chengyuanhanshu	成员函数	716
 chengyuanhanshuzhizhen	成员函数指针	811
-chengyudiangu	成语典故	400
+chengyudiangu	成语典故	231
 chengyudonghualang	成语动画廊	740
 chengyujielong	成语接龙	218
 chengyulong	城与龙	460
@@ -18464,7 +18464,7 @@ chengzhenhuashuiping	城镇化水平	289
 chengzhi	惩治	772
 chengzhi	诚挚	773
 chengzhi	城址	212
-chengzhi	橙汁	771
+chengzhi	橙汁	279
 chengzhichaose	澄之朝色	538
 chengzhiwei	称之为	641
 chengzhong	城中	994
@@ -18995,7 +18995,7 @@ chidaojineiyagongheguo	赤道几内亚共和国	369
 chidaoniliu	赤道逆流	260
 chidaoyi	赤道仪	232
 chidaoyulin	赤道雨林	260
-chidaozaotui	迟到早退	400
+chidaozaotui	迟到早退	145
 chide	吃的	700
 chidekai	吃得开	461
 chidewan	吃得完	800
@@ -19053,8 +19053,8 @@ chigu	持股	822
 chigu	耻骨	436
 chigu	尺骨	425
 chigua	吃瓜	198
-chiguan	吃惯	10
-chiguan	齿冠	1
+chiguan	吃惯	200
+chiguan	齿冠	133
 chiguang	吃光	600
 chiguangdanzili'an	赤光弹兹里安	648
 chiguansi	吃官司	411
@@ -19800,7 +19800,7 @@ chongyu	充裕	1000
 chongyu	重遇	280
 chongzai	虫灾	338
 chongzao	冲澡	280
-chongzao	重造	279
+chongzao	重造	231
 chongzhang	冲账	311
 chongzhe	冲着	1000
 chongzhedian	冲这点	800
@@ -20411,7 +20411,7 @@ chuangxia	创下	463
 chuangxiagaopiaofang	创下高票房	289
 chuangxiangbingtuan	创想兵团	538
 chuangxin	创新	502
-chuangxindian	创新点	600
+chuangxindian	创新点	200
 chuangxinjingshen	创新精神	260
 chuangyan	床沿	666
 chuangyang	疮疡	376
@@ -20528,8 +20528,8 @@ chuanmen	串门	406
 chuanmenr	串门儿	404
 chuanmenzi	串门子	400
 chuanmin	船民	352
-chuanming	传名	199
-chuanming	喘鸣	200
+chuanming	传名	200
+chuanming	喘鸣	198
 chuanmo	船模	305
 chuanmou	串谋	335
 chuanmutong	川木通	360
@@ -20919,7 +20919,7 @@ chufengtou	出风头	571
 chufengtou	出锋头	279
 chufenzi	出份子	379
 chufu	出伏	973
-chufu	初伏	400
+chufu	初伏	279
 chugan	触感	305
 chugang	出港	396
 chugangdating	出港大厅	260
@@ -21185,7 +21185,7 @@ chuju	厨具	599
 chuju	出局	600
 chujuan	出圈	600
 chujue	处决	952
-chujue	触觉	1
+chujue	触觉	600
 chujuechidun	触觉迟钝	570
 chujuefankui	触觉反馈	570
 chujuefankuijishu	触觉反馈技术	700
@@ -21442,7 +21442,7 @@ chunjie	春节	1000
 chunjie	纯洁	366
 chunjiejie	唇结节	500
 chunjielianhuanwanhui	春节联欢晚会	318
-chunjiewuxia	纯洁无瑕	200
+chunjiewuxia	纯洁无瑕	145
 chunjieyundong	纯洁运动	570
 chunjijiemoyan	春季结膜炎	610
 chunjin	纯金	402
@@ -21697,7 +21697,7 @@ chuquanchuxiri	除权除息日	305
 chuquanr	出圈儿	362
 chuque	出缺	464
 chuqule	出去了	800
-chuquwan	出去玩	600
+chuquwan	出去玩	231
 churan	怵然	305
 churang	出让	434
 churao	刍荛	291
@@ -21919,7 +21919,7 @@ chuyanbuxun	出言不逊	455
 chuyang	出洋	411
 chuyangxiang	出洋相	419
 chuye	初叶	1000
-chuye	初夜	400
+chuye	初夜	279
 chuyi	除以	788
 chuyi	初一	751
 chuyi	厨艺	750
@@ -22104,7 +22104,7 @@ cihuangpiaoling	次黄嘌呤	540
 cihuangsuan	次磺酸	500
 cihuawen	刺花纹	230
 cihuaxilie	此花系列	538
-cihuayichu	此话一出	200
+cihuayichu	此话一出	145
 cihuazenjiang	此话怎讲	260
 cihui	词汇	482
 cihuiliang	词汇量	10
@@ -22889,8 +22889,8 @@ cunkoumai	寸口脉	232
 cunkuan	存款	536
 cunkuandan	存款单	421
 cunkuanren	存款人	442
-cunkuanyu'e	存款余额	600
-cunkuanyue	存款余额	600
+cunkuanyu'e	存款余额	200
+cunkuanyue	存款余额	200
 cunkuanzheng	存款证	232
 cunkuanzhunbeijin	存款准备金	289
 cunkuanzhunbeijinlv	存款准备金率	318
@@ -23234,7 +23234,7 @@ dabang	搭帮	988
 dabang	大棒	989
 dabange	大半个	280
 dabanjiling	大斑鹡鸰	258
-dabannian	大半年	600
+dabannian	大半年	232
 dabanniepanjing	大般涅槃经	289
 dabanri	大半日	280
 dabanshao	大阪烧	232
@@ -24004,8 +24004,8 @@ daici	代词	527
 daici	带刺	491
 daicitiesiwang	带刺铁丝网	713
 daida	带大	323
-daidai	呆呆	600
-daidai	代代	599
+daidai	呆呆	400
+daidai	代代	399
 daidaide	呆呆地	650
 daidaixiangchuan	代代相传	475
 daidang	骀荡	200
@@ -24620,7 +24620,7 @@ dalansala	达兰萨拉	260
 dalao	大牢	782
 dalao	打捞	741
 dalao	大佬	783
-dalaoban	大老板	600
+dalaoban	大老板	200
 dalaocu	大老粗	430
 dalaopo	大老婆	246
 dalaoyemenr	大老爷们儿	417
@@ -24797,7 +24797,7 @@ damen	大门	1000
 damen	打门	200
 damenbuchu'ermenbumai	大门不出二门不迈	724
 dameng	大蒙	135
-dameng	打懵	134
+dameng	打懵	33
 damengchuxing	大梦初醒	629
 damenggu	大蒙古	391
 damengguili	大梦归离	794
@@ -25117,7 +25117,7 @@ dangaoqun	蛋糕裙	228
 dangaozha	蛋糕渣	10
 dangbagu	党八股	482
 dangban	当班	416
-dangban	挡板	309
+dangban	挡板	231
 dangbian	党鞭	305
 dangbing	当兵	457
 dangbu	裆部	319
@@ -25455,7 +25455,7 @@ danjingtoufanguangxiangji	单镜头反光相机	724
 danjingtoufanguangzhaoxiangji	单镜头反光照相机	754
 danjingxinchan	胆惊心颤	260
 danjinliangjue	弹尽粮绝	457
-danjinse	淡金色	200
+danjinse	淡金色	145
 danjinyuanjue	弹尽援绝	396
 danjishijian	单击事件	705
 danjiu	蛋酒	305
@@ -25946,7 +25946,7 @@ daocangqiandaizi	岛仓千代子	812
 daocao	稻草	1000
 daocaoren	稻草人	890
 daocha	道碴	200
-daocha	倒茶	400
+daocha	倒茶	279
 daocha	刀叉	600
 daocha	道岔	599
 daochamen	倒插门	401
@@ -26144,8 +26144,8 @@ daokasizu	道卡斯族	226
 daoke	稻壳	1000
 daoke	刀客	999
 daokong	倒空	323
-daokou	倒扣	599
-daokou	刀口	600
+daokou	倒扣	600
+daokou	刀口	275
 daokoucao	倒扣草	470
 daoku	刀库	545
 daokushui	倒苦水	362
@@ -26586,7 +26586,7 @@ dashan	搭讪	1000
 dashan	大山	904
 dashang	打伤	774
 dashang	打上	775
-dashang	搭上	10
+dashang	搭上	244
 dashangyuanqi	大伤元气	405
 dashanmao	大山猫	220
 dashanmoni	大山模拟	538
@@ -26646,7 +26646,7 @@ dashou	打手	923
 dashou	搭售	599
 dashou	大寿	601
 dashou	大受	600
-dashoubi	大手笔	600
+dashoubi	大手笔	231
 dashouchong	打手冲	529
 dashouchong	打手铳	507
 dashoudajiao	大手大脚	455
@@ -26802,8 +26802,8 @@ dawanr	大腕儿	379
 dawanshang	大晚上	232
 dawaqu	大洼区	174
 dawei	大为	1000
-dawei	大卫	600
-dawei	大尉	599
+dawei	大卫	160
+dawei	大尉	159
 daweiduoweiqi	达维多维奇	283
 daweiwang	大胃王	234
 daweiying	大苇莺	230
@@ -26904,7 +26904,7 @@ daxiaoxing'anling	大小兴安岭	278
 daxiaoyan	大小眼	412
 daxiaozhijue	大小知觉	540
 daxiashou	打下手	489
-daxiatian	大夏天	400
+daxiatian	大夏天	232
 daxibaoxingpinxue	大细胞性贫血	648
 daxibi'a	大西庇阿	260
 daxibia	大西庇阿	260
@@ -26949,8 +26949,8 @@ daxingyuyanmoxing	大型语言模型	700
 daxinxian	大新县	160
 daxinyanli	打心眼里	260
 daxiong	大熊	827
-daxiong	大凶	293
-daxiong	大雄	294
+daxiong	大凶	213
+daxiong	大雄	214
 daxiongbaodian	大雄宝殿	328
 daxiongmao	大熊猫	527
 daxiongyali	大匈牙利	482
@@ -27054,7 +27054,7 @@ dayi	达意	279
 dayidali	大义大利	482
 dayidian	大一点	1000
 dayihui	答疑会	200
-dayijiehuo	答疑解惑	600
+dayijiehuo	答疑解惑	279
 dayijingcheng	大医精诚	540
 dayilinran	大义凛然	469
 dayima	大姨妈	312
@@ -27249,7 +27249,7 @@ dazhoushi	达州市	182
 dazhouxi	大轴戏	232
 dazhu	打住	326
 dazhu	搭住	10
-dazhu	大竹	1
+dazhu	大竹	279
 dazhuan	大赚	700
 dazhuan	大专	355
 dazhuan	打转	314
@@ -28872,7 +28872,7 @@ dianzhang	店长	282
 dianzhao	点着	476
 dianzhaoming	电照明	232
 dianzhe	掂着	10
-dianzhe	踮着	10
+dianzhe	踮着	235
 dianzhen	点阵	1000
 dianzhendayinji	点阵打印机	289
 dianzhenduan	电诊断	470
@@ -31376,7 +31376,7 @@ dizhairenchou	地窄人稠	260
 dizhang	抵账	323
 dizhangli	低张力	500
 dizhanqu	敌占区	452
-dizhe	低着	10
+dizhe	低着	149
 dizhen	地震	1000
 dizhen	敌阵	400
 dizhenbo	地震波	506
@@ -32466,8 +32466,8 @@ doulou	抖搂	385
 douluo	抖落	416
 doumai	兜卖	198
 doumanjiang	豆满江	174
-doumao	逗猫	10
-doumao	兜帽	1
+doumao	逗猫	200
+doumao	兜帽	133
 doumei	都没	280
 doumen	斗门	377
 doumenqu	斗门区	165
@@ -32644,7 +32644,7 @@ duancengsheying	断层摄影	260
 duancengxian	断层线	232
 duanchadaoshui	端茶倒水	400
 duanchang	断肠	423
-duanchangcao	断肠草	200
+duanchangcao	断肠草	145
 duanchangzhenghouqun	短肠症候群	640
 duanchangzonghezheng	短肠综合征	610
 duancheng	短程	401
@@ -32948,7 +32948,7 @@ dubaita	杜拜塔	586
 duban	督办	446
 dubang	杜邦	223
 dubao	都保	460
-dubao	读报	459
+dubao	读报	279
 dubayifang	独霸一方	420
 duben	读本	412
 dubennei	杜本内	167
@@ -33834,7 +33834,7 @@ duodeduo	多得多	800
 duodengxingxinhaoji	多灯型信号机	801
 duodeshi	多得是	706
 duodianchukong	多点触控	260
-duodianzi	多电子	200
+duodianzi	多电子	145
 duodongningjiaonang	多动宁胶囊	603
 duodongzheng	多动症	500
 duoduan	多端	319
@@ -33906,7 +33906,7 @@ duogongzuoye	多工作业	260
 duogua	多寡	405
 duoguai	多怪	200
 duoguan	夺冠	463
-duoguanqixia	多管齐下	600
+duoguanqixia	多管齐下	222
 duoguanshi	多管是	640
 duoguanxianshi	多管闲事	473
 duoguo	躲过	280
@@ -34433,7 +34433,7 @@ dusha	毒杀	418
 dushafuren	杜莎夫人	218
 dushan	独山	493
 dushang	堵上	400
-dushang	镀上	1
+dushang	镀上	266
 dushangbie	杜尚别	242
 dushangyiju	赌上一局	260
 dushanqishen	独善其身	462
@@ -34468,7 +34468,7 @@ dushixianti	杜氏腺体	218
 dushizheng	杜氏症	500
 dushou	毒手	281
 dushou	笃守	45
-dushou	独守	280
+dushou	独守	231
 dushoukongfang	独守空房	260
 dushu	读书	1000
 dushu	度数	600
@@ -34483,7 +34483,7 @@ dushusheng	读书声	600
 dushuyige	独树一格	387
 dushuyizhi	独树一帜	540
 dusi	堵死	786
-dusi	毒死	600
+dusi	毒死	231
 dusongzi	杜松子	202
 dusongzijiu	杜松子酒	249
 dusu	毒素	590
@@ -35222,7 +35222,7 @@ erbuyao	而不要	800
 erbuzhi	二部制	379
 erce	二侧	198
 erceng	二层	600
-ercenglou	二层楼	400
+ercenglou	二层楼	231
 ercengxiaolou	二层小楼	400
 ercha	儿茶	482
 erchanfu	二产妇	232
@@ -35539,8 +35539,8 @@ erming	耳鸣	438
 erming'erlong	耳鸣耳聋	540
 ermingerlong	耳鸣耳聋	540
 ermingfa	二名法	232
-ermo	耳膜	599
-ermo	二模	600
+ermo	耳膜	600
+ermo	二模	599
 ermopokong	耳膜破孔	570
 ermu	耳目	443
 ermuningsoupian	二母宁嗽片	607
@@ -37036,7 +37036,7 @@ fangsheng	仿生	633
 fangsheng	放生	519
 fangshengcailiaoxue	仿生材料学	640
 fangshengdaku	放声大哭	387
-fangshengdaxiao	放声大笑	400
+fangshengdaxiao	放声大笑	200
 fangshengjishu	仿生技术	570
 fangshengxue	仿生学	443
 fangsheshoushu	放射手术	610
@@ -37156,7 +37156,7 @@ fangtui	方腿	137
 fangu	反顾	456
 fangua	番瓜	172
 fanguan	饭馆	1000
-fanguan	反观	1
+fanguan	反观	12
 fanguang	反光	551
 fanguangdeng	泛光灯	487
 fanguangjing	反光镜	215
@@ -37191,7 +37191,7 @@ fangwenka	访问卡	10
 fangwenleixing	访问类型	698
 fangwenliang	访问量	446
 fangwenshan	方文山	174
-fangwenxuezhe	访问学者	600
+fangwenxuezhe	访问学者	231
 fangwenye	防蚊液	230
 fangwenzhe	访问者	439
 fangwu	防务	965
@@ -37371,7 +37371,7 @@ fangzhongfang	房中房	167
 fangzhou	方舟	398
 fangzhu	放逐	1000
 fangzhu	房柱	10
-fangzhu	房主	600
+fangzhu	房主	279
 fangzhuang	方庄	373
 fangzhuangtiao	防撞条	620
 fangzhuxuanju	放逐选举	538
@@ -37705,8 +37705,8 @@ fanshou	贩售	600
 fanshouweiyun	翻手为云	628
 fanshouweiyunfushoubianyu	翻手为云覆手变雨	378
 fanshouweiyunfushouweiyu	翻手为云覆手为雨	727
-fanshu	翻书	599
-fanshu	番薯	600
+fanshu	翻书	600
+fanshu	番薯	599
 fanshu	藩属	400
 fanshufen	番薯粉	10
 fanshui	反水	385
@@ -38245,11 +38245,11 @@ fazhanzhang'ai	发展障碍	570
 fazhanzhangai	发展障碍	570
 fazhanzhong	发展中	232
 fazhanzhongguojia	发展中国家	602
-fazhanzhuangda	发展壮大	600
+fazhanzhuangda	发展壮大	216
 fazheng	法政	534
 fazheng	发怔	229
 fazhi	法制	1000
-fazhi	法治	600
+fazhi	法治	279
 fazhi	发直	200
 fazhi	发质	999
 fazhigongzuoweiyuanhui	法制工作委员会	334
@@ -38939,8 +38939,8 @@ feiseliuxing	绯色流星	538
 feishazoushi	飞沙走石	664
 feishe'er	菲舍尔	214
 feisheer	菲舍尔	214
-feishen	飞身	399
-feishen	费神	400
+feishen	飞身	400
+feishen	费神	399
 feisheng	蜚声	1000
 feisheng	飞升	597
 feishenghaiwai	蜚声海外	260
@@ -39590,7 +39590,7 @@ fenghua	疯话	1
 fenghuajuedai	风华绝代	417
 fenghuan	奉还	421
 fenghuang	凤凰	493
-fenghuangcheng	凤凰城	600
+fenghuangcheng	凤凰城	216
 fenghuanggucheng	凤凰古城	228
 fenghuanghao	凤凰号	167
 fenghuangjiang	蜂皇浆	339
@@ -40519,7 +40519,7 @@ fentiaoliegang	分条列纲	10
 fentijishu	分提技术	570
 fentingkangli	分庭抗礼	491
 fentou	分头	1000
-fentou	坟头	600
+fentou	坟头	279
 fentoucao	坟头草	10
 fentoulu	分头路	314
 fentouxingdong	分头行动	200
@@ -40586,7 +40586,7 @@ fenyang	汾阳	263
 fenyangshi	汾阳市	165
 fenyangzhuanqu	汾阳专区	482
 fenye	分页	788
-fenye	分野	600
+fenye	分野	279
 fenyechaxun	分页查询	703
 fenyechengxu	分页程序	668
 fenyefu	分页符	232
@@ -40901,7 +40901,7 @@ fudian	浮点	996
 fudian	负电	600
 fudianbianliang	浮点变量	673
 fudianchulidanyuan	浮点处理单元	773
-fudianhe	负电荷	600
+fudianhe	负电荷	200
 fudianhuodong	肤电活动	570
 fudianshu	浮点数	394
 fudianxing	浮点型	232
@@ -41460,7 +41460,7 @@ fukeanpian	腹可安片	540
 fukebai	傅科摆	402
 fukebaidaigao	妇科白带膏	603
 fukebaifengjiaonang	妇科白凤胶囊	644
-fukebing	妇科病	600
+fukebing	妇科病	216
 fukediguo	富可敌国	444
 fukefenqingwan	妇科分清丸	606
 fukejiancha	妇科检查	540
@@ -41790,7 +41790,7 @@ fuping	浮萍	511
 fuping	富平	510
 fupingjiaonang	妇平胶囊	540
 fupingmian	复平面	232
-fupingxian	阜平县	400
+fupingxian	阜平县	200
 fupinjikun	扶贫济困	445
 fupo	富婆	258
 fuqi	夫妻	1000
@@ -42046,7 +42046,7 @@ fushuinanshou	覆水难收	420
 fushuji	副书记	232
 fushun	抚顺	699
 fushunshi	抚顺市	189
-fushunxian	富顺县	400
+fushunxian	富顺县	200
 fushunzhanfanguanlisuo	抚顺战犯管理所	425
 fushuo	傅说	137
 fushupin	附属品	438
@@ -42324,10 +42324,10 @@ fuyiceng	负一层	232
 fuyifudingna	伏伊伏丁那	505
 fuyilou	负一楼	232
 fuyin	复印	1000
-fuyin	付印	399
-fuyin	辅音	599
-fuyin	府尹	400
-fuyin	福音	600
+fuyin	付印	276
+fuyin	辅音	278
+fuyin	府尹	277
+fuyin	福音	279
 fuyincao	赴阴曹	228
 fuyinci	复音词	388
 fuyindian	复印店	200
@@ -42416,7 +42416,7 @@ fuzaiduan	负载端	595
 fuzaigao	负载高	280
 fuzaijunheng	负载均衡	819
 fuzaijunhengjishu	负载均衡技术	815
-fuzailiang	负载量	400
+fuzailiang	负载量	225
 fuzao	浮躁	993
 fuzao	浮燥	200
 fuzashiwu	复杂事务	665
@@ -43440,7 +43440,7 @@ ganjingyidaosuzhusheye	甘精胰岛素注射液	663
 ganjingzi	甘井子	209
 ganjingziqu	甘井子区	235
 ganjinshajue	赶尽杀绝	480
-ganjinshizu	干劲十足	400
+ganjinshizu	干劲十足	216
 ganjitiling	感激涕零	471
 ganju	柑橘	819
 ganjubingmeipian	甘桔冰梅片	602
@@ -43673,7 +43673,7 @@ ganranzheng	感染症	500
 ganrao	干扰	527
 ganraodianliaofa	干扰电疗法	603
 ganraolilun	干扰理论	540
-ganraoqi	干扰器	400
+ganraoqi	干扰器	200
 ganraosu	干扰素	490
 ganraosukongzhiyinzi	干扰素控制因子	687
 ganrebing	肝热病	470
@@ -43890,7 +43890,7 @@ ganzhaoji	干着急	140
 ganzhaoli	感召力	447
 ganzhe	甘蔗	802
 ganzhe	肝著	95
-ganzhe	赶着	600
+ganzhe	赶着	202
 ganzhen	干针	407
 ganzheng	干政	1000
 ganzhenliaofa	干针疗法	570
@@ -44017,7 +44017,7 @@ gaochangruyun	高唱入云	405
 gaochao	高潮	990
 gaochao	高超	991
 gaochaodieqi	高潮迭起	451
-gaochaoqi	高潮期	200
+gaochaoqi	高潮期	191
 gaochayongzhuang	高叉泳装	218
 gaochen	高沉	10
 gaocheng	高程	1000
@@ -44069,7 +44069,7 @@ gaodengjiaoyubu	高等教育部	297
 gaodengjiaoyuchubanshe	高等教育出版社	385
 gaodengjiaoyufa	高等教育法	459
 gaodengjigonglu	高等级公路	406
-gaodengshuxue	高等数学	600
+gaodengshuxue	高等数学	216
 gaodengxuexiao	高等学校	563
 gaodi	高低	1000
 gaodi	高地	105
@@ -44243,7 +44243,7 @@ gaojifuzhujiashixitong	高级辅助驾驶系统	772
 gaojijianzhu	高技建筑	674
 gaojijunguan	高级军官	218
 gaojingdu	高精度	404
-gaojingjian	高精尖	600
+gaojingjian	高精尖	261
 gaojinmianfen	高筋面粉	218
 gaojinsumei	高金素梅	810
 gaojipai	高技派	600
@@ -44758,7 +44758,7 @@ gaozhibingxingqinliugan	高致病性禽流感	665
 gaozhidanbaixuezheng	高脂蛋白血症	659
 gaozhiliang	高质量	497
 gaozhiliangdaima	高质量代码	742
-gaozhishang	高智商	600
+gaozhishang	高智商	486
 gaozhitongbuminzhenghouzu	睾脂酮不敏症候族	700
 gaozhixue	高脂血	470
 gaozhixuezheng	高脂血症	570
@@ -45586,7 +45586,7 @@ genxidao	根西岛	174
 genxing	根性	375
 genxu	根须	398
 genyin	根因	1000
-genyin	根音	400
+genyin	根音	279
 genyingyingde	艮硬硬的	593
 genyou	根由	440
 genyuan	根源	457
@@ -45822,7 +45822,7 @@ geyinfuhao	隔音符号	405
 geying	膈应	198
 geyong	歌咏	406
 geyou	葛优	600
-geyoubutong	各有不同	600
+geyoubutong	各有不同	232
 geyouchi	隔油池	230
 geyougede	各有各的	597
 geyouqianqiu	各有千秋	455
@@ -46131,7 +46131,7 @@ gonggongbumen	公共部门	570
 gonggongcai	公共财	547
 gonggongcaichan	公共财产	387
 gonggongcesuo	公共厕所	570
-gonggongchanghe	公共场合	600
+gonggongchanghe	公共场合	332
 gonggongchangsuo	公共场所	331
 gonggongchufang	公共厨房	560
 gonggongchugong	公公出宫	785
@@ -46143,7 +46143,7 @@ gonggongguanxixue	公共关系学	640
 gonggongjiaohuandianhuawang	公共交换电话网	348
 gonggongjiaotong	公共交通	269
 gonggongjiaqi	公共假期	218
-gonggongjingjing	恭恭敬敬	400
+gonggongjingjing	恭恭敬敬	200
 gonggongkaizhi	公共开支	405
 gonggonglingdian	公共零点	218
 gonggonglingyu	公共领域	570
@@ -46294,12 +46294,12 @@ gongjingzhuzhuangshangpiyiwei	宫颈柱状上皮异位	700
 gongjinhua	共进化	500
 gongjishentan	公鸡神探	538
 gongjixian	攻击线	379
-gongjixing	攻击性	600
+gongjixing	攻击性	232
 gongjiyuan	攻击源	606
 gongjizhe	攻击者	280
 gongju	工具	1000
 gongju	公举	400
-gongjubao	工具包	600
+gongjubao	工具包	232
 gongjuchajian	工具插件	668
 gongjue	公爵	441
 gongjue	公决	261
@@ -46473,7 +46473,7 @@ gongpin	贡品	602
 gongpin	供品	321
 gongping	公平	536
 gongpingdeweishengbaojian	公平的卫生保健	687
-gongpinggongzheng	公平公正	600
+gongpinggongzheng	公平公正	231
 gongpingheli	公平合理	472
 gongpingjiaoyi	公平交易	760
 gongpingjingzheng	公平竞争	387
@@ -46934,7 +46934,7 @@ gongzhuzhanshi	公主战士	538
 gongzi	工资	1000
 gongzi	公子	148
 gongzigang	工字钢	379
-gongzige	公子哥	400
+gongzige	公子哥	200
 gongziger	公子哥儿	298
 gongzika	工资卡	394
 gongziliang	工字梁	232
@@ -47323,7 +47323,7 @@ guaba	挂吧	280
 guabiao	挂表	280
 guabu	挂布	260
 guabudizhong	寡不敌众	495
-guabuzhu	挂不住	400
+guabuzhu	挂不住	231
 guaca	刮擦	198
 guacai	挂彩	560
 guaceng	刮蹭	198
@@ -47504,7 +47504,7 @@ guaiwushilaikesaiche	怪物史莱克赛车	632
 guaiwutanxian	怪物探险	538
 guaiwuzhide	怪唔之得	597
 guaixiang	怪相	956
-guaixiang	怪象	400
+guaixiang	怪象	279
 guaixing	怪形	286
 guaiya	怪讶	323
 guaiyang	怪样	323
@@ -47836,7 +47836,7 @@ guanggao	广告	536
 guanggaocheng	广告城	540
 guanggaochengshi	广告城市	538
 guanggaodianziyouxi	广告电子游戏	648
-guanggaogongsi	广告公司	600
+guanggaogongsi	广告公司	216
 guanggaoguolv	广告过滤	588
 guanggaolan	广告栏	400
 guanggaolanjieqi	广告拦截器	289
@@ -48185,7 +48185,7 @@ guangyuyezhilian	光与夜之恋	613
 guangyuyingdechuanshuo	光与影的传说	648
 guangze	光泽	461
 guangzedu	光泽度	470
-guangzegan	光泽感	400
+guangzegan	光泽感	200
 guangzexian	光泽县	165
 guangzhao	光照	536
 guangzhaodu	光照度	425
@@ -51576,7 +51576,7 @@ haidilaoyue	海底捞月	807
 haidilaozhen	海底捞针	405
 haidilun	海底轮	232
 haidirequan	海底热泉	260
-haidisuidao	海底隧道	600
+haidisuidao	海底隧道	260
 haidiye	海底椰	232
 haidizhen	海底针	200
 haidizongdongyuan	海底总动员	613
@@ -52854,13 +52854,13 @@ haobuxunse	毫不逊色	387
 haobuyouyu	毫不犹豫	517
 haobuzai	毫不在	556
 haobuzaihu	毫不在乎	601
-haobuzaiyi	毫不在意	600
+haobuzaiyi	毫不在意	200
 haobuzuozuo	毫不做作	200
 haocai	耗材	394
 haoche	豪车	438
 haocheng	号称	502
 haochi	好吃	1000
-haochihaohe	好吃好喝	400
+haochihaohe	好吃好喝	231
 haochilanzuo	好吃懒做	446
 haochimingmou	皓齿明眸	401
 haochizhuchun	皓齿朱唇	258
@@ -52959,7 +52959,7 @@ haohuidou	好喙斗	631
 haohuo	好活	200
 haohuodangshang	好活当赏	260
 haoji	好几	914
-haoji	好记	0	no_contains
+haoji	好记	600	no_contains
 haojiahuo	好家伙	454
 haojiami	蒿甲醚	470
 haojiamipian	蒿甲醚片	540
@@ -53477,7 +53477,7 @@ hecai	喝彩	716
 hecai	喝采	716
 hecaijun	核裁军	453
 hecao	河槽	1000
-hecao	禾草	400
+hecao	禾草	231
 hecaofen	鹤草酚	360
 hecaoya	鹤草芽	470
 heceng	何曾	290
@@ -55033,8 +55033,8 @@ hesha	喝啥	700
 heshan	和善	529
 heshan	合山	416
 heshang	和尚	853
-heshang	阖上	10
-heshang	合上	3
+heshang	阖上	200
+heshang	合上	568
 heshangdasan	和尚打伞	218
 heshangdemao	和尚的帽	527
 heshangdemaozi	和尚的帽子	569
@@ -55221,7 +55221,7 @@ hexi'ashu	何西阿书	218
 hexi'ede	赫西俄德	507
 hexialinbajie	颌下淋巴结	610
 hexian	和县	510
-hexian	和弦	10
+hexian	和弦	279
 hexianceng	核纤层	500
 hexiancengdanbai	核纤层蛋白	603
 hexiancengdanbaibing	核纤层蛋白病	700
@@ -56047,7 +56047,7 @@ houba	后爸	137
 houbaibanbing	喉白斑病	540
 houban	后半	305
 houbanchang	后半场	379
-houbanduan	后半段	600
+houbanduan	后半段	232
 houbansheng	后半生	457
 houbanye	后半夜	620
 houbanye	后半叶	167
@@ -56067,8 +56067,8 @@ houbide	厚壁的	640
 houbikongbisuo	后鼻孔闭锁	640
 houbiyin	后鼻音	167
 houbu	后部	1000
-houbu	候补	13
-houbu	喉部	1
+houbu	候补	999
+houbu	喉部	279
 hoububolitiboli	后部玻璃体剥离	687
 houbujianlaizhe	后不见来者	371
 houbujingluan	喉部痉挛	570
@@ -56526,7 +56526,7 @@ huachansupian	华蟾素片	540
 huachansuzhusheye	华蟾素注射液	648
 huachar	话茬儿	421
 huache	花车	1000
-huache	滑车	1
+huache	滑车	279
 huacheng	画成	1000
 huacheng	化成	280
 huachengchubanshe	花城出版社	274
@@ -57078,7 +57078,7 @@ huanchongji	缓冲剂	500
 huanchongjicunqi	缓冲寄存器	373
 huanchongli	缓冲力	10
 huanchongqi	缓冲期	280
-huanchongqi	缓冲器	279
+huanchongqi	缓冲器	231
 huanchongqu	缓冲区	470
 huanchongrongye	缓冲溶液	570
 huanchongye	缓冲液	500
@@ -58796,7 +58796,7 @@ hubobo	呼哱哱	228
 hubu	户部	400
 hubu	互不	280
 hubu	互补	184
-hubuganrao	互不干扰	400
+hubuganrao	互不干扰	260
 hubuganshe	互不干涉	400
 hubula	虎不拉	112
 hubuqinfan	互不侵犯	461
@@ -59227,7 +59227,7 @@ huihualiaofa	绘画疗法	540
 huihuan	回还	198
 huihuang	辉煌	497
 huihuangmeisu	灰黄霉素	540
-huihuashi	绘画史	400
+huihuashi	绘画史	231
 huihui	会会	1000
 huihui	回回	560
 huihuiqing	回回青	232
@@ -59309,7 +59309,7 @@ huili	惠利	989
 huili	回力	373
 huili	会离	280
 huili	回礼	279
-huili	会理	278
+huili	会理	231
 huiliangniao	灰椋鸟	228
 huiliangyu	回良玉	211
 huilianwengying	灰脸鹟莺	258
@@ -59335,7 +59335,7 @@ huilong	汇拢	227
 huilou	会漏	198
 huilu	回路	989
 huilu	贿赂	693
-huilu	回炉	1
+huilu	回炉	987
 huiluan	回銮	400
 huilubianyuan	回路边缘	538
 huilugongxing	贿赂公行	646
@@ -59587,7 +59587,7 @@ huixingzhen	回形针	379
 huixinjiaoshi	绘心教室	538
 huixinsangqi	灰心丧气	460
 huixintuanti	会心团体	570
-huixinyixiao	会心一笑	600
+huixinyixiao	会心一笑	200
 huixinzhuanyi	回心转意	497
 huixiong	灰熊	198
 huixiongjiaoying	灰胸鹪莺	258
@@ -60056,7 +60056,7 @@ hunli	婚礼	459
 hunlian	婚恋	379
 hunlidangaoshi	婚礼蛋糕式	731
 hunling	婚龄	1000
-hunling	魂灵	1
+hunling	魂灵	279
 hunluan	混乱	1000
 hunluan	昏乱	200
 hunluanjuntuan	混乱军团	538
@@ -60177,7 +60177,7 @@ hunyizhu	浑仪注	230
 hunyong	昏庸	439
 hunyou	魂游	538
 hunyuan	混元	621
-hunyuan	浑圆	600
+hunyuan	浑圆	279
 hunyuan	浑源	200
 hunyuandamoxing	混元大模型	650
 hunyuanxian	浑源县	182
@@ -60401,7 +60401,7 @@ huojiandexiatian	火箭的夏天	613
 huojianfeiren	火箭飞人	538
 huojiang	获奖	1000
 huojiangganyan	获奖感言	400
-huojiangmingdan	获奖名单	600
+huojiangmingdan	获奖名单	238
 huojiangren	获奖人	400
 huojiangui	活见鬼	437
 huojiangzhe	获奖者	500
@@ -60661,7 +60661,7 @@ huoxi'erxiang	霍西尔巷	482
 huoxia	活下	184
 huoxia	活虾	183
 huoxiachuan	活侠传	460
-huoxialai	活下来	600
+huoxialai	活下来	216
 huoxian	火线	560
 huoxian	活线	240	no_contains
 huoxian	火险	239
@@ -61492,7 +61492,7 @@ jiajiajiu	家家酒	379
 jiajialin	加加林	188
 jiajian	价键	198
 jiajianchengchu	加减乘除	437
-jiajianfa	加减法	600
+jiajianfa	加减法	200
 jiajianfumaitang	加减复脉汤	603
 jiajiang	嘉奖	301
 jiajiangxian	夹江县	165
@@ -61719,7 +61719,7 @@ jiamaoweilie	假冒伪劣	487
 jiamaqingzhensi	贾玛清真寺	731
 jiamaque	家麻雀	167
 jiamashexian	伽马射线	877
-jiamashexian	伽玛射线	400
+jiamashexian	伽玛射线	222
 jiamashexianguangpu	伽马射线光谱	700
 jiamasheying	伽马摄影	570
 jiamasheyingji	伽马摄影机	640
@@ -62421,7 +62421,7 @@ jianguo	见过	1000
 jianguo	减过	700
 jianguo	建国	168
 jianguo	坚果	133
-jianguomian	见过面	600
+jianguomian	见过面	200
 jianguoshimian	见过世面	692
 jiangutou	贱骨头	436
 jianguxing	坚固性	232
@@ -63755,7 +63755,7 @@ jiaohuxingyun	礁湖星云	260
 jiaohuzuoyong	交互作用	540
 jiaoji	焦急	794
 jiaoji	交集	614
-jiaoji	交际	600
+jiaoji	交际	279
 jiaojia	交加	986
 jiaojia	脚架	601
 jiaojian	较贱	1000
@@ -63793,7 +63793,7 @@ jiaojinnaozhi	绞尽脑汁	473
 jiaojinr	较劲儿	528
 jiaojinzi'ao	骄矜自傲	10
 jiaojinziao	骄矜自傲	10
-jiaojiquan	交际圈	400
+jiaojiquan	交际圈	200
 jiaojirufen	焦急如焚	535
 jiaojiu	较久	700
 jiaojiu	较旧	520	no_contains
@@ -64805,7 +64805,7 @@ jiawote	加沃特	232
 jiawu	家务	855
 jiawu	甲午	528
 jiawuhuo	家务活	437
-jiawushi	家务事	600
+jiawushi	家务事	216
 jiawuzhanzheng	甲午战争	377
 jiaxi	加息	464
 jiaxi'ansuan	甲硒胺酸	570
@@ -65959,7 +65959,7 @@ jiehe	结核	694
 jiehe	接合	247
 jiehe	界河	246
 jiehebing	结核病	540
-jiehebu	结合部	600
+jiehebu	结合部	158
 jiehecijisu	结合雌激素	610
 jiehedanbaizhi	结合蛋白质	610
 jiehefenzhiganjun	结核分枝杆菌	670
@@ -65976,7 +65976,7 @@ jiehelv	结合律	379
 jiehemei	结合酶	500
 jieheqiu	结核球	470
 jieheshequcanyudeyanjiugongzuo	结合社区参与的研究工作	700
-jieheti	结合体	600
+jieheti	结合体	231
 jiehexing	结核性	470
 jiehexingfumoyan	结核性腹膜炎	700
 jiehexingganglou	结核性肛瘘	598
@@ -66508,7 +66508,7 @@ jiewei	解围	618
 jiewei	街尾	200
 jieweici	接尾词	232
 jieweililai	皆为利来	200
-jieweiliwang	皆为利往	400
+jieweiliwang	皆为利往	231
 jiewen	接吻	968
 jiewen	诘问	399
 jiewen	借问	400
@@ -66815,7 +66815,7 @@ jige	及格	512
 jigen	几根	420
 jigexian	及格线	429
 jigexiaoshi	几个小时	280
-jigeyue	几个月	600
+jigeyue	几个月	279
 jigezi	几个字	600
 jigong	技工	1000
 jigongdeshan	济公的扇	527
@@ -67172,7 +67172,7 @@ jikongkenyabing	基孔肯雅病	640
 jikongkenyare	基孔肯雅热	640
 jikongzhongxin	疾控中心	405
 jikou	忌口	1000
-jikou	几口	600
+jikou	几口	160
 jikouxichongbing	棘口吸虫病	640
 jiku	疾苦	326
 jiku	既酷	280
@@ -67385,7 +67385,7 @@ jimou	计谋	454
 jimou	机谋	358
 jimoyan	肌膜炎	470
 jimu	极目	1000
-jimu	继母	13
+jimu	继母	965
 jimu	积木	999
 jimuchong	鸡母虫	230
 jimunai	吉木乃	198
@@ -67396,7 +67396,7 @@ jimusaer	吉木萨尔	252
 jimuyuantiao	极目远眺	638
 jimuyuanwang	极目远望	396
 jimuzhudusu	鸡母珠毒素	640
-jin'ai	紧挨	10
+jin'ai	紧挨	49
 jin'an	紧按	200
 jin'anqu	金安区	200
 jin'aokang	金奥康	470
@@ -67413,7 +67413,7 @@ jina	缉拿	540
 jina	集纳	365
 jinabalushan	基纳巴卢山	272
 jinai	挤奶	309
-jinai	紧挨	10
+jinai	紧挨	49
 jinan	极难	1000
 jinan	急难	880
 jinan	济南	566
@@ -68489,7 +68489,7 @@ jingshifang	经适房	421
 jingshigaosugonglu	京石高速公路	304
 jingshiguanchaoshengxindongtu	经食管超声心动图	700
 jingshihaisu	惊世骇俗	479
-jingshipai	警示牌	600
+jingshipai	警示牌	200
 jingshitongyan	警世通言	260
 jingshou	经受	874
 jingshou	精瘦	599
@@ -68625,7 +68625,7 @@ jinguashi	金瓜石	205
 jingubang	金箍棒	497
 jingucao	筋骨草	470
 jingui	金龟	821
-jingui	金贵	600
+jingui	金贵	244
 jinguiche	金龟车	379
 jinguiguan	金桂冠	167
 jinguishishi	金柜石室	269
@@ -69216,7 +69216,7 @@ jinmendaqiao	金门大桥	422
 jinmengongyuan	金门公园	482
 jinmenxian	金门县	178
 jinmi	紧密	502
-jinmijiehe	紧密结合	600
+jinmijiehe	紧密结合	216
 jinmilianjie	紧密连接	570
 jinmilianjiedanbai	紧密连接蛋白	700
 jinmilianxi	紧密联系	280
@@ -69315,7 +69315,7 @@ jinqinpeizhongshuaitui	近亲配种衰退	700
 jinqinxishu	近亲系数	540
 jinqiu	进球	529
 jinqiu	金球	420
-jinqiu	金秋	1
+jinqiu	金秋	352
 jinqiujiang	金球奖	786
 jinqiujiangzhongshenchengjiujiang	金球奖终身成就奖	772
 jinqu	进去	936
@@ -69448,7 +69448,7 @@ jinshi	金饰	1
 jinshibutongwangri	今时不同往日	766
 jinshihu	金石斛	470
 jinshijiang	金狮奖	207
-jinshijinri	今时今日	400
+jinshijinri	今时今日	231
 jinshileishe	近视雷射	570
 jinshiliangyan	金石良言	258
 jinshilide	金世力德	540
@@ -71205,7 +71205,7 @@ jiuyefuwu	就业服务	260
 jiuyejihui	就业机会	405
 jiuyelv	就业率	517
 jiuyeyuchuangyezhidao	就业与创业指导	639
-jiuyezhidao	就业指导	600
+jiuyezhidao	就业指导	479
 jiuyi	久已	1000
 jiuyi	就医	732
 jiuyi	就义	720
@@ -71671,7 +71671,7 @@ jixueteng	鸡血藤	470
 jixujiaoyu	继续教育	260
 jixun	集训	662
 jixundui	集训队	525
-jixunying	集训营	600
+jixunying	集训营	486
 jixuqianjin	继续前进	280
 jixuwen	记叙文	456
 jixuxiaqu	继续下去	280
@@ -72386,7 +72386,7 @@ jueding	决定	1000
 jueding	绝顶	600
 juedingcongming	绝顶聪明	387
 juedinglun	决定论	492
-juedingquan	决定权	600
+juedingquan	决定权	260
 juedingxing	决定性	570
 juedingxingqidafaming	绝顶性器大发明	632
 juedou	决斗	925
@@ -72439,7 +72439,7 @@ juejiao	绝交	419
 juejin	倔劲	200
 juejin	嚼劲	600
 juejing	绝经	998
-juejing	绝境	1
+juejing	绝境	600
 juejingbeidi	绝境北地	538
 juejingbeifang	绝境北方	538
 juejinghouguzhishusong	绝经后骨质疏松	633
@@ -73571,7 +73571,7 @@ kaicheren	开车人	232
 kaichezu	开车族	232
 kaichi	开吃	198
 kaichu	开除	1000
-kaichu	开出	600
+kaichu	开出	14
 kaichuan	开船	433
 kaichuang	开窗	1000
 kaichuang	开创	460
@@ -74211,7 +74211,7 @@ kandashan	侃大山	560
 kande	看的	1000
 kande	看得	976
 kandechu	看得出	551
-kandechulai	看得出来	600
+kandechulai	看得出来	279
 kandedong	看得懂	1018
 kandeguo	看得过	232
 kandeguor	看得过儿	260
@@ -74229,7 +74229,7 @@ kandewan	看得完	800
 kandezhong	看得中	640
 kandian	看点	600
 kandian	看店	200
-kandianshi	看电视	600
+kandianshi	看电视	231
 kandianying	看电影	800
 kandiao	砍掉	700
 kandiaole	砍掉了	800
@@ -74311,7 +74311,7 @@ kangfuhulijishu	康复护理技术	658
 kangfuhulixue	康复护理学	610
 kangfulingjiaonang	康妇灵胶囊	607
 kangfupingding	康复评定	540
-kangfuqi	康复期	400
+kangfuqi	康复期	231
 kangfusheduxueqing	抗蝮蛇毒血清	667
 kangfuxiaoyanshuan	康妇消炎栓	603
 kangfuxinlixue	康复心理学	603
@@ -74637,7 +74637,7 @@ kaniding	卡尼丁	232
 kanifulazhu	卡尼芙拉柱	723
 kaniutedadi	卡纽特大帝	587
 kanjia	看家	1000
-kanjia	砍价	600
+kanjia	砍价	279
 kanjiaben	看家本	556
 kanjiabenling	看家本领	677
 kanjiabenshi	看家本事	615
@@ -76328,7 +76328,7 @@ kong'e	空额	378
 kong'er	空耳	137
 kongai	恐艾	198
 kongbai	空白	914
-kongbaichu	空白处	600
+kongbaichu	空白处	232
 kongbaide	空白的	1000
 kongbaidian	空白点	400
 kongbaiqu	空白区	200
@@ -76399,8 +76399,8 @@ konger	空耳	137
 kongfan	空翻	688
 kongfan	空泛	270
 kongfang	空防	200
-kongfang	空房	600
-kongfang	控方	599
+kongfang	空房	400
+kongfang	控方	399
 kongfangjian	空房间	400
 kongfangxiong	孔方兄	332
 kongfangzi	空房子	800
@@ -76471,7 +76471,7 @@ kongjie	空姐	439
 kongjing	孔径	289
 kongju	恐惧	523
 kongjudoushi	恐惧斗室	538
-kongjugan	恐惧感	600
+kongjugan	恐惧感	203
 kongjun	空军	536
 kongjunhangkongbing	空军航空兵	305
 kongjunjidi	空军基地	405
@@ -77072,7 +77072,7 @@ ku'ersikeguolidaxue	库尔斯克国立大学	660
 ku'ersikezhan	库尔斯克站	660
 kuabao	挎包	419
 kuabu	胯部	700
-kuabu	跨步	600
+kuabu	跨步	244
 kuaceng	跨层	700
 kuacengdiaoyong	跨层调用	800
 kuacengji	跨层级	800
@@ -77680,7 +77680,7 @@ kuhai	苦海	482
 kuhaimangmang	苦海茫茫	369
 kuhaiwubian	苦海无边	621
 kuhan	哭喊	986
-kuhan	苦寒	600
+kuhan	苦寒	279
 kuhanshu	库函数	679
 kuhuabankoudaiban	酷滑板口袋版	648
 kuhuang	枯黄	600
@@ -77837,7 +77837,7 @@ kukukatongyou	酷酷卡通游	613
 kukunaonao	哭哭闹闹	530
 kukusisuo	苦苦思索	400
 kukutiti	哭哭啼啼	483
-kukuzhengzha	苦苦挣扎	600
+kukuzhengzha	苦苦挣扎	200
 kukuzhicheng	苦苦支撑	400
 kulachuanzhangkaidikelin	酷辣船长凯狄珂琳	662
 kulakao	库拉考	391
@@ -77903,7 +77903,7 @@ kunchong	昆虫	510
 kunchongdingyao	昆虫叮咬	570
 kunchongji	昆虫记	600
 kunchongxue	昆虫学	421
-kunchongxuejia	昆虫学家	400
+kunchongxuejia	昆虫学家	331
 kunde	困的	700
 kunde	困得	280
 kundian	坤甸	200
@@ -78115,8 +78115,8 @@ kuxiao	酷肖	1
 kuxiaobude	哭笑不得	605
 kuxin	苦心	440
 kuxing	苦行	1000
-kuxing	酷刑	600
-kuxing	苦刑	200
+kuxing	酷刑	162
+kuxing	苦刑	161
 kuxingren	苦杏仁	470
 kuxingrengan	苦杏仁苷	258
 kuxingseng	苦行僧	432
@@ -78151,7 +78151,7 @@ kuzhong	库中	280
 kuzhong	苦衷	600
 kuzhongzuole	苦中作乐	708
 kuzhu	苦主	1000
-kuzhu	苦竹	400
+kuzhu	苦竹	279
 kuzhuang	裤装	553
 kuzhuye	苦竹叶	470
 kuzi	裤子	694
@@ -79127,8 +79127,8 @@ lanxi	兰溪	190
 lanxi	兰西	183
 lanxia	拦下	280
 lanxia	揽下	200
-lanxian	蓝线	10
-lanxian	缆线	1
+lanxian	蓝线	600
+lanxian	缆线	279
 lanxiangxi	榄香烯	470
 lanxiangxikoufuru	榄香烯口服乳	658
 lanxiangxiruzhusheye	榄香烯乳注射液	627
@@ -79354,7 +79354,7 @@ laodongrenminwenhuagong	劳动人民文化宫	563
 laodongshengchanlv	劳动生产率	560
 laodongtiaojian	劳动条件	570
 laodongweisheng	劳动卫生	540
-laodongweiyuan	劳动委员	400
+laodongweiyuan	劳动委员	200
 laodongxi	老东西	241
 laodongxinwen	劳动新闻	405
 laodongying	劳动营	415
@@ -79677,7 +79677,7 @@ laomujishang	老母鸡上	527
 laomujishangshu	老母鸡上树	569
 laomujixia	老母鸡下	527
 laomujixiadan	老母鸡下蛋	569
-laomuqin	老母亲	600
+laomuqin	老母亲	222
 laomuzhu	老母猪	402
 laomuzhushang	老母猪上	527
 laomuzhushangshan	老母猪上山	569
@@ -81153,7 +81153,7 @@ lianchengxian	连城县	165
 lianchengyipian	连成一片	280
 lianchenxiang	连晨翔	620
 lianchi	廉耻	967
-lianchi	莲池	1
+lianchi	莲池	279
 lianchiji	镰翅鸡	228
 lianchiqu	莲池区	174
 lianchuan	连串	372
@@ -81586,7 +81586,7 @@ liangshanxian	梁山县	180
 liangshanyizuzizhizhou	凉山彝族自治州	361
 liangshanzhou	凉山州	165
 liangshen	量身	319
-liangshendazao	量身打造	600
+liangshendazao	量身打造	222
 liangshendingzhi	量身定制	260
 liangshendingzuo	量身定做	387
 liangsheng	两声	280
@@ -82344,8 +82344,8 @@ lianzhuidongci	连缀动词	218
 lianzhupao	连珠炮	246
 lianzi	莲子	690
 lianzi	练字	563
-lianzi	帘子	78
-lianzi	链子	62
+lianzi	帘子	278
+lianzi	链子	279
 lianzifu	连字符	167
 lianzifuhao	连字符号	218
 lianzihao	连字号	379
@@ -83220,7 +83220,7 @@ like	立刻	1000
 like	理科	117
 like	力克	116
 likebai	立可白	232
-likeban	理科班	400
+likeban	理科班	200
 likecishiti	立克次氏体	610
 likecishitibing	立克次氏体病	700
 likeciti	立克次体	253
@@ -83324,7 +83324,7 @@ lima	利马	399
 limadou	利玛窦	261
 limai	藜麦	198
 liman	黎曼	493
-limancaixiang	黎曼猜想	400
+limancaixiang	黎曼猜想	200
 limanjihe	黎曼几何	218
 limanjihexue	黎曼几何学	289
 limankongjian	黎曼空间	218
@@ -84124,7 +84124,7 @@ linjie	邻接	498
 linjiebiaojiegou	邻接表结构	737
 linjiedian	临界点	457
 linjiefang	临街房	209
-linjiezhi	临界值	600
+linjiezhi	临界值	222
 linjiezhiliang	临界质量	260
 linjiezhuangtai	临界状态	369
 linjilu	林基路	469
@@ -84976,7 +84976,7 @@ liufeng	流风	400
 liufenyi	六分仪	412
 liufenyizuo	六分仪座	260
 liufenzhiyi	六分之一	387
-liufenzhong	六分钟	400
+liufenzhong	六分钟	232
 liufu	六副	420
 liufu	六幅	420
 liufu	六腑	600
@@ -85225,7 +85225,7 @@ liunianbuli	流年不利	387
 liunianji	六年级	800
 liuniao	留鸟	345
 liuniwang	留尼旺	202
-liuniwang	留尼汪	201
+liuniwang	留尼汪	200
 liunong	流脓	399
 liunongkafeiguan	六弄咖啡馆	810
 liupai	流派	955
@@ -87049,7 +87049,7 @@ lunhuizhisha	轮回之沙	538
 lunhuizhishou	轮回之兽	538
 luniyazhanji	路尼亚战记	613
 lunji	论及	966
-lunji	轮机	600
+lunji	轮机	253
 lunjia	沦浃	198
 lunjian	轮奸	345
 lunjianjulebu	轮奸俱乐部	613
@@ -88047,7 +88047,7 @@ luzhongwo	颅中窝	470
 luzhou	泸州	746
 luzhoulaojiao	泸州老窖	540
 luzhouqu	潞州区	174
-luzhoushi	泸州市	600
+luzhoushi	泸州市	145
 luzhu	露珠	392
 luzhuanfen	路转粉	167
 luzhuang	路桩	137
@@ -88191,7 +88191,7 @@ lvfan	绿矾	305
 lvfang	氯仿	980
 lvfantu	铝矾土	477
 lvfei	旅费	606
-lvfei	绿肥	1
+lvfei	绿肥	279
 lvfeihongshou	绿肥红瘦	623
 lvfenhuangminpian	氯芬黄敏片	610
 lvfuting	氯氟烃	500
@@ -88992,7 +88992,7 @@ maishenme	买什么	800
 maishenqi	卖身契	419
 maishentoukao	卖身投靠	618
 maishi	埋尸	200
-maishi	脉石	400
+maishi	脉石	199
 maishidian	麦氏点	470
 maishimanke	麦食螨科	570
 maishizei'ou	麦氏贼鸥	258
@@ -90484,7 +90484,7 @@ mashayisi	玛莎已死	538
 masheng	麻生	440
 masheng	麻省	329
 masheng	麻绳	220
-masheng	骂声	1
+masheng	骂声	439
 mashengligong	麻省理工	488
 mashengligongxueyuan	麻省理工学院	386
 mashengtailang	麻生太郎	798
@@ -91200,9 +91200,9 @@ meijia	美甲	182
 meijiaming	美加明	470
 meijian	没见	1000
 meijian	每间	420
-meijian	每件	30
-meijian	眉尖	28
-meijian	眉间	29
+meijian	每件	279
+meijian	眉尖	200
+meijian	眉间	278
 meijiang	没降	1000
 meijiang	没讲	700
 meijiang	梅江	233
@@ -91693,7 +91693,7 @@ meiwei	每位	700
 meiwei	美味	604
 meiwei	霉味	280
 meiweicantingxilie	美味餐厅系列	648
-meiweijiayao	美味佳肴	600
+meiweijiayao	美味佳肴	275
 meiweikekou	美味可口	427
 meiweiniuganjun	美味牛肝菌	289
 meiweixingqiu	美味星球	538
@@ -92357,7 +92357,7 @@ mengzhuling	萌渚岭	179
 mengzi	孟子	620
 mengzi	蒙自	203
 mengzi	猛子	200
-mengzishi	蒙自市	400
+mengzishi	蒙自市	145
 mengziyi	孟子义	700
 mengzong	孟总	280
 mengzongzhu	孟宗竹	167
@@ -92696,8 +92696,8 @@ mianning	冕宁	200
 mianningxian	冕宁县	160
 mianpaipai	免拍牌	280
 mianpang	面庞	404
-mianpao	面疱	199
-mianpao	棉袍	200
+mianpao	面疱	200
+mianpao	棉袍	149
 mianpei	免赔	198
 mianpeitiaokuan	免赔条款	260
 mianpi	面皮	453
@@ -93569,7 +93569,7 @@ minghua	名画	400
 minghuajia	名画家	404
 minghuang	明黄	400
 minghuanghuang	明晃晃	479
-minghuangse	明黄色	400
+minghuangse	明黄色	216
 minghuayouzhu	名花有主	387
 minghui	名讳	327
 minghun	冥婚	565
@@ -94767,7 +94767,7 @@ mokumaoxian	魔窟冒险	534
 molalaisi	莫拉莱斯	218
 molan	墨蓝	200
 molanse	墨兰色	10
-molanse	墨蓝色	200
+molanse	墨蓝色	150
 molapi	默拉皮	232
 molawahesheng	摩拉瓦河省	526
 molawaligongheguo	默拉瓦里共和国	583
@@ -94779,8 +94779,8 @@ moleiluosizhou	莫雷洛斯州	258
 moleng	模棱	305
 molengliangke	模棱两可	779
 moli	磨砺	1000
-moli	茉莉	998
-moli	魔力	999
+moli	茉莉	999
+moli	魔力	998
 moli'ai	莫里哀	246
 moliai	莫里哀	246
 molian	摸脸	113
@@ -95176,8 +95176,8 @@ motiao	墨条	198
 motie	摩铁	198
 motiezhuanyundanbai	膜铁转运蛋白	700
 motou	摸头	700
-motou	魔头	76
-motou	摸透	10
+motou	魔头	278
+motou	摸透	279
 motui	摸腿	604
 motuo	摩托	493
 motuoche	摩托车	371
@@ -95239,7 +95239,7 @@ moushazui	谋杀罪	397
 mousheng	谋生	468
 moushi	某事	786
 moushi	谋事	606
-moushi	谋士	87
+moushi	谋士	524
 moushizairen	谋事在人	658
 moushizaitian	谋事在天	10
 moushizhuangyuan	牟氏庄园	478
@@ -95250,7 +95250,7 @@ mouyi	某一	280
 mouyige	某一个	800
 mouyipi	某一批	800
 mouyiqun	某一群	800
-mouyitian	某一天	600
+mouyitian	某一天	216
 mouyiyang	某一样	800
 mouzhi	谋职	716
 mouzhong	某种	520
@@ -95830,7 +95830,7 @@ muwuzuzhi	目无组织	260
 muxi	母系	853
 muxi	沐曦	360
 muxia	目下	560
-muxia	木下	559
+muxia	木下	540
 muxian	母线	372
 muxiang	木箱	670
 muxiang	木香	250
@@ -96803,7 +96803,7 @@ nanrxixiayouhuangjin	男儿膝下有黄金	698
 nansahalinsike	南萨哈林斯克	304
 nansanjiaozuo	南三角座	260
 nanse	难色	200
-nanse	男色	400
+nanse	男色	197
 nansha	南沙	493
 nanshan	南山	493
 nanshanbuzhou	南赡部洲	260
@@ -97108,7 +97108,7 @@ naogannaoyan	脑干脑炎	540
 naogansunshang	脑干损伤	540
 naoganzhi	脑苷脂	500
 naogeng	脑梗	198
-naogengse	脑梗塞	600
+naogengse	脑梗塞	200
 naogengsi	脑梗死	500
 naogongnengchengxiang	脑功能成像	610
 naogou	挠钩	423
@@ -98226,8 +98226,8 @@ nianjiaocha	年较差	232
 nianjiaoye	黏胶液	228
 nianjie	年节	560
 nianjieceng	黏结层	600
-nianjin	年金	600
-nianjin	年仅	599
+nianjin	年金	599
+nianjin	年仅	600
 nianjin	年近	598
 nianjing	念经	442
 nianjinguxi	年近古稀	642
@@ -98344,7 +98344,7 @@ nianxiangr	念想儿	232
 nianxianzi	黏涎子	228
 nianxin	年薪	450
 nianxing	粘性	280
-nianxing	黏性	279
+nianxing	黏性	244
 nianxingli	黏性力	232
 nianxiong	年兄	381
 nianxuewei	念学位	232
@@ -98433,7 +98433,7 @@ niaodaohaimianti	尿道海绵体	607
 niaodaojieshi	尿道结石	540
 niaodaojing	尿道镜	470
 niaodaojixing	尿道畸形	540
-niaodaokou	尿道口	600
+niaodaokou	尿道口	232
 niaodaoqiubu	尿道球部	540
 niaodaoqiuxian	尿道球腺	570
 niaodaoroufu	尿道肉阜	540
@@ -98607,7 +98607,7 @@ nibaochun	倪葆春	470
 nibayouxi	泥巴游戏	538
 nibi	昵比	198
 nibian	逆变	404
-nibianhuan	逆变换	200
+nibianhuan	逆变换	145
 nibilupengzhuang	尼比鲁碰撞	740
 nibilupengzhuangmoshilun	尼比鲁碰撞末世论	754
 nibixu	你必须	800
@@ -100249,7 +100249,7 @@ nvshenzhuansheng	女神转生	538
 nvshenzhuanshengxilie	女神转生系列	648
 nvshi	女士	740
 nvshi	女式	400
-nvshiren	女诗人	600
+nvshiren	女诗人	145
 nvshiyouxian	女士优先	249
 nvshu	女书	400
 nvshuang	女双	198
@@ -101794,7 +101794,7 @@ peixiu	培修	323
 peixiuzhi	裴秀智	620
 peixun	培训	502
 peixunban	培训班	564
-peixunjigou	培训机构	600
+peixunjigou	培训机构	231
 peiya	胚芽	996
 peiyami	胚芽米	521
 peiyang	培养	722
@@ -102167,7 +102167,7 @@ penyuntuwu	喷云吐雾	623
 penzai	喷在	600
 penzai	盆栽	601
 penzi	盆子	560
-penzi	喷子	66
+penzi	喷子	279
 penzui	喷嘴	416
 penzuir	喷嘴儿	232
 pi'ai'er	皮埃尔	244
@@ -102299,7 +102299,7 @@ piantai	偏态	198
 piantaiduo	皮安泰多	482
 piantaifenbu	偏态分布	540
 piantan	偏袒	762
-piantan	偏瘫	28
+piantan	偏瘫	279
 piantanfuyuanwan	偏瘫复原丸	610
 pianteng	偏疼	563
 pianti	偏题	495
@@ -102595,7 +102595,7 @@ pifa	疲乏	718
 pifabukan	疲乏不堪	616
 pifajia	批发价	429
 pifashang	批发商	461
-pifashichang	批发市场	600
+pifashichang	批发市场	145
 pifaye	批发业	379
 pifeiqixuzheng	脾肺气虚证	606
 pifeng	披风	433
@@ -103067,7 +103067,7 @@ pinghuajirouliu	平滑肌肉瘤	640
 pinghuan	平缓	456
 pinghuazi	平滑字	167
 pinghui	平毁	395
-pinghuqiuyue	平湖秋月	400
+pinghuqiuyue	平湖秋月	145
 pinghushi	平湖市	172
 pingji	评级	564
 pingji	平脊	254
@@ -103099,7 +103099,7 @@ pingjuanren	评卷人	200
 pingjun	平均	551
 pingjuncha	平均差	379
 pingjunchengbenfa	平均成本法	289
-pingjunfen	平均分	600
+pingjunfen	平均分	200
 pingjunjiliang	平均剂量	218
 pingjunlv	平均律	167
 pingjunqianfuqi	平均潜伏期	610
@@ -103878,7 +103878,7 @@ popi	泼皮	400
 popian	破片	403
 popianshashang	破片杀伤	260
 popo	婆婆	513
-popolanlan	破破烂烂	400
+popolanlan	破破烂烂	200
 popomama	婆婆妈妈	502
 poqie	迫切	914
 poqiede	迫切地	1000
@@ -104852,7 +104852,7 @@ qiangdaodeyuwang	强盗的欲望	569
 qiangdaozhongrentui	墙倒众人推	441
 qiangdaqi	抢答器	529
 qiangdasai	抢答赛	10
-qiangdati	抢答题	200
+qiangdati	抢答题	145
 qiangde	强的	700
 qiangde	强得	676
 qiangde	呛得	400
@@ -105028,7 +105028,7 @@ qiangningdegua	强拧的瓜	597
 qiangniudeguabutian	强扭的瓜不甜	472
 qiangnuzhimo	强弩之末	469
 qiangong	谦恭	988
-qiangong	钳工	600
+qiangong	钳工	244
 qiangongjinqi	前功尽弃	474
 qiangongmoyan	前巩膜炎	540
 qiangongqing	千公顷	525
@@ -105591,7 +105591,7 @@ qianshi	遣使	494
 qianshibuwang	前事不忘	643
 qianshibuwanghoushizhishi	前事不忘后事之师	728
 qianshijinsheng	前世今生	1000
-qianshiming	前十名	600
+qianshiming	前十名	232
 qianshiyinyuan	前世姻缘	260
 qianshizirendaiduanlie	前十字韧带断裂	687
 qianshizirendaisunshang	前十字韧带损伤	687
@@ -105720,7 +105720,7 @@ qianxian	浅显	582
 qianxian	前嫌	435
 qianxian	牵线	358
 qianxian	前贤	357
-qianxiandaqiao	牵线搭桥	600
+qianxiandaqiao	牵线搭桥	200
 qianxiang	欠项	198
 qianxianren	牵线人	379
 qianxianrenwu	前线任务	538
@@ -105950,7 +105950,7 @@ qiaochengqu	谯城区	165
 qiaochi	鞘翅	305
 qiaochimu	鞘翅目	471
 qiaochu	敲出	1000
-qiaochu	翘楚	600
+qiaochu	翘楚	244
 qiaocui	憔悴	1000
 qiaoda	敲打	446
 qiaodabei	敲大背	232
@@ -106392,7 +106392,7 @@ qidongzaosheng	气动噪声	260
 qidongzha	气动闸	232
 qidongzi	启动子	362
 qidongzichengxu	启动子程序	733
-qidongzijin	启动资金	600
+qidongzijin	启动资金	232
 qidu	气度	674
 qiduan	气短	600
 qiduhuihong	气度恢宏	260
@@ -106853,7 +106853,7 @@ qile	奇了	615
 qile	砌了	615
 qilebuqiong	其乐不穷	333
 qilei	七类	700
-qilei	棋类	400
+qilei	棋类	279
 qileihuahewu	芪类化合物	640
 qileixian	七类线	620
 qileiyouxi	棋类游戏	740
@@ -107582,7 +107582,7 @@ qingmominchu	清末民初	260
 qingmu	倾慕	964
 qingmu	青木	173
 qingnang	青囊	848
-qingnang	倾囊	400
+qingnang	倾囊	202
 qingnangxiangshou	倾囊相授	400
 qingnangxiangzhu	倾囊相助	634
 qingnanzijin	情难自禁	10
@@ -107808,7 +107808,7 @@ qingtaizong	清太宗	217
 qingtaizu	清太祖	250
 qingtan	轻瘫	440
 qingtan	清谈	260
-qingtan	轻叹	10
+qingtan	轻叹	202
 qingtang	清汤	482
 qingtangguashui	清汤寡水	408
 qingtangwashe	青堂瓦舍	387
@@ -108211,7 +108211,7 @@ qinlinqijing	亲临其境	321
 qinliqinwei	亲力亲为	598
 qinliugan	禽流感	527
 qinliuganbingdu	禽流感病毒	640
-qinlizhe	亲历者	600
+qinlizhe	亲历者	222
 qinlong	禽龙	198
 qinlve	侵略	551
 qinlvejiqi	侵略机器	782
@@ -111094,7 +111094,7 @@ raocewanduanshenji	桡侧腕短伸肌	644
 raocewanquji	桡侧腕屈肌	602
 raochuangnongqingmei	绕床弄青梅	200
 raodao	绕道	936
-raodao	绕到	10
+raodao	绕到	244
 raodao'erxing	绕道而行	647
 raodaoerxing	绕道而行	647
 raodi	绕地	198
@@ -112947,7 +112947,7 @@ ronghuadian	熔化点	232
 ronghuafugui	荣华富贵	332
 ronghuajuedai	容华绝代	218
 ronghui	融会	977
-ronghui	融汇	600
+ronghui	融汇	244
 ronghuiguantong	融会贯通	600
 ronghunxing	溶混性	500
 ronghuo	荣获	518
@@ -113300,7 +113300,7 @@ rouzhi	鞣制	16
 rouzhigen	肉质根	232
 rouzhipin	肉制品	600
 rouzhongci	肉中刺	432
-rouzhongdaigang	柔中带刚	200
+rouzhongdaigang	柔中带刚	147
 rouzhou	揉皱	200
 rouzijie	肉孜节	406
 rouzong	肉粽	400
@@ -113875,7 +113875,7 @@ runshi	润湿	460
 runshi	润饰	400
 runtaiqiyejituan	润泰企业集团	845
 runtongjiaonang	润通胶囊	540
-runwuwusheng	润物无声	600
+runwuwusheng	润物无声	200
 runwuxiwusheng	润物细无声	426
 runxue	润学	198
 runyirongjiaonang	润伊容胶囊	606
@@ -114589,7 +114589,7 @@ sajiaomaichi	撒娇卖痴	10
 sajiaomaiguai	撒娇卖乖	258
 sajiaxian	萨迦县	165
 sajin	洒进	1000
-sajin	洒金	10
+sajin	洒金	279
 sajinde	洒进的	1000
 sajisitangongheguo	萨吉斯坦共和国	583
 sajiufeng	撒酒疯	353
@@ -114759,8 +114759,8 @@ sanbian	三边	184
 sanbian	散鞭	10
 sanbianxing	三边形	379
 sanbing	散兵	897
-sanbing	伞兵	600
-sanbing	伞柄	400
+sanbing	伞兵	279
+sanbing	伞柄	278
 sanbingkeng	散兵坑	375
 sanbingyouyong	散兵游勇	447
 sanbo	散播	432
@@ -114891,7 +114891,7 @@ sanfentianxia	三分天下	573
 sanfentianxiayouqi'er	三分天下有其二	460
 sanfentou	三分头	232
 sanfenzhiyi	三分之一	459
-sanfenzhong	三分钟	600
+sanfenzhong	三分钟	232
 sanfenzhongredu	三分钟热度	289
 sanfu	三副	420
 sanfu	三幅	420
@@ -116546,7 +116546,7 @@ shangba	上吧	280
 shangba	伤吧	280
 shangba	伤疤	109
 shangbai	上百	600
-shangbainian	上百年	600
+shangbainian	上百年	231
 shangbaiwan	上百万	800
 shangbaizhong	上百种	600
 shangban	上班	1036
@@ -116912,8 +116912,8 @@ shangjin	赏金	600
 shangjindonggu	伤筋动骨	452
 shangjinduangu	伤筋断骨	260
 shangjinfatiao	上紧发条	260
-shangjing	赏景	10
-shangjing	上镜	400
+shangjing	赏景	599
+shangjing	上镜	600
 shangjinglu	上京路	391
 shangjingshenjingjie	上颈神经节	640
 shangjinlieren	赏金猎人	260
@@ -117077,7 +117077,7 @@ shangshen	伤身	701
 shangsheng	上升	1000
 shangsheng	上声	600
 shangshengkongjian	上升空间	260
-shangshengqi	上升期	600
+shangshengqi	上升期	231
 shangshengqushi	上升趋势	260
 shangshengxiaxu	上盛下虚	540
 shangshi	伤势	1000
@@ -117166,7 +117166,7 @@ shangwan	赏玩	369
 shangwang	上网	954
 shangwang	伤亡	615
 shangwangben	上网本	232
-shangwangcanzhong	伤亡惨重	400
+shangwangcanzhong	伤亡惨重	200
 shangwangchengyin	上网成瘾	570
 shangwanxue	上脘穴	470
 shangwanzhong	上万种	280
@@ -117180,7 +117180,7 @@ shangweijiejue	尚未解决	218
 shangweikezhi	尚未可知	280
 shangweimiling	上尉密令	538
 shangweiqi	赏味期	382
-shangweizhe	上位者	400
+shangweizhe	上位者	302
 shangwen	上文	298
 shangwu	尚无	866
 shangwu	上午	828
@@ -117916,7 +117916,7 @@ shaokuairou	少块肉	232
 shaola	烧腊	985
 shaola	稍辣	10
 shaolai	少来	700
-shaolai	捎来	1
+shaolai	捎来	202
 shaolan	烧烂	700
 shaolan	稍烂	696
 shaole	少了	700
@@ -118199,7 +118199,7 @@ shashangxibao	杀伤细胞	540
 shashangxibaomianyiqiudanbaiyangshouti	杀伤细胞免疫球蛋白样受体	700
 shashasheng	沙沙声	280
 shashawu	莎莎舞	228
-shashazuoxiang	沙沙作响	400
+shashazuoxiang	沙沙作响	200
 shashen	煞神	530
 shashenchengren	杀身成仁	452
 shasheng	杀生	435
@@ -119085,7 +119085,7 @@ shengdanshu	圣诞树	439
 shengdansong	圣诞颂	228
 shengdanzhiwen	圣诞之吻	538
 shengdao	升到	700
-shengdao	声道	25
+shengdao	声道	466
 shengdawuhui	盛大舞会	218
 shengdayouxi	盛大游戏	740
 shengde	省得	780
@@ -119241,7 +119241,7 @@ shenghuo	生活	1000
 shenghuo	圣火	599
 shenghuo	生火	600
 shenghuobixupin	生活必需品	525
-shenghuochengben	生活成本	600
+shenghuochengben	生活成本	493
 shenghuofangshi	生活方式	260
 shenghuofei	生活费	550
 shenghuoguan	生活馆	379
@@ -119400,7 +119400,7 @@ shenglijun	生力军	499
 shenglilvhuanarongye	生理氯化钠溶液	630
 shenglimian	生力面	379
 shengling	生灵	1000
-shengling	圣灵	600
+shengling	圣灵	12
 shenglingchuanshuo	圣铃传说	534
 shenglingji	圣灵机	460
 shenglingjianglin	圣灵降临	260
@@ -119580,9 +119580,9 @@ shengmushengtianshengyadeboshengdianzongzhujiaozuotang	圣母升天圣亚德伯�
 shengmutang	圣母堂	600
 shengmutang	圣墓堂	360
 shengmuwuyuanzuizhujiaozuotang	圣母无原罪主教座堂	660
-shengmuyuan	圣母院	400
+shengmuyuan	圣母院	200
 shengna	声纳	560
-shengna	声呐	70
+shengna	声呐	279
 shengnaiyou	生奶油	232
 shengnan	剩男	198
 shengnang	声囊	198
@@ -120097,7 +120097,7 @@ shengying	圣婴	400
 shengyingxianxiang	圣婴现象	782
 shengyinshaya	声音沙哑	570
 shengyinsiya	声音嘶哑	570
-shengyiren	生意人	600
+shengyiren	生意人	216
 shengyisabei'eryisiwatan	圣伊萨贝尔伊斯瓦坦	613
 shengyisaguangchang	圣以撒广场	660
 shengyitiao	剩一条	800
@@ -120265,7 +120265,7 @@ shenhua	深化	260
 shenhua	神化	199
 shenhuachuanshuo	神话传说	538
 shenhuagushi	神话故事	387
-shenhuaijueji	身怀绝技	400
+shenhuaijueji	身怀绝技	200
 shenhuailiujia	身怀六甲	412
 shenhuajia	砷化镓	452
 shenhuajingling	神话精灵	538
@@ -120555,7 +120555,7 @@ shenju	甚巨	200
 shenju	身居	600
 shenjuanzhili	神眷之力	538
 shenjuezhe	神觉者	460
-shenjugaowei	身居高位	400
+shenjugaowei	身居高位	200
 shenjujianchu	深居简出	643
 shenkai	伸开	428
 shenkaiqiaoyu'er	肾开窍于耳	610
@@ -121116,7 +121116,7 @@ shenyouji	神游机	744
 shenyouleitai	神佑擂台	538
 shenyoumali'ou	神游马力欧	613
 shenyouna	申有娜	774
-shenyoutihui	深有体会	600
+shenyoutihui	深有体会	145
 shenyouzhiren	神佑之人	538
 shenyu	肾盂	470
 shenyu	肾俞	355
@@ -121443,7 +121443,7 @@ sheyingji	摄影机	491
 sheyingjia	摄影家	487
 sheyingjihe	射影几何	260
 sheyingjihexue	射影几何学	289
-sheyingjiqiao	摄影技巧	400
+sheyingjiqiao	摄影技巧	246
 sheyingjizhe	摄影记者	405
 sheyingmaoxian	摄影冒险	538
 sheyingpeng	摄影棚	424
@@ -121878,7 +121878,7 @@ shidiwei	史迪威	247
 shidiwen	史蒂文	213
 shidiwensi	史蒂文斯	258
 shidong	使动	700
-shidong	石洞	600
+shidong	石洞	12
 shidongfanshe	视动反射	570
 shidongranju	十动然拒	260
 shidoulang	士都浪	391
@@ -121974,7 +121974,7 @@ shifeibufen	是非不分	387
 shifeideshi	是非得失	598
 shifeidiandao	是非颠倒	628
 shifeifenming	是非分明	440
-shifeiguan	是非观	400
+shifeiguan	是非观	231
 shifeijuntuanjun	嗜肺军团菌	610
 shifeimobian	是非莫辨	260
 shifeiquzhi	是非曲直	481
@@ -122070,7 +122070,7 @@ shiguanchuankong	食管穿孔	540
 shiguandonglizhang'ai	食管动力障碍	700
 shiguang	时光	688
 shiguangdejiban	时光的羁绊	613
-shiguangfeishi	时光飞逝	600
+shiguangfeishi	时光飞逝	200
 shiguangji	时光机	232
 shiguanglvxingzhe	时光旅行者	613
 shiguangshi	视光师	500
@@ -122120,8 +122120,8 @@ shiguzhaoshe	事故照射	260
 shihai	尸骸	423
 shihaizhe	施害者	800
 shihang	十行	700
-shihang	试航	6
-shihang	世行	1
+shihang	试航	279
+shihang	世行	278
 shihao	嗜好	765
 shihao	谥号	600
 shihao	示好	599
@@ -122276,7 +122276,7 @@ shijiangequesunxiubushu	室间隔缺损修补术	672
 shijianguanli	时间管理	570
 shijianguanlixuexi	时间管理学习	700
 shijianguanliyouxi	时间管理游戏	648
-shijianguannian	时间观念	600
+shijianguannian	时间观念	231
 shijianguolvqi	事件过滤器	744
 shijianhanshu	时间函数	700
 shijianjianshi	时间简史	260
@@ -122339,7 +122339,7 @@ shijiao	世交	1
 shijiaocha	视交叉	500
 shijiaochaqianqu	视交叉前区	640
 shijiaochashanghe	视交叉上核	640
-shijiaoshou	史教授	200
+shijiaoshou	史教授	145
 shijiaoxing	十角形	379
 shijiaoziben	实缴资本	260
 shijiapanxiang	史家畔乡	482
@@ -122671,7 +122671,7 @@ shikunpiyang	湿困脾阳	540
 shila	石蜡	672
 shilacha	是拉差	232
 shilai	时来	548
-shilai	驶来	10
+shilai	驶来	87
 shilaiceng	十来层	280
 shilaike	史莱克	339
 shilaimu	史莱姆	198
@@ -123073,7 +123073,7 @@ shiqinianbakuai	十七廿八块	406
 shiqipai	石器牌	460
 shiqisheng	十七省	391
 shiqishidai	石器时代	387
-shiqishiji	十七世纪	600
+shiqishiji	十七世纪	145
 shiqisui	十七岁	600
 shiqitian	十七天	280
 shiqiushipanghe	视丘室旁核	640
@@ -123483,8 +123483,8 @@ shitu	师徒	600
 shitu	使徒	597
 shitu	视图	598
 shitu'ermanpenquan	施图尔曼喷泉	660
-shituan	师团	600
-shituan	使团	599
+shituan	师团	599
+shituan	使团	600
 shitulaoma	识途老马	396
 shituo'ertengbeige	施托尔滕贝格	304
 shituwoji	食荼卧棘	401
@@ -124034,7 +124034,7 @@ shiyun	时运	560
 shiyun	世运	200
 shiyunbuji	时运不济	387
 shiyunhengtong	时运亨通	249
-shiyunian	十余年	600
+shiyunian	十余年	200
 shiyusushouti	食欲素受体	640
 shiyuxingfenji	食欲兴奋剂	640
 shiyuyizhiji	食欲抑制剂	640
@@ -124341,7 +124341,7 @@ shouchang	首倡	375
 shouchang	瘦长	311
 shouchang	收场	162
 shouchao	受潮	1000
-shouchao	手抄	600
+shouchao	手抄	279
 shouchaoben	手抄本	492
 shouchaodema	受潮的麻	527
 shouchaodemahua	受潮的麻花	569
@@ -124528,7 +124528,7 @@ shouhushen	守护神	487
 shouhushenyingxiongdejingzheng	守护神英雄的竞争	662
 shouhuxiancheng	守护线程	702
 shouhuyingxiong	守护英雄	538
-shouhuzhe	守护者	600
+shouhuzhe	守护者	145
 shouhuzhejihua	守护者计划	613
 shouhuzheshizi	守护者十字	613
 shouji	手机	1000
@@ -124565,7 +124565,7 @@ shoujie	受戒	400
 shoujie	守节	262
 shoujiguanxitong	收集管系统	640
 shoujihao	手机号	280
-shoujihaoma	手机号码	600
+shoujihaoma	手机号码	200
 shoujihuanying	手机幻影	538
 shoujika	手机卡	436
 shoujike	手机壳	382
@@ -124823,7 +124823,7 @@ shoushicanju	收拾残局	387
 shoushidian	首饰店	200
 shoushihe	首饰盒	200
 shoushilv	收视率	630
-shoushixingli	收拾行李	400
+shoushixingli	收拾行李	216
 shoushiyouxi	手势游戏	740
 shoushizhe	受试者	444
 shoushizhen	手湿疹	470
@@ -126265,8 +126265,8 @@ shuilongjuan	水龙卷	217
 shuilongtou	水龙头	462
 shuilongyin	水龙吟	778
 shuilu	水陆	1000
-shuilu	水路	600
-shuilu	水鹿	200
+shuilu	水路	162
+shuilu	水鹿	161
 shuilu'erxiandan	水陆二仙丹	606
 shuilujiaotong	水陆交通	405
 shuiluliangyong	水陆两用	405
@@ -126378,7 +126378,7 @@ shuipingtianchuang	水平天窗	669
 shuipingtongqixinhao	水平同期信号	801
 shuipingweiyi	水平尾翼	405
 shuipingwudingkuangjiagouzao	水平屋顶框架构造	754
-shuipingxian	水平线	600
+shuipingxian	水平线	231
 shuipingxibao	水平细胞	570
 shuipingyi	水平仪	202
 shuipingzhou	水平轴	167
@@ -127007,7 +127007,7 @@ shunfeng	顺风	914
 shunfeng'er	顺风耳	427
 shunfengche	顺风车	1018
 shunfenger	顺风耳	427
-shunfengshunshui	顺风顺水	600
+shunfengshunshui	顺风顺水	231
 shunfengzhuanduo	顺风转舵	387
 shunfu	顺服	343
 shungao	顺稿	198
@@ -127218,7 +127218,7 @@ shuojiao	说教	449
 shuoku	说哭	198
 shuolai	说来	280
 shuolaihuachang	说来话长	477
-shuolaijiulai	说来就来	400
+shuolaijiulai	说来就来	216
 shuolaishuoqu	说来说去	643
 shuolaoshihua	说老实话	472
 shuole	说了	700
@@ -127543,7 +127543,7 @@ shuxingjiegou	树形结构	709
 shuxingqudong	属性驱动	670
 shuxinji	书信集	421
 shuxinningpian	舒心宁片	540
-shuxinwanglai	书信往来	400
+shuxinwanglai	书信往来	132
 shuxiong	束胸	323
 shuxiongjiaonang	舒胸胶囊	540
 shuxiu	蜀绣	297
@@ -127608,7 +127608,7 @@ shuyin	树阴	442
 shuyin	树荫	439
 shuying	树影	700
 shuying	输赢	554
-shuyinghengxie	疏影横斜	200
+shuyinghengxie	疏影横斜	159
 shuyiqianji	数以千计	485
 shuyiqianwanji	数以千万计	438
 shuyishiwanji	数以十万计	423
@@ -128338,7 +128338,7 @@ simuxiangdui	四目相对	260
 simuxiangqu	四目相觑	260
 simuxiangshi	四目相视	260
 sinan	死难	754
-sinan	司南	400
+sinan	司南	202
 sinang	私囊	441
 sinangongguan	思南公馆	482
 sinanxian	思南县	174
@@ -128461,7 +128461,7 @@ sirenguojia	私人国家	482
 sirenjianshenjiaolian	私人健身教练	700
 sirenjiaolian	私人教练	570
 sirenjingyinglingyu	私人经营领域	700
-sirenkongjian	私人空间	400
+sirenkongjian	私人空间	279
 sirenluomi'ou	死人罗密欧	613
 sirenlvshi	私人律师	200
 sirenmajiang	四人麻将	538
@@ -128473,7 +128473,7 @@ sirenzhanghu	私人账户	280
 sirenzhanyouzhi	私人占有制	397
 sirenzhensuo	私人诊所	570
 siri	四日	700
-sirishi	四日市	400
+sirishi	四日市	145
 sirishishi	四日市市	106
 sirong	丝绒	390
 siruquanyong	思如泉涌	200
@@ -128525,7 +128525,7 @@ sishijiwanliang	四十几万两	371
 sishiliangting	四室两厅	400
 sishiliu	四十六	520
 sishiliuqisui	四十六七岁	400
-sishinian	四十年	600
+sishinian	四十年	260
 sishiqi	四十七	520
 sishiqibasui	四十七八岁	392
 sishisan	四十三	520
@@ -128772,7 +128772,7 @@ sixiangbaofu	思想包袱	405
 sixiangbing	思乡病	379
 sixiangdaode	思想道德	600
 sixiangdaodexiuyang	思想道德修养	680
-sixianggongzuo	思想工作	600
+sixianggongzuo	思想工作	222
 sixiangjia	思想家	526
 sixiangjiaoliu	思想交流	260
 sixiangjibenyuanze	四项基本原则	318
@@ -128832,7 +128832,7 @@ siyaomianzi	死要面子	405
 siyaomianzihuoshouzui	死要面子活受罪	348
 siyasheng	嘶哑声	228
 siye	四叶	1000
-siye	四野	530
+siye	四野	231
 siyecao	四叶草	379
 siyi	肆意	700
 siyi	四亿	472
@@ -129087,7 +129087,7 @@ songpohu	松坡湖	167
 songpuxinhaochang	松浦信号场	740
 songqi	送气	755
 songqian	宋茜	560
-songqian	送钱	559
+songqian	送钱	279
 songqingling	宋庆龄	769
 songqinglingguju	宋庆龄故居	283
 songqinglingjijinhui	宋庆龄基金会	327
@@ -129665,7 +129665,7 @@ suini	随你	198
 suinian	碎念	198
 suining	遂宁	167
 suiningshi	遂宁市	183
-suiningxian	睢宁县	400
+suiningxian	睢宁县	231
 suiningzhuanqu	遂宁专区	482
 suiniqu	随你去	800
 suipao	尿泡	276
@@ -129952,7 +129952,7 @@ sunshang	损伤	660
 sunshangxiang	孙尚香	458
 sunshangxiangguanfenzimoshi	损伤相关分子模式	700
 sunshi	损失	910
-sunshicanzhong	损失惨重	600
+sunshicanzhong	损失惨重	145
 sunshihanshu	损失函数	800
 sunshumei	孙淑媚	620
 sunsimiao	孙思邈	469
@@ -132321,8 +132321,8 @@ taobixingrengezhang'ai	逃避型人格障碍	687
 taobizeren	逃避责任	405
 taoboheshangyouluotengbao	陶伯河上游罗滕堡	613
 taobuchu	逃不出	406
-taobudiao	逃不掉	400
-taobuguo	逃不过	600
+taobudiao	逃不掉	150
+taobuguo	逃不过	223
 taobukai	逃不开	400
 taocan	套餐	697
 taoche	套车	363
@@ -133975,7 +133975,7 @@ tianzhaolizi	天照粒子	680
 tianzhe	舔着	280
 tianzhen	天真	501
 tianzhenlanman	天真烂漫	487
-tianzhenwuxie	天真无邪	600
+tianzhenwuxie	天真无邪	200
 tianzhenxian	天镇县	165
 tianzhi	添置	984
 tianzhi	天职	600
@@ -134015,7 +134015,7 @@ tianzhuxue	天柱穴	470
 tianzhuzangzuzizhixian	天祝藏族自治县	348
 tianzi	天子	978
 tianzi	天资	126
-tianzicongying	天资聪颖	400
+tianzicongying	天资聪颖	200
 tianzidiyihao	天字第一号	300
 tianziyouxi	填字游戏	768
 tianzizi	甜滋滋	280
@@ -134059,7 +134059,7 @@ tiaode	跳的	280
 tiaodeng	挑灯	771
 tiaodeng	条凳	200
 tiaodengbohuo	挑灯拨火	387
-tiaodengyedu	挑灯夜读	400
+tiaodengyedu	挑灯夜读	231
 tiaodengyezhan	挑灯夜战	439
 tiaodian	跳电	198
 tiaodiegong	挑叠拱	600
@@ -134628,7 +134628,7 @@ tieti	铁蹄	417
 tieti	贴题	282
 tietie	呫呫	137
 tietong	铁通	1000
-tietong	铁桶	400
+tietong	铁桶	202
 tietoumayi	铁头蚂蚁	538
 tietouyingxiong	铁头英雄	538
 tietu	贴图	427
@@ -135315,7 +135315,7 @@ tixinzai	提心在	510
 tixinzaikou	提心在口	580
 tixu	体恤	1000
 tixu	题序	160
-tixu	剃须	10
+tixu	剃须	231
 tixuan	体癣	358
 tixudao	剃须刀	426
 tixueyushi	提学御史	260
@@ -136524,7 +136524,7 @@ tounaodazhan	头脑大战	538
 tounaofare	头脑发热	535
 tounaofazhang	头脑发胀	260
 tounaofengbao	头脑风暴	260
-tounaojiandan	头脑简单	400
+tounaojiandan	头脑简单	200
 tounaojiandansizhifada	头脑简单四肢发达	378
 tounaoqingchu	头脑清楚	387
 tounaozhanjian	头脑战舰	538
@@ -136545,7 +136545,7 @@ toupiaoxiang	投票箱	384
 toupiaozhan	投票站	412
 toupiaozhe	投票者	409
 toupicuoshang	头皮挫伤	540
-toupifama	头皮发麻	400
+toupifama	头皮发麻	200
 toupilieshang	头皮裂伤	540
 touping	透平	1000
 toupingji	透平机	425
@@ -136677,7 +136677,7 @@ touyan	投研	936
 touyang	头羊	366
 touyebuhui	头也不回	535
 touyi	头一	216
-touyici	头一次	600
+touyici	头一次	155
 touyihui	头一回	362
 touying	投影	1000
 touying	投映	200
@@ -136693,7 +136693,7 @@ touyingxian	投影线	232
 touyingxinboyi	投影心搏仪	640
 touyingyi	投影仪	445
 touyingzhongxin	投影中心	260
-touyitian	头一天	400
+touyitian	头一天	106
 touyoupo	偷油婆	10
 touyuan	投缘	387
 touyun	头晕	1000
@@ -137367,7 +137367,7 @@ tumeisu	土霉素	470
 tumeisugai	土霉素钙	540
 tumeisupian	土霉素片	540
 tumen	图们	982
-tumen	土门	400
+tumen	土门	279
 tumenjiang	图们江	184
 tumenshi	图们市	179
 tumian	凸面	335
@@ -138520,7 +138520,7 @@ waiweigongshi	外围工事	669
 waiweishijie	外围世界	538
 waiwen	外文	536
 waiwenchubanshe	外文出版社	296
-waiwenming	外文名	400
+waiwenming	外文名	216
 waiwenxi	外文系	440
 waiwu	外务	976
 waiwu	外骛	341
@@ -139974,7 +139974,7 @@ wanzhanggaoloupingdiqi	万丈高楼平地起	455
 wanzhangguangmang	万丈光芒	249
 wanzhangguanjie	腕掌关节	570
 wanzhanghaoqing	万丈豪情	200
-wanzhangshenyuan	万丈深渊	400
+wanzhangshenyuan	万丈深渊	200
 wanzhe	挽着	280
 wanzhe	弯折	193
 wanzhe	玩者	127
@@ -140902,7 +140902,7 @@ weiren	委任	1000
 weiren	为人	542
 weiren	伟人	541
 weirenbufu	为仁不富	387
-weirenchushi	为人处世	600
+weirenchushi	为人处世	231
 weirenminfuwu	为人民服务	289
 weirenshi	为人师	556
 weirenshibiao	为人师表	600
@@ -141368,7 +141368,7 @@ weixingxibao	卫星细胞	570
 weixingxingxing	微型行星	570
 weixingyouxiji	微型游戏机	776
 weixingyouxizhuji	微型游戏主机	811
-weixinhao	微信号	600
+weixinhao	微信号	200
 weixinjiekou	微信接口	694
 weixinli	维新里	391
 weixinlun	唯心论	510
@@ -141869,7 +141869,7 @@ wenjuandiaocha	问卷调查	570
 wenjuandiaozha	问卷调査	750
 wenjudian	文具店	379
 wenjue	温觉	338
-wenjuhe	文具盒	600
+wenjuhe	文具盒	200
 wenjunhui	文俊辉	620
 wenjushang	文具商	379
 wenkaishui	温开水	600
@@ -141928,7 +141928,7 @@ wenmingbing	文明病	167
 wenmingburujianmian	闻名不如见面	417
 wenmingchongtulun	文明冲突论	406
 wenmingdiguo	文明帝国	538
-wenmingguguo	文明古国	600
+wenmingguguo	文明古国	518
 wenminghua	文明化	198
 wenmingkaihuakuizuoyiwenlu	文明开华葵座异闻录	662
 wenmingkaihuakuizuoyiwenluzaiyan	文明开华葵座异闻录再演	662
@@ -141999,7 +141999,7 @@ wenshangqu	闻上去	167
 wenshangxian	汶上县	176
 wenshanhuihai	文山会海	260
 wenshanqu	文山区	167
-wenshanshi	文山市	400
+wenshanshi	文山市	200
 wenshanxian	文山线	167
 wenshanzhou	文山州	210
 wenshanzhuangzumiaozuzizhizhou	文山壮族苗族自治州	384
@@ -142158,8 +142158,8 @@ wenxueboshi	文学博士	218
 wenxuegeminglun	文学革命论	293
 wenxuegongzuozhe	文学工作者	435
 wenxuejia	文学家	526
-wenxuejujiang	文学巨匠	400
-wenxueshe	文学社	600
+wenxuejujiang	文学巨匠	352
+wenxueshe	文学社	513
 wenxueshi	文学史	651
 wenxueshi	文学士	349
 wenxueyuan	文学院	352
@@ -142953,7 +142953,7 @@ wuchuanxian	武川县	106
 wuchuanzhi	无处安置	10
 wuchuanzizhixian	务川自治县	256
 wuchubuzai	无处不在	486
-wuchukecang	无处可藏	200
+wuchukecang	无处可藏	172
 wuchuketao	无处可逃	538
 wuchukexun	无处可寻	260
 wuchun	戊醇	360
@@ -143002,7 +143002,7 @@ wudaojia	舞蹈家	492
 wudaojinhua	舞蹈进化	538
 wudaokou	五道口	715
 wudaoliaofa	舞蹈疗法	570
-wudaoxi	舞蹈系	200
+wudaoxi	舞蹈系	158
 wudaozheng	舞蹈症	772
 wudaozhongxin	舞蹈中心	538
 wudapian	武打片	394
@@ -143011,7 +143011,7 @@ wudasancu	五大三粗	436
 wudawalaweiguojiagongyuan	乌达瓦拉维国家公园	613
 wudawuxiao	无大无小	362
 wudawuzhuang	误打误撞	469
-wudaxueke	五大学科	400
+wudaxueke	五大学科	315
 wudayi	五打一	232
 wudazhou	五大洲	165
 wude	武德	137
@@ -143814,7 +143814,7 @@ wuliushiniandai	五六十年代	392
 wuliushiwanliang	五六十万两	371
 wuliushiwanyuan	五六十万元	392
 wuliusou	五六艘	10
-wuliusui	五六岁	400
+wuliusui	五六岁	150
 wuliweihai	物理危害	680
 wuliwentideguzhangpaichu	物理问题的故障排除	799
 wuliwentiyanjiusuo	物理问题研究所	660
@@ -144156,7 +144156,7 @@ wusangui	吴三桂	544
 wusayundong	五卅运动	340
 wuse	无色	674
 wuse	五色	578
-wuse	物色	59
+wuse	物色	673
 wusebinfen	五色缤纷	423
 wusefuyingzhanfangyuhuazhihaiyang	五色浮影绽放于花之海洋	662
 wusejie	无色界	640
@@ -144306,7 +144306,7 @@ wusi	五四	920
 wusi	无私	534
 wusi'aiguoyundong	五四爱国运动	318
 wusifenlie	无丝分裂	260
-wusijiao	无死角	600
+wusijiao	无死角	231
 wusitading	乌司他丁	540
 wusitejiang	伍斯特酱	218
 wusiwulv	无思无虑	408
@@ -144416,7 +144416,7 @@ wutingfang	伍廷芳	290
 wutingwu	舞厅舞	402
 wutitoudi	五体投地	602
 wutong	无痛	1000
-wutong	梧桐	600
+wutong	梧桐	279
 wutongke	梧桐科	228
 wutongqiao	五通桥	174
 wutongqiaoqu	五通桥区	228
@@ -144475,8 +144475,8 @@ wuweilei	无尾类	470
 wuweiping	五味瓶	400
 wuweirensheng	五味人生	785
 wuweishajisan	五味沙棘散	610
-wuweishi	武威市	400
-wuweishu	五位数	400
+wuweishi	武威市	215
+wuweishu	五位数	231
 wuweixiaoduyin	五味消毒饮	610
 wuweixiong	无尾熊	379
 wuweiyanzhibuyu	勿谓言之不预	318
@@ -145515,7 +145515,7 @@ xiandaikouqiangzhongzhixue	现代口腔种植学	631
 xiandaimeiguodonghua	现代美国动画	791
 xiandaipai	现代派	495
 xiandairen	现代人	528
-xiandaishehui	现代社会	600
+xiandaishehui	现代社会	200
 xiandaishi	现代史	462
 xiandaiwu	现代舞	486
 xiandaiwuli	现代物理	680
@@ -145705,7 +145705,7 @@ xiangcheng	香橙	237
 xiangcheng	项城	235
 xiangchengqu	襄城区	509
 xiangchengqu	相城区	510
-xiangchengshi	项城市	200
+xiangchengshi	项城市	145
 xiangchengxian	襄城县	145
 xiangchenxianweijishu	相衬显微技术	700
 xiangcheyunxiao	响彻云霄	639
@@ -146482,7 +146482,7 @@ xiangyang	向阳	151
 xiangyanghua	向阳花	198
 xiangyangqu	向阳区	165
 xiangyangr	像样儿	640
-xiangyangshi	襄阳市	600
+xiangyangshi	襄阳市	481
 xiangyangzhuanqu	襄阳专区	482
 xiangyao	想要	1000
 xiangyao	降妖	400
@@ -146492,7 +146492,7 @@ xiangyayixueyuan	湘雅医学院	274
 xiangyayouxi	象牙游戏	740
 xiangyazhi	象牙质	500
 xiangye	香叶	424
-xiangye	乡野	379
+xiangye	乡野	279
 xiangye	香液	1
 xiangyechun	香叶醇	416
 xiangyefeng	乡野风	600
@@ -148062,7 +148062,7 @@ xiaokuohao	小括号	379
 xiaolan	小兰	600
 xiaolanzi	小篮子	200
 xiaolao	效劳	422
-xiaolaoban	小老板	600
+xiaolaoban	小老板	200
 xiaolaodi	小老弟	200
 xiaolaopo	小老婆	282
 xiaolaoshu	小老鼠	198
@@ -148142,7 +148142,7 @@ xiaomao	小猫	356
 xiaomao	笑貌	295
 xiaomaobing	小毛病	520
 xiaomaochong	小毛虫	232
-xiaomaomi	小猫咪	600
+xiaomaomi	小猫咪	150
 xiaomaomidacheng	小猫咪大城	721
 xiaomaomidachengshi	小猫咪大城市	648
 xiaomaotou	小毛头	379
@@ -148426,7 +148426,7 @@ xiaosan	小三	995
 xiaosandu	小三度	232
 xiaosang	小嗓	313
 xiaosanhexian	小三和弦	249
-xiaosanmen	小三门	400
+xiaosanmen	小三门	191
 xiaosanquantuishi	小三劝退师	289
 xiaosanyang	小三阳	360
 xiaosanyuan	小三元	730
@@ -148717,7 +148717,7 @@ xiaoxingchuanqi	宵星传奇	538
 xiaoxingchuanshuo	宵星传说	538
 xiaoxingguichu	小型柜橱	260
 xiaoxinghewuqi	小型核武器	289
-xiaoxinghua	小型化	600
+xiaoxinghua	小型化	231
 xiaoxinghuoche	小型货车	405
 xiaoxingqiche	小型汽车	405
 xiaoxingqiye	小型企业	405
@@ -148862,7 +148862,7 @@ xiaoyuan	校园	769
 xiaoyuan	小袁	280
 xiaoyuan	小院	600
 xiaoyuan	消元	200
-xiaoyuanbaoli	校园暴力	600
+xiaoyuanbaoli	校园暴力	200
 xiaoyuanderizi	校园的日子	613
 xiaoyuanhuisan	小渊惠三	249
 xiaoyuanji	小圆肌	470
@@ -148920,7 +148920,7 @@ xiaozhilingzhusheye	消痔灵注射液	644
 xiaozhiqiguan	小支气管	570
 xiaozhiruangao	消痔软膏	536
 xiaozhiyili	晓之以理	535
-xiaozhiyuan	小职员	400
+xiaozhiyuan	小职员	232
 xiaozhong	效忠	138
 xiaozhong	消肿	100
 xiaozhong	小众	99
@@ -149459,7 +149459,7 @@ xican	西餐	637
 xicanting	西餐厅	600
 xice	西侧	456
 xicha	细查	10
-xicha	细察	1
+xicha	细察	7
 xichang	西昌	649
 xichang	细长	450
 xichangshi	西昌市	182
@@ -149809,7 +149809,7 @@ xiepo	斜坡	970
 xiepohanshu	斜坡函数	651
 xiepoxiangban	斜坡镶板	665
 xieqi	泄气	929
-xieqi	邪气	1
+xieqi	邪气	279
 xieqianfang	斜前方	200
 xieqieju	斜切锯	167
 xieqiongnuan	谢琼煖	160
@@ -149858,7 +149858,7 @@ xieshou	携手	1000
 xieshou	写手	182
 xieshoubingjian	携手并肩	427
 xieshouge	写首歌	800
-xieshougongjin	携手共进	600
+xieshougongjin	携手共进	200
 xieshoushi	写首诗	800
 xieshoutongxing	携手同行	260
 xieshu	解数	560
@@ -150099,7 +150099,7 @@ xifeng	细缝	200
 xifeng	西峰	400
 xifeng	隙缝	199
 xifengqu	西峰区	165
-xifengxian	西丰县	200
+xifengxian	西丰县	145
 xifu	媳妇	901
 xifu	吸附	805
 xifu	西服	764
@@ -150180,7 +150180,7 @@ xihao	喜好	449
 xihaole	洗好了	800
 xihaopouli	析毫剖厘	401
 xihe	西河	584
-xihe	西和	559
+xihe	西和	279
 xiheiqian	洗黑钱	232
 xihejun	西河郡	469
 xiheluo	希诃罗	600
@@ -152417,7 +152417,7 @@ xinrusihui	心如死灰	628
 xinruzhishui	心如止水	442
 xinsai	心塞	198
 xinshan	心善	400
-xinshan	新山	1
+xinshan	新山	266
 xinshang	欣赏	822
 xinshang	心上	600
 xinshang	心伤	400
@@ -152577,9 +152577,9 @@ xinsiwangyouxi	新死亡游戏	776
 xinsixiang	新思想	232
 xinsu	新宿	432
 xinsu	信宿	228
-xinsuan	心酸	85
-xinsuan	心算	40
-xinsuan	辛酸	10
+xinsuan	心酸	600
+xinsuan	心算	513
+xinsuan	辛酸	599
 xinsuanfa	新算法	800
 xinsui	心碎	418
 xinsuizhenghouqun	心碎症候群	640
@@ -152773,7 +152773,7 @@ xinxingyinqiujun	新型隐球菌	610
 xinxingyinqiujunxingnaomoyan	新型隐球菌性脑膜炎	663
 xinxinkuku	辛辛苦苦	506
 xinxinliaofa	信心疗法	570
-xinxinmanman	信心满满	600
+xinxinmanman	信心满满	216
 xinxinna	辛辛那	556
 xinxinnati	辛辛那提	514
 xinxinnatidaxue	辛辛那提大学	309
@@ -152869,7 +152869,7 @@ xinyidai	新一代	362
 xinyiheng	心一横	200
 xinyihua	辛夷花	470
 xinyilama	新艺拉玛	260
-xinyilun	新一轮	600
+xinyilun	新一轮	279
 xinyin	心音	411
 xinying	新颖	979
 xinying	心硬	114
@@ -153788,7 +153788,7 @@ xiujiao	修脚	497
 xiujiaoshi	修脚师	379
 xiujiawan	溴甲烷	360
 xiujiawanzhongdu	溴甲烷中毒	607
-xiujibanban	锈迹斑斑	400
+xiujibanban	锈迹斑斑	216
 xiujiejie	嗅结节	500
 xiujiejie	嗅节结	500
 xiujiekai	修杰楷	620
@@ -154190,7 +154190,7 @@ xiyichengxing	习以成性	249
 xiyidian	洗衣店	404
 xiyifang	洗衣房	412
 xiyifen	洗衣粉	487
-xiyifu	洗衣服	600
+xiyifu	洗衣服	260
 xiyiji	洗衣机	517
 xiyin	吸引	1000
 xiyin	玺印	400
@@ -154299,8 +154299,8 @@ xizhuren	系主任	702
 xizhuyankai	喜逐颜开	618
 xizi	戏子	759
 xizi	习字	639
-xizi	席子	93
-xizi	西子	65
+xizi	席子	122
+xizi	西子	123
 xizidelian	戏子的脸	527
 xizideliandan	戏子的脸蛋	569
 xizipengxin	西子捧心	249
@@ -154356,7 +154356,7 @@ xuanchuance	宣传册	205
 xuanchuang	旋床	313
 xuanchuangongshi	宣传攻势	405
 xuanchuanhua	宣传画	247
-xuanchuanlan	宣传栏	600
+xuanchuanlan	宣传栏	404
 xuanchui	悬垂	407
 xuanchuishichuanghuage	悬垂式窗花格	760
 xuanchuixianjiao	悬垂线脚	669
@@ -155109,7 +155109,7 @@ xuerengui	薛仁贵	221
 xuerenxiongdi	雪人兄弟	556
 xuerewangxing	血热妄行	540
 xuerezheng	血热证	470
-xueronghua	雪绒花	400
+xueronghua	雪绒花	175
 xuerongliang	血容量	470
 xuerongliangbuzu	血容量不足	640
 xuerongliangjianshao	血容量减少	640
@@ -155582,7 +155582,7 @@ xumi	须弥	194
 xumian	续面	1000
 xumian	絮棉	1
 xuming	虚名	800
-xuming	续命	600
+xuming	续命	279
 xumingtang	续命汤	360
 xumingyilei'an	续名医类案	606
 xumishan	须弥山	189
@@ -156598,7 +156598,7 @@ yananshi	延安市	191
 yananzhuanqu	延安专区	482
 yanazigong	雅纳兹宫	600
 yanba	盐巴	1000
-yanba	言罢	10
+yanba	言罢	12
 yanbaba	眼巴巴	506
 yanbabade	眼巴巴的	597
 yanbai	眼白	386
@@ -156777,7 +156777,7 @@ yanfabumen	研发部门	775
 yanfan	厌烦	450
 yanfang	验房	689
 yanfang	严防	509
-yanfang	验方	72
+yanfang	验方	231
 yanfangshui	眼房水	232
 yanfangsishou	严防死守	400
 yanfanshe	咽反射	500
@@ -156912,7 +156912,7 @@ yangerlangshuo	杨二郎说	527
 yangfan	扬帆	264
 yangfang	洋房	403
 yangfanglei	样房雷	600
-yangfanqihang	扬帆起航	600
+yangfanqihang	扬帆起航	200
 yangfanyuanhang	扬帆远航	249
 yangfanzhaohun	扬幡招魂	249
 yangfei	杨妃	130
@@ -157432,7 +157432,7 @@ yangzhan	羊栈	137
 yangzhang	仰仗	974
 yangzhao	扬召	198
 yangzhe	养着	700
-yangzhe	仰着	10
+yangzhe	仰着	600
 yangzhen	痒疹	333
 yangzhengxiaojijiaonang	养正消积胶囊	648
 yangzhenni	杨珍妮	620
@@ -158302,7 +158302,7 @@ yanwudan	烟雾弹	375
 yanwufei	延误费	232
 yanwuji	烟雾剂	230
 yanwujiwu	厌屋及乌	535
-yanwuliaorao	烟雾缭绕	400
+yanwuliaorao	烟雾缭绕	200
 yanwuzheng	烟雾症	230
 yanwuzhi	烟雾质	500
 yanxi	演习	1000
@@ -158383,7 +158383,7 @@ yanyang	岩羊	400
 yanyang'anyanghua	厌氧氨氧化	640
 yanyang'anyanghuajun	厌氧氨氧化菌	700
 yanyangfa	掩样法	232
-yanyanggaozhao	艳阳高照	400
+yanyanggaozhao	艳阳高照	200
 yanyanghuxi	厌氧呼吸	570
 yanyangjun	厌氧菌	470
 yanyangtian	艳阳天	409
@@ -158547,7 +158547,7 @@ yanzizuo	燕子做	540
 yanzizuowo	燕子做窝	597
 yanzou	演奏	496
 yanzouhui	演奏会	400
-yanzoujia	演奏家	600
+yanzoujia	演奏家	222
 yanzouzhe	演奏者	482
 yanzu	餍足	200
 yanzui	掩嘴	10
@@ -158787,7 +158787,7 @@ yaolai	要来	1000
 yaolan	摇篮	497
 yaolanqu	摇篮曲	414
 yaoleyao	摇了摇	280
-yaoleyaotou	摇了摇头	600
+yaoleyaotou	摇了摇头	232
 yaoleyikou	咬了一口	280
 yaoli	药理	440
 yaolian	要怜	1000
@@ -159125,7 +159125,7 @@ yaoyao	要要	1000
 yaoyao	遥遥	560
 yaoyaobaibai	摇摇摆摆	544
 yaoyaoche	摇摇车	232
-yaoyaohuanghuang	摇摇晃晃	600
+yaoyaohuanghuang	摇摇晃晃	200
 yaoyaokan	要要看	1000
 yaoyaolingxian	遥遥领先	728
 yaoyaomeng	妖妖梦	453
@@ -159181,8 +159181,8 @@ yaozhan	要站	1000
 yaozhan	腰斩	416
 yaozhang	要账	323
 yaozhe	夭折	913
-yaozhe	咬着	600
-yaozhe	摇着	599
+yaozhe	咬着	24
+yaozhe	摇着	23
 yaozhe'erduo	咬着耳朵	260
 yaozheerduo	咬着耳朵	260
 yaozhen	药疹	430
@@ -159470,7 +159470,7 @@ yazhen	压阵	376
 yazheng	雅郑	728
 yazheng	雅正	270
 yazhi	雅致	942
-yazhi	压制	63
+yazhi	压制	600
 yazhicao	鸭跖草	470
 yazhigangcai	轧制钢材	669
 yazhizhoushi	鸦之咒誓	534
@@ -159497,7 +159497,7 @@ yazhoumo	牙周膜	470
 yazhoumodilinying	亚洲漠地林莺	318
 yazhounongzhong	牙周脓肿	570
 yazhouqu	崖州区	174
-yazhouti	压轴题	600
+yazhouti	压轴题	200
 yazhouweisuo	牙周萎缩	540
 yazhouwuli'aolinpike	亚洲物理奥林匹克	754
 yazhouwuli'aolinpiya	亚洲物理奥林匹亚	754
@@ -159593,7 +159593,7 @@ yedaxue	夜大学	408
 yedi	曳地	200
 yedeiyou	也得有	800
 yedeng	也等	700
-yedeng	夜灯	400
+yedeng	夜灯	279
 yedi	野地	551
 yedi	液滴	440
 yedian	也点	700
@@ -159650,7 +159650,7 @@ yehehuajianzhengren	耶和华见证人	318
 yehou	野猴	10
 yehu	夜壶	996
 yehua	液化	470
-yehua	野花	55
+yehua	野花	231
 yehuan	也换	700
 yehuang	椰皇	198
 yehuangsu	叶黄素	464
@@ -159958,7 +159958,7 @@ yesushengtianxiaotang	耶稣升天小堂	579
 yesushengxinshengdian	耶稣圣心圣殿	660
 yesushounanjie	耶稣受难节	289
 yetai	液态	470
-yetai	业态	1
+yetai	业态	244
 yetaihuojian	液态活检	570
 yetainai	液态奶	510
 yetaishui	液态水	510
@@ -162222,8 +162222,8 @@ yilunfencuo	议论纷错	387
 yilunfenfen	议论纷纷	494
 yilunfengsheng	议论风生	674
 yilunfenyun	议论纷纭	621
-yiluo	一摞	599
-yiluo	遗落	600
+yiluo	一摞	600
+yiluo	遗落	598
 yiluo'an	伊罗安	460
 yiluo'erjutou	一落二榉头	731
 yiluoan	伊罗安	460
@@ -162451,7 +162451,7 @@ yinbi	隐蔽	969
 yinbi	银币	600
 yinbi	荫蔽	400
 yinbian	银边	280
-yinbian	音变	279
+yinbian	音变	231
 yinbianliang	因变量	419
 yinbianshu	因变数	379
 yinbiao	音标	371
@@ -162744,7 +162744,7 @@ yingbuyinggai	应不应该	400
 yingcai	英才	600
 yingcai	硬菜	400
 yingcai'er	应采儿	780
-yingcaiban	英才班	400
+yingcaiban	英才班	200
 yingcaier	应采儿	780
 yingchao	英超	591
 yingchaoliansaizuijiasheshou	英超联赛最佳射手	772
@@ -162786,7 +162786,7 @@ yingdi	应敌	341
 yingdian	应点	137
 yingdiao	鹰雕	198
 yingdie	影碟	904
-yingdie	硬碟	600
+yingdie	硬碟	279
 yingdieji	影碟机	447
 yingdigejiudian	英迪格酒店	289
 yingdiguo	英帝国	391
@@ -163453,7 +163453,7 @@ yingyaochuxi	应邀出席	280
 yingye	营业	815
 yingye	影业	304
 yingye'e	营业额	511
-yingyebu	营业部	600
+yingyebu	营业部	260
 yingyee	营业额	511
 yingyelin	硬叶林	470
 yingyeshijian	营业时间	405
@@ -163463,8 +163463,8 @@ yingyeyuan	营业员	508
 yingyezhizhao	营业执照	854
 yingyi	颖异	348
 yingyin	影印	1000
-yingyin	英音	400
-yingyin	影音	600
+yingyin	英音	278
+yingyin	影音	279
 yingyinben	影印本	453
 yingying	盈盈	280
 yingying	硬硬	80
@@ -163979,8 +163979,8 @@ yinqiaosan	银翘散	360
 yinqidongwuxue	隐栖动物学	289
 yinqie	殷切	432
 yinqiechushu	龈切除术	570
-yinqin	姻亲	599
-yinqin	殷勤	600
+yinqin	姻亲	600
+yinqin	殷勤	296
 yinqing	引擎	827
 yinqing	隐情	168
 yinqingbubao	隐情不报	260
@@ -164074,8 +164074,8 @@ yinshizhiyi	因时制宜	431
 yinshou	印绶	260
 yinshouzhuo	银手镯	375
 yinshu	引述	943
-yinshu	印数	400
-yinshu	因数	600
+yinshu	印数	278
+yinshu	因数	279
 yinshua	印刷	551
 yinshuaban	印刷版	554
 yinshuachang	印刷厂	455
@@ -164255,7 +164255,7 @@ yinxingmeidu	隐性梅毒	540
 yinxingneizhi	银杏内酯	570
 yinxingruanjiaonang	银杏软胶囊	605
 yinxingshouhuzhe	隐形守护者	613
-yinxingshu	银杏树	600
+yinxingshu	银杏树	200
 yinxingsuan	银杏酸	470
 yinxingtongzhi	银杏酮酯	540
 yinxingtongzhidiwan	银杏酮酯滴丸	649
@@ -164352,7 +164352,7 @@ yinyiwei'ao	引以为傲	387
 yinyiweiao	引以为傲	387
 yinyiweichi	引以为耻	623
 yinyiweihan	引以为憾	387
-yinyiweihao	引以为豪	600
+yinyiweihao	引以为豪	574
 yinyiweijian	引以为鉴	402
 yinyiweijie	引以为戒	455
 yinyiweirong	引以为荣	439
@@ -164502,7 +164502,7 @@ yipidankang	依匹单抗	589
 yipidankang	伊匹单抗	587
 yipie	一瞥	445
 yipieyina	一撇一捺	400
-yipigu	一屁股	600
+yipigu	一屁股	10
 yipimudankang	依匹木单抗	640
 yipin	一品	956
 yiping	一瓶	420
@@ -164808,7 +164808,7 @@ yiriqianli	一日千里	451
 yirisancan	一日三餐	473
 yirisanqiu	一日三秋	362
 yirisansheng	一日三省	521
-yiriyou	一日游	600
+yiriyou	一日游	360
 yirizhijizaiyuchen	一日之计在于晨	536
 yirizhiya	一日之雅	387
 yirong	仪容	544
@@ -165262,7 +165262,7 @@ yitiao	一跳	419
 yitiaodaozoudaohei	一条道走到黑	318
 yitiaolong	一条龙	460
 yitiaolongfuwu	一条龙服务	289
-yitiaolu	一条路	600
+yitiaolu	一条路	232
 yitiaoluzoudaohei	一条路走到黑	318
 yitiaoshengshangdemazha	一条绳上的蚂蚱	348
 yitiaotuiwen	一条推文	420
@@ -166105,9 +166105,9 @@ yizhabuzha	一眨不眨	10
 yizhaiyangzhai	以债养债	260
 yizhan	一站	700
 yizhan	一战	416
-yizhan	一盏	13
-yizhan	翼展	11
-yizhan	驿站	12
+yizhan	一盏	83
+yizhan	翼展	81
+yizhan	驿站	82
 yizhang	一张	1000
 yizhang	一章	1000
 yizhang	已涨	286
@@ -166141,7 +166141,7 @@ yizhen	一震	280
 yizhen	一帧	10
 yizhen	义诊	600
 yizhen	疑阵	1
-yizhenfeng	一阵风	600
+yizhenfeng	一阵风	200
 yizheng	一怔	280
 yizheng	癔症	109
 yizheng	议政	600
@@ -166171,7 +166171,7 @@ yizhenjianxue	一针见血	655
 yizhenyihuan	亦真亦幻	200
 yizhenyixian	一针一线	646
 yizhenyizhen	一阵一阵	535
-yizhenzhen	一阵阵	600
+yizhenzhen	一阵阵	150
 yizhenzi	一阵子	519
 yizhi	一直	1027
 yizhi	移植	652
@@ -167172,7 +167172,7 @@ youhuo	有货	700
 youhuo	诱惑	604
 youhuo	有活	408
 youhuoli	有活力	848
-youhuoli	诱惑力	10
+youhuoli	诱惑力	121
 youhuozhengduo	诱惑争夺	538
 youji	有机	904
 youji	游击	500
@@ -167233,7 +167233,7 @@ youjijie	有机界	676
 youjijing	有机肼	500
 youjijinhuahewu	有机金化合物	700
 youjikecheng	有机可乘	472
-youjikexun	有迹可循	600
+youjikexun	有迹可循	200
 youjilin	有机磷	458
 youjilinduji	有机磷毒剂	289
 youjilinhuaxue	有机磷化学	640
@@ -169401,7 +169401,7 @@ yuedui	乐队	453
 yuedukuang	阅读框	500
 yuedukuangjia	阅读框架	570
 yuedukunnan	阅读困难	570
-yueduliang	阅读量	600
+yueduliang	阅读量	279
 yuedulijie	阅读理解	260
 yueduo	越多	1018
 yueduoyuehao	越多越好	535
@@ -169424,7 +169424,7 @@ yuefenpai	月份牌	404
 yuefu	越富	280
 yuefu	岳父	129
 yuefu	乐府	600
-yuefumu	岳父母	400
+yuefumu	岳父母	145
 yuefushiji	乐府诗集	218
 yuegan	乐感	372
 yuegang'aodawanqu	粤港澳大湾区	318
@@ -169696,7 +169696,7 @@ yuetour	月头儿	379
 yuetuan	乐团	432
 yuewanggoujian	越王勾践	218
 yuewei	越位	1000
-yuewei	约为	10
+yuewei	约为	600
 yueweicaotangbiji	阅微草堂笔记	318
 yuewen	跃问	645
 yuewen	越文	137
@@ -170061,7 +170061,7 @@ yuling	育龄	383
 yulingqi	育龄期	232
 yulinling	雨霖铃	784
 yulinrishai	雨淋日晒	616
-yulinshi	玉林市	600
+yulinshi	玉林市	145
 yulinxuan	鱼鳞癣	500
 yulinzhilizhou	郁林直隶州	526
 yulinzhuanqu	玉林专区	506
@@ -170874,8 +170874,8 @@ yuwanpingfanggongli	余万平方公里	447
 yuwanpingfangmi	余万平方米	416
 yuwansuqu	豫皖苏区	482
 yuwei	鱼尾	600
-yuwei	誉为	25
-yuwei	余味	9
+yuwei	誉为	599
+yuwei	余味	598
 yuweiban	鱼尾板	340
 yuweidaiwu	羽尾袋鼯	258
 yuweishi	鱼尾狮	458
@@ -170928,7 +170928,7 @@ yuxingcao	鱼腥草	428
 yuxingcaodiyanye	鱼腥草滴眼液	644
 yuxingcaosu	鱼腥草素	540
 yuxingcaozhusheye	鱼腥草注射液	665
-yuxingwei	鱼腥味	400
+yuxingwei	鱼腥味	145
 yuxinheren	于心何忍	634
 yuxishi	玉溪市	179
 yuxu	臾须	848
@@ -171778,7 +171778,7 @@ zantanbuyi	赞叹不已	466
 zanting	暂停	484
 zantinghuxi	暂停呼吸	570
 zantingjian	暂停键	230
-zantingyingye	暂停营业	400
+zantingyingye	暂停营业	145
 zantong	赞同	834
 zanwu	暂勿	280
 zanwu	暂无	280
@@ -172257,7 +172257,7 @@ zengqiangbiaoxianyaowu	增强表现药物	700
 zengqianglilun	增强理论	570
 zengqiangtinengyaowu	增强体能药物	700
 zengqiangxianshi	增强现实	260
-zengqiangxuexi	增强学习	600
+zengqiangxuexi	增强学习	191
 zengqiangzi	增强子	500
 zengqinghong	曾庆红	620
 zengrongji	增溶剂	470
@@ -172583,7 +172583,7 @@ zhanbo	展播	640
 zhanbu	占卜	960
 zhanbu	展布	169
 zhanbushang	沾不上	200
-zhanbuzhu	站不住	400
+zhanbuzhu	站不住	231
 zhanbuzhujiao	站不住脚	476
 zhancaochugen	斩草除根	478
 zhanchang	战场	560
@@ -172602,8 +172602,8 @@ zhanchen	展陈	438
 zhancheng	占城	198
 zhancheshijie	战车世界	538
 zhanchi	展翅	439
-zhanchi'aoxiang	展翅翱翔	400
-zhanchiaoxiang	展翅翱翔	400
+zhanchi'aoxiang	展翅翱翔	390
+zhanchiaoxiang	展翅翱翔	390
 zhanchigaofei	展翅高飞	249
 zhanchiyufei	展翅欲飞	200
 zhanchu	展出	717
@@ -172616,8 +172616,8 @@ zhancunchuqi	栈存储器	260
 zhancuodui	站错队	200
 zhandan	栈单	305
 zhandanyuan	栈单元	594
-zhandao	栈道	600
-zhandao	站到	599
+zhandao	栈道	599
+zhandao	站到	600
 zhandaoxilie	战岛系列	538
 zhandezhu	站得住	706
 zhandi	占地	1000
@@ -172858,7 +172858,7 @@ zhangjunxiong	张俊雄	620
 zhangjuzheng	张居正	551
 zhangkai	张开	454
 zhangkong	掌控	403
-zhangkongli	掌控力	400
+zhangkongli	掌控力	145
 zhangkou	张口	371
 zhangkoubikou	张口闭口	535
 zhangkouhuxi	张口呼吸	570
@@ -173213,7 +173213,7 @@ zhanjunsu	粘菌素	470
 zhanjunzi	站军姿	232
 zhankai	展开	1000
 zhankai	绽开	600
-zhankaishi	展开式	400
+zhankaishi	展开式	200
 zhankaitu	展开图	232
 zhankeyexue	战刻夜血	538
 zhankou	粘扣	198
@@ -174500,7 +174500,7 @@ zhengdian	正殿	252
 zhengdian	正电	172
 zhengdian	整点	600
 zhengdian	正点	400
-zhengdianhe	正电荷	600
+zhengdianhe	正电荷	232
 zhengdianzi	正电子	665
 zhengdianziduancengsaomiao	正电子断层扫描	687
 zhengdianziduancengsaomiaoyi	正电子断层扫描仪	700
@@ -174522,7 +174522,7 @@ zhengdong	整栋	1000
 zhengdong	挣动	10
 zhengdou	争斗	462
 zhengduan	整段	280
-zhengduan	争端	78
+zhengduan	争端	121
 zhengduanceng	正断层	379
 zhengdui	正对	280
 zhengdui	整队	279
@@ -174781,7 +174781,7 @@ zhengmu	征募	401
 zhengnanrong	郑南榕	620
 zhengnengliang	正能量	232
 zhengnian	整年	600
-zhengnian	正念	1
+zhengnian	正念	400
 zhengnianjianya	正念减压	570
 zhengnianjianyakecheng	正念减压课程	700
 zhengnianjianyaliaofa	正念减压疗法	700
@@ -175193,7 +175193,7 @@ zhengzhongqishi	郑重其事	487
 zhengzhongshenjing	正中神经	540
 zhengzhongshenjingsunshang	正中神经损伤	658
 zhengzhongxiahuai	正中下怀	439
-zhengzhongyang	正中央	600
+zhengzhongyang	正中央	191
 zhengzhongyaohai	正中要害	362
 zhengzhou	郑州	493
 zhengzhoudaxue	郑州大学	270
@@ -177298,7 +177298,7 @@ zhitubianzuoyong	致突变作用	610
 zhituji	止吐剂	500
 zhituxing	致突性	500
 zhituyao	止吐药	500
-zhituyuan	制图员	200
+zhituyuan	制图员	150
 zhiwai	之外	280
 zhiwaifaquan	治外法权	460
 zhiwan	只玩	700
@@ -177418,7 +177418,7 @@ zhixiejiang	制鞋匠	230
 zhixiekeli	止泻颗粒	536
 zhixieyao	止泻药	500
 zhixifu	侄媳妇	417
-zhixigan	窒息感	400
+zhixigan	窒息感	231
 zhixijunfa	直系军阀	260
 zhixin	致信	743
 zhixin	之心	280
@@ -177859,7 +177859,7 @@ zhongcai	种菜	999
 zhongcaipiao	中彩票	400
 zhongcan	中餐	639
 zhongcanguan	中餐馆	431
-zhongcanting	中餐厅	600
+zhongcanting	中餐厅	231
 zhongcao	种草	377
 zhongcaoyao	中草药	360
 zhongceng	中层	456
@@ -177930,7 +177930,7 @@ zhongdian	重点	879
 zhongdian	终点	740
 zhongdian	钟点	202
 zhongdian	中点	600
-zhongdianban	重点班	600
+zhongdianban	重点班	348
 zhongdiandiande	重甸甸地	597
 zhongdiandizhi	终点地址	218
 zhongdianfang	钟点房	198
@@ -178743,7 +178743,7 @@ zhongjianguangming	重见光明	538
 zhongjiangxian	中江县	165
 zhongjianjian	中间件	490
 zhongjianlengqueqi	中间冷却器	802
-zhongjianliliang	中坚力量	600
+zhongjianliliang	中坚力量	232
 zhongjianluoma	中箭落马	405
 zhongjianluxian	中间路线	260
 zhongjianming	中间名	232
@@ -179248,7 +179248,7 @@ zhongweizi	中微子	496
 zhongwen	中文	493
 zhongwenbiaozhunjiaohuanma	中文标准交换码	348
 zhongwenjianpanshurufa	中文键盘输入法	724
-zhongwenming	中文名	600
+zhongwenming	中文名	231
 zhongwenqingwu	重文轻武	405
 zhongwenshurufa	中文输入法	740
 zhongwenshurufalianxi	中文输入法练习	632
@@ -180190,7 +180190,7 @@ zhuangjikeng	撞击坑	230
 zhuangjimoniqi	装机模拟器	613
 zhuangjin	装进	600
 zhuangjishang	撞击伤	470
-zhuangjisheng	撞击声	400
+zhuangjisheng	撞击声	200
 zhuangjishidayinji	撞击式打印机	318
 zhuangjishiyinbiaoji	撞击式印表机	318
 zhuangju	壮举	439
@@ -181313,7 +181313,7 @@ zhulongcao	猪笼草	416
 zhulou	主楼	414
 zhulu	诛戮	923
 zhulu	著录	141
-zhulu	逐鹿	140
+zhulu	逐鹿	12
 zhuluo	猪猡	280
 zhuluo	侏罗	200
 zhuluoji	侏罗纪	607
@@ -181363,7 +181363,7 @@ zhunbao	准保	381
 zhunbei	准备	905
 zhunbeichangjing	准备场景	742
 zhunbeigongzuo	准备工作	535
-zhunbeihao	准备好	600
+zhunbeihao	准备好	10
 zhunbeihaole	准备好了	260
 zhunbeijin	准备金	521
 zhunbeijiuxu	准备就绪	280
@@ -182022,7 +182022,7 @@ zhuyuan	祝愿	597
 zhuyuan	竹园	586
 zhuyuanbinghuan	住院病患	570
 zhuyuanbu	住院部	216
-zhuyuanfei	住院费	400
+zhuyuanfei	住院费	222
 zhuyuanhuli	住院护理	570
 zhuyuanshijian	住院时间	570
 zhuyuanyishi	住院医师	249
@@ -182565,7 +182565,7 @@ zilaijuan	自来卷	232
 zilaishu	自来熟	232
 zilaishui	自来水	795
 zilaishuibi	自来水笔	600
-zilaishuichang	自来水厂	600
+zilaishuichang	自来水厂	599
 zilaishuiguan	自来水管	423
 zilang	赀郎	198
 zile	紫了	700
@@ -183306,7 +183306,7 @@ zizhaomeiqu	自找没趣	692
 zizheng	资政	1000
 zizheng	自证	280
 zizhengqiangyuan	字正腔圆	447
-zizhengqingbai	自证清白	400
+zizhengqingbai	自证清白	200
 zizhenjuzhuo	字斟句酌	476
 zizhenziyin	自斟自饮	535
 zizhenzizhuo	自斟自酌	535
@@ -183813,7 +183813,7 @@ zouguang	走光	319
 zougui	走鬼	438
 zouguo	走过	700
 zouguochang	走过场	447
-zouguolai	走过来	600
+zouguolai	走过来	279
 zouguoqu	走过去	600
 zouguoying	邹国英	470
 zouhaoyun	走好运	340
@@ -183915,11 +183915,11 @@ zouweishang	走为上	232
 zouweishangce	走为上策	625
 zouweishangji	走为上计	437
 zouwo	揍我	280
-zouxialai	走下来	600
-zouxian	走线	600
+zouxialai	走下来	469
+zouxian	走线	469
 zouxian	走险	1
 zouxiang	走向	1000
-zouxiang	奏响	600
+zouxiang	奏响	469
 zouxiangduanceng	走向断层	260
 zouxianghuadongduanceng	走向滑动断层	318
 zouxiangsuixiang	走乡随乡	226
@@ -184691,7 +184691,7 @@ zuodong	作东	419
 zuodong	做东	363
 zuodongyoulengqueqi	作动油冷却器	838
 zuodui	作对	1000
-zuodui	做对	600
+zuodui	做对	162
 zuoduiqi	左对齐	167
 zuodun	坐墩	335
 zuoduo	左舵	137
@@ -184937,8 +184937,8 @@ zuosi	作死	330
 zuosiyouxiang	左思右想	479
 zuosui	作祟	431
 zuosuoguxiadongmai	左锁骨下动脉	700
-zuotai	坐台	199
-zuotai	作态	200
+zuotai	坐台	200
+zuotai	作态	196
 zuotaixiaojie	坐台小姐	260
 zuotan	座谈	539
 zuotan	坐探	366
@@ -184960,7 +184960,7 @@ zuotoujing	座头鲸	230
 zuotoushi	座头市	379
 zuotui	左腿	600
 zuowan	做完	1018
-zuowan	昨晚	700
+zuowan	昨晚	1000
 zuowanle	做完了	1036
 zuowanmei	做完没	280
 zuowanyouguai	左弯右拐	218
@@ -184988,7 +184988,7 @@ zuoxi	座席	236
 zuoxia	坐下	1009
 zuoxia	左下	1000
 zuoxiajiao	左下角	1018
-zuoxialai	坐下来	600
+zuoxialai	坐下来	150
 zuoxian	左舷	375
 zuoxiang	作响	280
 zuoxiang	坐像	195
@@ -185450,7 +185450,7 @@ wohua	我画	600
 wohua	我花	400
 wojiang	我讲	600
 wojie	我借	400
-wokao	我考	133
+wokao	我考	1
 woqiao	我敲	200
 woqiao	我瞧	1
 woshao	我烧	200
@@ -185497,8 +185497,8 @@ beikao	被铐	280
 benzhe	奔着	280
 bianyiyunxing	编译运行	800
 biaotiziti	标题字体	728
-biele	憋了	20
-biele	瘪了	20
+biele	憋了	279
+biele	瘪了	278
 biezhe	憋着	600
 biezhe	瘪着	20
 biezhu	憋住	400
@@ -185875,15 +185875,15 @@ zaiqu	再去	600
 zailai	在来	479
 zaipao	在跑	600
 zaipao	再跑	400
-zaihui	在回	602
-zaihui	再回	601
+zaihui	在回	601
+zaihui	再回	279
 zaichang	在唱	599
 zaichang	在厂	400
 zaice	在测	299
 zaice	再测	200
 zaishi	在试	1
-zaixuan	在选	600
-zaixuan	再选	599
+zaixuan	在选	596
+zaixuan	再选	600
 zaigai	在改	600
 zaimang	在忙	600
 zaixiu	在修	600
@@ -230433,7 +230433,7 @@ biandifeng	遍地风	556
 biandifengbo	遍地风波	597
 bianjingzhidi	边境之地	538
 bianyitiaoshi	编译调试	694
-bianyuandidai	边缘地带	400
+bianyuandidai	边缘地带	145
 bianyuanjindi	边缘禁地	538
 bianyuanjindichuanshuo	边缘禁地传说	648
 bianyuanjindixilie	边缘禁地系列	648
@@ -230639,7 +230639,7 @@ changshichengzengqiangzuoyong	长时程增强作用	687
 changshijian	长时间	600
 changshijiyi	长时记忆	540
 changshu	长舒	280
-changshuyikouqi	长舒一口气	400
+changshuyikouqi	长舒一口气	200
 changsi	长丝	280
 changtiaisaiyu	长体埃塞鱼	20	no_contains
 changtiaoditan	长条地毯	669
@@ -230975,7 +230975,7 @@ dibiaomian	地表面	501
 dibiaomianwen	地表面温	527
 dibiaomianwendu	地表面温度	569
 dibiechong	地鳖虫	671
-dichanye	地产业	400
+dichanye	地产业	145
 dicijie	地磁界	640
 diciqi	地磁气	470
 didiansu	地点速	556
@@ -231435,7 +231435,7 @@ fendilila	坟地里拉	527
 fendililagong	坟地里拉弓	569
 fengdishi	封地式	640
 fengjingyixisiqunian	风景依稀似去年	300	no_contains
-fengshuibaodi	风水宝地	600
+fengshuibaodi	风水宝地	200
 fengwuchangyifangyanliang	风物长宜放眼量	425
 fenzixiangsi	分子相似	570
 fodaojialebihaibaoluo	佛岛加勒比海宝螺	20	no_contains
@@ -250677,3 +250677,400 @@ zuozhai	做窄	2	no_contains
 zuozhong	做重	200	no_contains
 haobubaoliude	毫不保留地	200	no_contains
 haowubaoliude	毫无保留地	600	no_contains
+aa	啊啊	400	no_contains
+anhuiche	按回车	400	no_contains
+anna	按那	3	no_contains
+annage	安那个	1	no_contains
+annage	按哪个	2	no_contains
+annage	按那个	200	no_contains
+annali	按那里	2	no_contains
+anneige	按哪个	2	no_contains
+annianfu	按年付	2	no_contains
+anshang	按上	199	no_contains
+anshangmian	按上面	200	no_contains
+anxiamian	按下面	0	no_contains
+anyou	按右	200	no_contains
+anyoubian	按右边	0	no_contains
+anyuefu	按月付	150	no_contains
+anzhe	按这	200	no_contains
+anzhege	按这个	400	no_contains
+anzhegejian	按这个键	2	no_contains
+anzheli	安这里	1	no_contains
+anzheli	按这里	2	no_contains
+anzhuangban	安装板	200	no_contains
+anzhuangban	安装版	199	no_contains
+anzuo	按左	200	no_contains
+anzuobian	按左边	2	no_contains
+badianduo	八点多	200	no_contains
+baduan	八段	400	no_contains
+baitiao	百条	1	no_contains
+baoji	保洁	168	no_contains
+baoji	包季	2	no_contains
+baonian	包年	400	no_contains
+baxiang	八项	599	no_contains
+beiju	被拒	399	no_contains
+bianxieban	便携版	2	no_contains
+bijiaocuo	比较矬	200	no_contains
+bijiaoda	比较搭	200	no_contains
+bijiaoji	比较挤	2	no_contains
+bucun	不存	600	no_contains
+buerzhi	布尔值	400	no_contains
+butaida	不太搭	2	no_contains
+cece	测测	400	no_contains
+ceguo	测过	281	no_contains
+cewan	测完	200	no_contains
+changju	长剧	200	no_contains
+chaocuo	超矬	2	no_contains
+chaoda	超搭	2	no_contains
+chaoji	超挤	2	no_contains
+chiyiban	吃一半	2	no_contains
+chufadian	触发点	400	no_contains
+ciji	词级	2	no_contains
+cuole	矬了	2	no_contains
+cuowuye	错误页	2	no_contains
+cusuan	粗算	200	no_contains
+dangci	当次	444	no_contains
+dangci	当此	400	no_contains
+dehao	的号	599	no_contains
+dehao	的好	601	no_contains
+dengluye	登录页	2	no_contains
+dingyuexiang	订阅项	200	no_contains
+duilieshi	对劣势	2	no_contains
+duilieshi	对烈士	400	no_contains
+duilieshi	队列式	200	no_contains
+duocun	多存	200	no_contains
+erwen	二问	200	no_contains
+fanse	反色	200	no_contains
+feichangcuo	非常矬	200	no_contains
+feichangcuo	非常错	2	no_contains
+feichangda	非常搭	200	no_contains
+feichangji	非常挤	200	no_contains
+feizhilou	废纸篓	200	no_contains
+fenjingju	分镜剧	200	no_contains
+fuwenjianjia	父文件夹	200	no_contains
+fuzhuse	辅助色	200	no_contains
+gaichu	改出	200	no_contains
+gaihou	改后	400	no_contains
+gaiqian	改前	396	no_contains
+gaiyiban	改一半	0	no_contains
+gaiyiban	改一般	2	no_contains
+gaiyiban	盖一般	3	no_contains
+gaiyiban	该一般	1	no_contains
+ganyiban	干一半	2	no_contains
+gengji	更挤	2	no_contains
+gengwanxie	更晚些	2	no_contains
+gengxinwei	更新为	400	no_contains
+gengxinwei	更欣慰	2	no_contains
+gengzao	更早	600	no_contains
+gengzaode	更早的	600	no_contains
+gengzaoxie	更早些	200	no_contains
+gengzaoyiqian	更早以前	200	no_contains
+guangyou	光有	600	no_contains
+guanmai	关麦	2	no_contains
+haocuo	好矬	3	no_contains
+haoji	好挤	2	no_contains
+hencuo	很矬	200	no_contains
+hendade	很搭的	2	no_contains
+henji	很挤	200	no_contains
+houyiban	后一半	200	no_contains
+houyiban	后一版	199	no_contains
+houyiban	后一般	600	no_contains
+huibu	回补	279	no_contains
+huidiaocanshu	回调参数	2	no_contains
+huidiaodizhi	回调地址	200	no_contains
+jianchaxiang	检查项	2	no_contains
+jianeirong	假内容	200	no_contains
+jianeirong	加内容	2	no_contains
+jiashuju	假数据	0	no_contains
+jibuxia	挤不下	2	no_contains
+jichuse	基础色	200	no_contains
+jidianduo	几点多	2	no_contains
+jiding	季订	2	no_contains
+jifu	季付	2	no_contains
+jisile	挤死了	41	no_contains
+jiudianduo	九点多	400	no_contains
+jiudianduo	酒店多	2	no_contains
+jiuduan	九段	399	no_contains
+jiuping	九评	8	no_contains
+jiuxiang	九项	400	no_contains
+jiwantiao	几万条	200	no_contains
+jiyiji	挤一挤	200	no_contains
+jiyiji	级一级	2	no_contains
+jiyiji	记忆机	1	no_contains
+juda	拒搭	199	no_contains
+juda	拒答	200	no_contains
+jushang	居上	279	no_contains
+juxia	居下	200	no_contains
+juyou	居右	200	no_contains
+juzuo	居左	400	no_contains
+kaice	开测	2	no_contains
+kaichang	开唱	200	no_contains
+kaifangyuyue	开放预约	0	no_contains
+kaifu	开服	200	no_contains
+kaiguanxiang	开关项	2	no_contains
+kaihe	开喝	2	no_contains
+kailiao	开聊	2	no_contains
+kailu	开录	2	no_contains
+kailu	开鲁	199	no_contains
+kaimai	开卖	400	no_contains
+kaimai	开麦	200	no_contains
+kaiqiang	开抢	199	no_contains
+kaishou	开售	600	no_contains
+kaishoushijian	开售时间	2	no_contains
+kaituan	开团	600	no_contains
+kaiyushou	开预售	2	no_contains
+kanli	刊例	200	no_contains
+kanlijia	刊例价	200	no_contains
+kanyiban	看一半	2	no_contains
+kanyiban	看一般	1	no_contains
+laiji	来挤	200	no_contains
+laijiji	来挤挤	2	no_contains
+laipei	来配	200	no_contains
+liangdianduo	两点多	200	no_contains
+liangdianduo	亮点多	2	no_contains
+liangduan	两段	600	no_contains
+lianjiezhong	连接中	400	no_contains
+lianjiezhong	链接中	399	no_contains
+liebiaoye	列表页	200	no_contains
+lingdianduo	零点多	2	no_contains
+liudianduo	六点多	400	no_contains
+liuduan	六段	600	no_contains
+liuxiang	六项	599	no_contains
+lixianye	离线页	200	no_contains
+luodiye	落地页	400	no_contains
+luojishanchu	逻辑删除	2	no_contains
+lvlv	捋捋	201	no_contains
+lvyixia	捋一下	200	no_contains
+meicun	没存	2	no_contains
+meipian	每篇	279	no_contains
+miaonei	秒内	600	no_contains
+minglingshi	命令式	399	no_contains
+minglingshi	命令时	398	no_contains
+minglingshi	命令是	400	no_contains
+nalaide	哪来的	600	no_contains
+nalaide	拿来的	200	no_contains
+namecuo	那么矬	2	no_contains
+nameji	那么挤	2	no_contains
+nayibu	那一步	400	no_contains
+nianding	年订	200	no_contains
+nianfu	年付	200	no_contains
+nice	你测	200	no_contains
+niceshi	你测试	0	no_contains
+nichongxin	你重新	200	no_contains
+nigaicheng	你改成	200	no_contains
+panguo	判过	2	no_contains
+panle	判了	398	no_contains
+paoyiban	跑一半	2	no_contains
+peizhiba	配置吧	200	no_contains
+peizhicheng	配制成	400	no_contains
+peizhicheng	配置成	200	no_contains
+peizhicuo	配置错	2	no_contains
+peizhiguo	配置过	200	no_contains
+peizhihao	配置好	400	no_contains
+peizhile	培植了	200	no_contains
+peizhile	配制了	2	no_contains
+peizhile	配置了	600	no_contains
+peizhishang	配置上	600	no_contains
+peizhiwan	配置完	2	no_contains
+peizhixia	配置下	200	no_contains
+pici	批词	200	no_contains
+piguo	批过	2	no_contains
+pijian	批件	600	no_contains
+pini	批你	200	no_contains
+piren	批人	200	no_contains
+pita	批他	2	no_contains
+pita	批她	1	no_contains
+piwo	批我	200	no_contains
+qianba	前八	600	no_contains
+qianbai	前百	200	no_contains
+qianbaiming	前百名	2	no_contains
+qianbaiming	千百名	1	no_contains
+qianer	前二	600	no_contains
+qianershi	前二十	400	no_contains
+qianji	前几	600	no_contains
+qianjiu	前九	400	no_contains
+qianliu	前六	628	no_contains
+qianqi	前七	279	no_contains
+qiansan	前三	600	no_contains
+qiansanshi	前三十	200	no_contains
+qianshi	前十	600	no_contains
+qiansi	前四	600	no_contains
+qiantiao	千条	421	no_contains
+qianwushi	前五十	0	no_contains
+qianyibai	前一百	200	no_contains
+qianyiban	前一半	199	no_contains
+qianyiban	前一版	198	no_contains
+qianyiban	前一般	200	no_contains
+qianyiban	钱一般	2	no_contains
+qidianduo	七点多	200	no_contains
+qiduan	七段	400	no_contains
+qiehao	切号	200	no_contains
+qixiang	七项	600	no_contains
+quanbi	全币	199	no_contains
+quanbizhong	全币种	0	no_contains
+quji	去挤	222	no_contains
+qupei	去配	200	no_contains
+ruanshan	软删	200	no_contains
+ruanshanchu	软删除	2	no_contains
+sandianduo	三点多	200	no_contains
+sanduan	三段	600	no_contains
+sanping	三评	200	no_contains
+sanwen	三问	535	no_contains
+shangbianyan	上边沿	200	no_contains
+shangdianban	商店版	200	no_contains
+shaocun	少存	200	no_contains
+shaoji	稍挤	9	no_contains
+shejidao	涉及到	279	no_contains
+shengchanji	生产及	600	no_contains
+shengchanji	生产基	1	no_contains
+shengchanji	生产机	200	no_contains
+shengchanji	生产级	2	no_contains
+shengmingshi	声明式	199	no_contains
+shengmingshi	声明是	200	no_contains
+shengmingshi	生命是	600	no_contains
+shezhixiang	设置像	0	no_contains
+shezhixiang	设置向	1	no_contains
+shezhixiang	设置相	2	no_contains
+shezhixiang	设置项	200	no_contains
+shezhiye	设置页	2	no_contains
+shidianduo	十点多	400	no_contains
+shiduan	十段	350	no_contains
+shierdianduo	十二点多	200	no_contains
+shijiduan	十几段	2	no_contains
+shiping	十评	200	no_contains
+shiping	时评	231	no_contains
+shiwen	十问	0	no_contains
+shiyidianduo	十一点多	200	no_contains
+shouwen	首问	400	no_contains
+shuoyiban	说一半	2	no_contains
+shuoyiban	说一般	200	no_contains
+shupingju	竖屏剧	2	no_contains
+sidianduo	四点多	200	no_contains
+siduan	四段	600	no_contains
+siwen	四问	298	no_contains
+tace	他测	2	no_contains
+tachongxin	他重新	400	no_contains
+tachongxin	她重新	200	no_contains
+tagaicheng	他改成	2	no_contains
+tagaicheng	她改成	1	no_contains
+taicuo	太矬	200	no_contains
+taicuole	太矬了	200	no_contains
+taicuole	太错了	2	no_contains
+taida	太搭	2	no_contains
+taidale	太搭了	0	no_contains
+taiji	太挤	111	no_contains
+taijile	太挤了	2	no_contains
+taijile	太极了	1	no_contains
+taila	太拉	199	no_contains
+tailale	太拉了	0	no_contains
+tiaocan	调参	200	no_contains
+tingcuo	挺矬	200	no_contains
+tingda	挺搭	200	no_contains
+tingdade	挺搭的	2	no_contains
+tingji	挺挤	182	no_contains
+tingyiban	听一半	2	no_contains
+tingyiban	挺一般	1	no_contains
+tiyanban	体验版	200	no_contains
+tiyanban	体验班	2	no_contains
+touxie	头些	200	no_contains
+touxienian	头些年	200	no_contains
+touxietian	头些天	2	no_contains
+wantiao	万条	600	no_contains
+weilianjie	为连接	200	no_contains
+weilianjie	未连接	199	no_contains
+weiming	为名	999	no_contains
+woce	我测	2	no_contains
+woceshi	我测试	2	no_contains
+wochongxin	我重新	400	no_contains
+wogaicheng	我改成	200	no_contains
+wudianduo	五点多	400	no_contains
+wulishanchu	物理删除	2	no_contains
+wuwen	五问	200	no_contains
+xiabianyan	下边沿	200	no_contains
+xiancun	先存	200	no_contains
+xiangge	像个	641	no_contains
+xiangyige	像一个	801	no_contains
+xiaoe	小额	600	no_contains
+xieyiban	些一般	0	no_contains
+xieyiban	写一半	2	no_contains
+xieyiban	写一般	1	no_contains
+xinjianwengao	新建文稿	200	no_contains
+xinyiban	新一版	2	no_contains
+xisuan	细算	200	no_contains
+xiudiao	修掉	200	no_contains
+yanqian	验签	200	no_contains
+yanruquanyong	言如泉涌	200	no_contains
+yegai	也改	400	no_contains
+yegaicheng	也改成	200	no_contains
+yezhi	也只	567	no_contains
+yibei	以备	230	no_contains
+yicun	已存	200	no_contains
+yidianduo	一点多	200	no_contains
+yidianduo	疑点多	2	no_contains
+yiduankai	已断开	2	no_contains
+yifan	一反	166	no_contains
+yifanbo	一反驳	200	no_contains
+yifanbo	以反驳	2	no_contains
+yikaishou	已开售	2	no_contains
+yilianjie	一连接	2	no_contains
+yilianjie	一链接	1	no_contains
+yilianjie	以连接	199	no_contains
+yilianjie	已连接	200	no_contains
+yingshan	硬删	200	no_contains
+yingshanchu	硬删除	2	no_contains
+youbi	有笔	400	no_contains
+youbianyan	右边沿	1	no_contains
+youbianyan	有边沿	2	no_contains
+youdiancuo	有点矬	200	no_contains
+youdiancuo	有点错	2	no_contains
+youdianji	有点挤	200	no_contains
+youxiecuo	有些矬	2	no_contains
+youxieji	有些基	2	no_contains
+youxieji	有些挤	0	no_contains
+youxieji	有些机	3	no_contains
+youxieji	有些集	1	no_contains
+yuean	越暗	200	no_contains
+yuebai	越白	200	no_contains
+yuechang	越长	600	no_contains
+yuechou	越丑	200	no_contains
+yueding	月订	200	no_contains
+yueduan	越短	600	no_contains
+yuefan	越烦	2	no_contains
+yuefu	月付	128	no_contains
+yuegui	越贵	972	no_contains
+yuehei	越黑	200	no_contains
+yuehong	越红	200	no_contains
+yuehuang	越慌	2	no_contains
+yuejiu	越久	600	no_contains
+yuelai	越来	400	no_contains
+yuelao	越老	279	no_contains
+yueleng	越冷	200	no_contains
+yueluan	越乱	400	no_contains
+yuepang	越胖	200	no_contains
+yueqian	越浅	200	no_contains
+yueqing	越轻	400	no_contains
+yuesha	越傻	200	no_contains
+yueshou	越瘦	390	no_contains
+yueyuan	越远	600	no_contains
+yuezao	越早	600	no_contains
+yuezhong	越重	197	no_contains
+zaipei	再配	279	no_contains
+zhemecuo	这么矬	2	no_contains
+zhemeji	这么挤	2	no_contains
+zhencuo	真矬	2	no_contains
+zhenda	真搭	0	no_contains
+zhengshikaishou	正式开售	200	no_contains
+zhengshuzhi	整数值	200	no_contains
+zhenji	真挤	2	no_contains
+zhenla	真拉	2	no_contains
+zhihao	之好	599	no_contains
+zhuangge	撞个	400	no_contains
+zifuji	字符级	200	no_contains
+ziji	字级	2	no_contains
+zijieji	字节级	2	no_contains
+zouyiban	走一半	2	no_contains
+zouyiban	走一般	1	no_contains
+zuobianyan	左边沿	2	no_contains
+zuoyiban	做一半	202	no_contains
+zuoyiban	坐一半	201	no_contains
+zuozai	做在	400	no_contains

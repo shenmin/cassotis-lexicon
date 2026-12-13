@@ -3,6 +3,8 @@ from pathlib import Path
 import sys
 import unittest
 
+from test_completion_count_prior import count_prior
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_external_cedict as builder
@@ -48,7 +50,7 @@ class DailySongLookupTests(unittest.TestCase):
     def test_new_entry_has_no_fabricated_corpus_support(self):
         for variant in ("sc", "tc"):
             rows = read_rows(f"dict_completion_prior_{variant}.txt")
-            self.assertEqual((80, 0, 0, 0, 0, 0, 0),
+            self.assertEqual(count_prior(variant, ("geming", "歌名")),
                              tuple(map(int, rows[("geming", "歌名")])))
 
 
