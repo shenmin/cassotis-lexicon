@@ -4393,7 +4393,6 @@
 屈起	屈起	0.01
 漾遍	漾遍	0.01
 销魂蚀骨	銷魂蝕骨	0.01
-乐章	樂章	0.01
 磨过	磨過	0.01
 机械音	機械音	0.01
 化成	化成	0.36
@@ -4549,7 +4548,6 @@
 宅外	宅外	0.01
 轻爽	輕爽	0.01
 毫无忌惮	毫無忌憚	0.01
-冲完	衝完	0.01
 涎液	涎液	0.01
 香汗淋漓	香汗淋漓	0.01
 素光同	素光同	0.01
@@ -47289,3 +47287,2662 @@
 愿选择	願選擇	0.002	yuanxuanze	exact_rank_no_contains
 # Weighted anew on 2026-12-14 by the counts: the words of buqiang, so that 不强, which everyday conversation writes far more often than 步枪, stands first (不抢, 步枪, 补强).
 步枪	步槍	0.598	buqiang	exact_rank
+# Everyday words, 2026-12-15, the more frequent ones: the user's 每套, 瞅你, 瞅我, 瞅他, 瞅她, 瞧你, 瞧我, 瞧他, 瞧她, 瞅啥, 瞧啥, 盯他, 盯她, 盯我, 盯你, 叮我, 叮你, 叮他, 叮她, 学我, 学你, 学他, 学她, 伴你, 伴我, 伴他, 伴她, 呼你, 呼我, 呼他, 呼她, 搞掉, 弄掉, 拉掉, 词量, 字量, 见你, 见我, 见他, 见她, with the families of their kinds the lexicon lacked: V+pronoun (瞪你, 怼我, 哄他, 盯着你), V啥 (看啥, 急啥, 吃点啥), V掉 (删掉, 拔掉, 卸载掉, 弄丢), X量 (题量, 代码量, 播放量, 单词量) and 每X (每台, 每份, 每平米), weighted by the general text where they stand as words (600, 400 or 200; a requested word 200 at least), under every more frequent word of their key unless everyday conversation writes them far more often.
+每杯	每杯	0.400	meibei	exact_rank_no_contains
+每笔	每筆	0.327	meibi	exact_rank_no_contains
+每遍	每遍	0.200	meibian	exact_rank_no_contains
+每层	每層	0.667	meiceng	exact_rank_no_contains
+每场	每場	0.600	meichang	exact_rank_no_contains
+每袋	每袋	0.400	meidai	exact_rank_no_contains
+每档	每檔	0.200	meidang	exact_rank_no_contains
+每段	每段	0.600	meiduan	exact_rank_no_contains
+每队	每隊	0.001	meidui	exact_rank_no_contains
+每顿	每頓	0.601	meidun	exact_rank_no_contains
+每公斤	每公斤	0.600	meigongjin	exact_rank_no_contains
+每盒	每盒	0.318	meihe	exact_rank_no_contains
+每户	每戶	0.600	meihu	exact_rank_no_contains
+每季	每季	0.599	meiji	exact_rank_no_contains
+每级	每級	0.400	meiji	exact_rank_no_contains
+每集	每集	0.600	meiji	exact_rank_no_contains
+每届	每屆	0.696	meijie	exact_rank_no_contains
+每节	每節	0.697	meijie	exact_rank_no_contains
+每斤	每斤	0.399	meijin	exact_rank_no_contains
+每局	每局	0.400	meiju	exact_rank_no_contains
+每克	每克	0.277	meike	exact_rank_no_contains
+每科	每科	0.279	meike	exact_rank_no_contains
+每颗	每顆	0.278	meike	exact_rank_no_contains
+每口	每口	0.200	meikou	exact_rank_no_contains
+每款	每款	0.600	meikuan	exact_rank_no_contains
+每粒	每粒	0.198	meili	exact_rank_no_contains
+每辆	每輛	0.701	meiliang	exact_rank_no_contains
+每门	每門	0.479	meimen	exact_rank_no_contains
+每米	每米	0.701	meimi	exact_rank_no_contains
+每名	每名	0.600	meiming	exact_rank_no_contains
+每平米	每平米	0.600	meipingmi	exact_rank_no_contains
+每期	每期	0.249	meiqi	exact_rank_no_contains
+每升	每升	0.177	meisheng	exact_rank_no_contains
+每堂	每堂	0.600	meitang	exact_rank_no_contains
+每趟	每趟	0.200	meitang	exact_rank_no_contains
+每套题	每套題	0.200	meitaoti	exact_rank_no_contains
+每头	每頭	0.151	meitou	exact_rank_no_contains
+每碗	每碗	0.199	meiwan	exact_rank_no_contains
+每箱	每箱	0.199	meixiang	exact_rank_no_contains
+每样	每樣	0.400	meiyang	exact_rank_no_contains
+每一套	每一套	0.400	meiyitao	exact_rank_no_contains
+每早	每早	0.200	meizao	exact_rank_no_contains
+每支	每支	0.201	meizhi	exact_rank_no_contains
+每桌	每桌	0.400	meizhuo	exact_rank_no_contains
+每组	每組	0.359	meizu	exact_rank_no_contains
+一套套	一套套	0.200	yitaotao	exact_rank_no_contains
+伴你	伴你	0.600	banni	exact_rank_no_contains
+伴他	伴他	0.200	banta	exact_rank_no_contains
+伴她	伴她	0.199	banta	exact_rank_no_contains
+伴我	伴我	0.600	banwo	exact_rank_no_contains
+瞅你	瞅你	0.200	chouni	exact_rank_no_contains
+瞅啥	瞅啥	0.450	chousha	exact_rank_no_contains
+瞅他	瞅他	0.200	chouta	exact_rank_no_contains
+瞅她	瞅她	0.199	chouta	exact_rank_no_contains
+瞅我	瞅我	0.200	chouwo	exact_rank_no_contains
+词量	詞量	0.200	ciliang	exact_rank_no_contains
+叮你	叮你	0.200	dingni	exact_rank_no_contains
+盯你	盯你	0.199	dingni	exact_rank_no_contains
+叮他	叮他	0.199	dingta	exact_rank_no_contains
+叮她	叮她	0.198	dingta	exact_rank_no_contains
+盯他	盯他	0.200	dingta	exact_rank_no_contains
+盯她	盯她	0.197	dingta	exact_rank_no_contains
+叮我	叮我	0.199	dingwo	exact_rank_no_contains
+盯我	盯我	0.200	dingwo	exact_rank_no_contains
+搞掉	搞掉	0.200	gaodiao	exact_rank_no_contains
+呼你	呼你	0.200	huni	exact_rank_no_contains
+呼他	呼他	0.400	huta	exact_rank_no_contains
+呼她	呼她	0.200	huta	exact_rank_no_contains
+呼我	呼我	0.200	huwo	exact_rank_no_contains
+见你	見你	0.400	jianni	exact_rank_no_contains
+见他	見他	0.700	jianta	exact_rank_no_contains
+见她	見她	0.690	jianta	exact_rank_no_contains
+见我	見我	0.600	jianwo	exact_rank_no_contains
+拉掉	拉掉	0.200	ladiao	exact_rank_no_contains
+每套	每套	0.600	meitao	exact_rank_no_contains
+弄掉	弄掉	0.200	nongdiao	exact_rank_no_contains
+瞧你	瞧你	0.200	qiaoni	exact_rank_no_contains
+瞧啥	瞧啥	0.200	qiaosha	exact_rank_no_contains
+瞧他	瞧他	0.200	qiaota	exact_rank_no_contains
+瞧她	瞧她	0.199	qiaota	exact_rank_no_contains
+瞧我	瞧我	0.200	qiaowo	exact_rank_no_contains
+学你	學你	0.306	xueni	exact_rank_no_contains
+学他	學他	0.200	xueta	exact_rank_no_contains
+学她	學她	0.199	xueta	exact_rank_no_contains
+学我	學我	0.200	xuewo	exact_rank_no_contains
+字量	字量	0.200	ziliang	exact_rank_no_contains
+处理掉	處理掉	0.600	chulidiao	exact_rank_no_contains
+关闭掉	關閉掉	0.200	guanbidiao	exact_rank_no_contains
+化掉	化掉	0.400	huadiao	exact_rank_no_contains
+解决掉	解決掉	0.600	jiejuediao	exact_rank_no_contains
+烂掉	爛掉	0.506	landiao	exact_rank_no_contains
+溜掉	溜掉	0.197	liudiao	exact_rank_no_contains
+屏蔽掉	屏蔽掉	0.400	pingbidiao	exact_rank_no_contains
+清理掉	清理掉	0.600	qinglidiao	exact_rank_no_contains
+取消掉	取消掉	0.200	quxiaodiao	exact_rank_no_contains
+删除掉	刪除掉	0.400	shanchudiao	exact_rank_no_contains
+吐掉	吐掉	0.199	tudiao	exact_rank_no_contains
+卸载掉	卸載掉	0.200	xiezaidiao	exact_rank_no_contains
+注销掉	註銷掉	0.200	zhuxiaodiao	exact_rank_no_contains
+伴你左右	伴你左右	0.200	bannizuoyou	exact_rank_no_contains
+不见我	不見我	0.200	bujianwo	exact_rank_no_contains
+宠你	寵你	0.197	chongni	exact_rank_no_contains
+宠她	寵她	0.378	chongta	exact_rank_no_contains
+宠我	寵我	0.200	chongwo	exact_rank_no_contains
+盯着你	盯著你	0.200	dingzheni	exact_rank_no_contains
+盯着他	盯著他	0.400	dingzheta	exact_rank_no_contains
+盯着她	盯著她	0.200	dingzheta	exact_rank_no_contains
+盯着我	盯著我	0.400	dingzhewo	exact_rank_no_contains
+逗他	逗他	0.200	douta	exact_rank_no_contains
+逗她	逗她	0.199	douta	exact_rank_no_contains
+逗我	逗我	0.200	douwo	exact_rank_no_contains
+见他们	見他們	0.200	jiantamen	exact_rank_no_contains
+见我们	見我們	0.400	jianwomen	exact_rank_no_contains
+坑你	坑你	0.200	kengni	exact_rank_no_contains
+来见我	來見我	0.200	laijianwo	exact_rank_no_contains
+陪伴你	陪伴你	0.600	peibanni	exact_rank_no_contains
+学他们	學他們	0.200	xuetamen	exact_rank_no_contains
+咬你	咬你	0.200	yaoni	exact_rank_no_contains
+咬我	咬我	0.200	yaowo	exact_rank_no_contains
+点啥	點啥	0.281	diansha	exact_rank_no_contains
+参数量	參數量	0.400	canshuliang	exact_rank_no_contains
+成交量	成交量	0.600	chengjiaoliang	exact_rank_no_contains
+出货量	出貨量	0.600	chuhuoliang	exact_rank_no_contains
+词数	詞數	0.200	cishu	exact_rank_no_contains
+代码量	代碼量	0.200	daimaliang	exact_rank_no_contains
+单词量	單詞量	0.600	danciliang	exact_rank_no_contains
+单量	單量	0.432	danliang	exact_rank_no_contains
+点击量	點擊量	0.600	dianjiliang	exact_rank_no_contains
+发货量	發貨量	0.400	fahuoliang	exact_rank_no_contains
+粉丝量	粉絲量	0.400	fensiliang	exact_rank_no_contains
+交易量	交易量	0.600	jiaoyiliang	exact_rank_no_contains
+句数	句數	0.200	jushu	exact_rank_no_contains
+练习量	練習量	0.200	lianxiliang	exact_rank_no_contains
+评论量	評論量	0.200	pinglunliang	exact_rank_no_contains
+请求量	請求量	0.200	qingqiuliang	exact_rank_no_contains
+识字量	識字量	0.400	shiziliang	exact_rank_no_contains
+刷题量	刷題量	0.200	shuatiliang	exact_rank_no_contains
+数据量	數據量	0.600	shujuliang	exact_rank_no_contains
+搜索量	搜索量	0.600	sousuoliang	exact_rank_no_contains
+下载量	下載量	0.600	xiazailiang	exact_rank_no_contains
+学习量	學習量	0.200	xuexiliang	exact_rank_no_contains
+训练量	訓練量	0.400	xunlianliang	exact_rank_no_contains
+转发量	轉發量	0.400	zhuanfaliang	exact_rank_no_contains
+作业量	作業量	0.600	zuoyeliang	exact_rank_no_contains
+# Everyday words, 2026-12-15, the less frequent ones (V+pronoun, V啥, V掉, X量, 每X and the like), that the general text seldom writes, by the same weights: at 2 or below, above a rarer word of their key where the general text writes them three times as often.
+每关	每關	0.002	meiguan	exact_rank_no_contains
+每套房	每套房	0.002	meitaofang	exact_rank_no_contains
+撤销掉	撤銷掉	0.002	chexiaodiao	exact_rank_no_contains
+顶掉	頂掉	0.002	dingdiao	exact_rank_no_contains
+搞丢	搞丟	0.002	gaodiu	exact_rank_no_contains
+勾掉	勾掉	0.002	goudiao	exact_rank_no_contains
+黄掉	黃掉	0.002	huangdiao	exact_rank_no_contains
+拉黑掉	拉黑掉	0.002	laheidiao	exact_rank_no_contains
+凉掉	涼掉	0.002	liangdiao	exact_rank_no_contains
+拧掉	擰掉	0.002	ningdiao	exact_rank_no_contains
+弄砸	弄砸	0.002	nongza	exact_rank_no_contains
+不见你	不見你	0.002	bujianni	exact_rank_no_contains
+缠你	纏你	0.002	channi	exact_rank_no_contains
+缠他	纏他	0.001	chanta	exact_rank_no_contains
+缠她	纏她	0.002	chanta	exact_rank_no_contains
+缠我	纏我	0.002	chanwo	exact_rank_no_contains
+宠他	寵他	0.377	chongta	exact_rank_no_contains
+瞅你们	瞅你們	0.002	chounimen	exact_rank_no_contains
+瞅我们	瞅我們	0.002	chouwomen	exact_rank_no_contains
+瞅着你	瞅著你	0.002	chouzheni	exact_rank_no_contains
+踹你	踹你	0.002	chuaini	exact_rank_no_contains
+踹他	踹他	0.002	chuaita	exact_rank_no_contains
+踹她	踹她	0.001	chuaita	exact_rank_no_contains
+踹我	踹我	0.002	chuaiwo	exact_rank_no_contains
+瞪你	瞪你	0.002	dengni	exact_rank_no_contains
+瞪他	瞪他	0.002	dengta	exact_rank_no_contains
+瞪她	瞪她	0.001	dengta	exact_rank_no_contains
+瞪我	瞪我	0.002	dengwo	exact_rank_no_contains
+盯他们	盯他們	0.002	dingtamen	exact_rank_no_contains
+逗你	逗你	0.002	douni	exact_rank_no_contains
+怼你	懟你	0.002	duini	exact_rank_no_contains
+怼他	懟他	0.002	duita	exact_rank_no_contains
+怼她	懟她	0.001	duita	exact_rank_no_contains
+怼我	懟我	0.002	duiwo	exact_rank_no_contains
+见见你	見見你	0.002	jianjianni	exact_rank_no_contains
+见你们	見你們	0.002	jiannimen	exact_rank_no_contains
+坑他	坑他	0.002	kengta	exact_rank_no_contains
+坑她	坑她	0.001	kengta	exact_rank_no_contains
+坑我	坑我	0.002	kengwo	exact_rank_no_contains
+来见你	來見你	0.002	laijianni	exact_rank_no_contains
+撩你	撩你	0.002	liaoni	exact_rank_no_contains
+撩他	撩他	0.001	liaota	exact_rank_no_contains
+撩她	撩她	0.002	liaota	exact_rank_no_contains
+撩我	撩我	0.002	liaowo	exact_rank_no_contains
+瞄你	瞄你	0.002	miaoni	exact_rank_no_contains
+瞄他	瞄他	0.001	miaota	exact_rank_no_contains
+瞄她	瞄她	0.002	miaota	exact_rank_no_contains
+瞄我	瞄我	0.002	miaowo	exact_rank_no_contains
+黏你	黏你	0.002	nianni	exact_rank_no_contains
+黏他	黏他	0.001	nianta	exact_rank_no_contains
+黏她	黏她	0.002	nianta	exact_rank_no_contains
+黏我	黏我	0.002	nianwo	exact_rank_no_contains
+瞧你们	瞧你們	0.002	qiaonimen	exact_rank_no_contains
+瞧他们	瞧他們	0.002	qiaotamen	exact_rank_no_contains
+瞧我们	瞧我們	0.002	qiaowomen	exact_rank_no_contains
+瞧着你	瞧著你	0.002	qiaozheni	exact_rank_no_contains
+去见你	去見你	0.002	qujianni	exact_rank_no_contains
+去见他	去見他	0.002	qujianta	exact_rank_no_contains
+去见她	去見她	0.001	qujianta	exact_rank_no_contains
+扇你	扇你	0.002	shanni	exact_rank_no_contains
+扇他	扇他	0.702	shanta	exact_rank_no_contains
+扇她	扇她	0.701	shanta	exact_rank_no_contains
+扇我	扇我	0.002	shanwo	exact_rank_no_contains
+损你	損你	0.002	sunni	exact_rank_no_contains
+损他	損他	0.002	sunta	exact_rank_no_contains
+损她	損她	0.001	sunta	exact_rank_no_contains
+损我	損我	0.002	sunwo	exact_rank_no_contains
+想见他	想見他	0.002	xiangjianta	exact_rank_no_contains
+想见她	想見她	0.001	xiangjianta	exact_rank_no_contains
+想见我	想見我	0.002	xiangjianwo	exact_rank_no_contains
+学我们	學我們	0.002	xuewomen	exact_rank_no_contains
+要见你	要見你	0.002	yaojianni	exact_rank_no_contains
+咬他	咬他	0.003	yaota	exact_rank_no_contains
+咬她	咬她	0.001	yaota	exact_rank_no_contains
+蜇你	蜇你	0.002	zheni	exact_rank_no_contains
+吵啥	吵啥	0.002	chaosha	exact_rank_no_contains
+吃点啥	吃點啥	0.002	chidiansha	exact_rank_no_contains
+愁啥	愁啥	0.002	chousha	exact_rank_no_contains
+带啥	帶啥	0.002	daisha	exact_rank_no_contains
+干点啥	乾點啥	0.002	gandiansha	exact_rank_no_contains
+怪啥	怪啥	0.002	guaisha	exact_rank_no_contains
+喝点啥	喝點啥	0.002	hediansha	exact_rank_no_contains
+慌啥	慌啥	0.002	huangsha	exact_rank_no_contains
+急啥	急啥	0.324	jisha	exact_rank_no_contains
+来点啥	來點啥	0.002	laidiansha	exact_rank_no_contains
+买点啥	買點啥	0.002	maidiansha	exact_rank_no_contains
+闹啥	鬧啥	0.002	naosha	exact_rank_no_contains
+嚷嚷啥	嚷嚷啥	0.002	rangrangsha	exact_rank_no_contains
+说点啥	說點啥	0.002	shuodiansha	exact_rank_no_contains
+笑啥	笑啥	0.199	xiaosha	exact_rank_no_contains
+瞎想啥	瞎想啥	0.002	xiaxiangsha	exact_rank_no_contains
+找啥	找啥	0.002	zhaosha	exact_rank_no_contains
+整啥	整啥	0.002	zhengsha	exact_rank_no_contains
+做点啥	做點啥	0.002	zuodiansha	exact_rank_no_contains
+琢磨啥	琢磨啥	0.002	zuomosha	exact_rank_no_contains
+调用量	調用量	0.002	diaoyongliang	exact_rank_no_contains
+生词量	生詞量	0.002	shengciliang	exact_rank_no_contains
+阅读字数	閱讀字數	0.002	yueduzishu	exact_rank_no_contains
+# Weighted anew on 2026-12-15: the first word of a key by the count rule of the batches, now that the weights alone order a key's words without a context (爱爱, 埃德蒙顿, 挨个, 爱国, 哀家, 爱丽丝, 爱买, 爱犬, 艾条, 艾叶, 阿鲁巴, 安保, 鹌鹑, 安东, 暗合, 按揭, 暗恋, 安那罕, 傲视, 芭比, 巴布, 八方, 八份, 八分, 把关, 百合, 白了, 白领, 摆拍, 白起, 白沙, 白糖, 败血症, 白夜, 白宇, 白玉, 拔尖, 巴克, 巴拉, 芭蕾, 巴黎, 搬到, 半分, 拌和, 半旗, 班上, 版主, 保安, 保安, 宝宝, 保藏, 爆炒, 报仇, 报酬, 爆出, 包袱, 报复, 包谷, 宝鸡, 报价, 爆料, 保湿, 报摊, 报亭, 保险柜, 报业, 包圆, 抱怨, 巴士, 把他们, 北海, 备货, 背篓, 卑南, 背叛, 北齐, 背书, 北宋, 背诵, 卑微, 崩裂, 变丑, 变得, 编的, 变电, 边防, 变过, 变化, 变量, 变慢, 变迁, 辨认, 变弯, 变文, 变相, 编译器, 编译期, 辩证, 编制, 变种, 表姐, 弊病, 别买, 比划, 笔画, 避讳, 闭会, 比较像, 比较想, 碧蓝, 秘鲁, 鼻毛, 饼干, 兵家, 病假, 病苦, 冰糖, 病痛, 并无, 病邪, 病症, 滨海, 滨田, 璧山, 鼻头, 鼻音, 壁纸, 波比, 博茨瓦纳, 拨打, 波兰, 菠萝, 薄命, 泊头, 波形, 不变, 不差, 补偿, 不吵, 不带, 不到的, 不定, 不服, 不敢, 捕捞, 不理, 不良, 不怕, 不爬, 不起, 不骑, 补齐, 不巧, 不敲, 不去, 不取, 不溶性, 不上, 不受, 不收, 不烫, 不休, 不义, 不易, 不应, 不止一, 才出, 才敢, 裁剪, 彩泥, 踩泥, 草甸, 操纵, 测验, 查处, 差的, 查房, 拆除, 产房, 产妇, 长达, 唱的, 长的, 长骨, 长乐区, 敞亮, 偿命, 长跑, 唱片, 唱腔, 长筒袜, 畅销, 长效, 常州, 常驻, 产假, 炒饭, 超前, 抄袭, 超值, 车里, 城池, 乘船, 撑到, 盛饭, 成家, 承天府, 程天赋, 承托, 城西, 诚意, 橙子, 沉积, 趁机, 陈胜, 晨曦, 陈希, 扯远, 赤道, 迟到, 吃了没, 冲进, 憧憬, 宠溺, 充实, 重试, 冲完, 充值, 床上, 穿过, 床位, 船票, 串行, 穿行, 初创, 橱窗, 触底, 厨工, 出汗, 吹干, 初级, 出家, 出借, 触媒, 纯爱, 纯爱, 纯属, 春游, 春雨, 初始, 出售, 出演, 初一, 辞官, 刺杀, 慈禧, 丛书, 撺掇, 搓板, 矬子, 错字, 大二, 打败, 打扮, 大笔, 大便, 大伯, 达博, 大步, 大部, 大葱, 打错, 大的, 大二, 打翻, 大汉, 大河, 代币, 带病, 带刺, 代工, 带回, 贷款, 代理人, 带上, 带着, 岱宗, 大奖, 打卡, 大开眼界, 大口, 搭扣, 大路, 大陆, 大吗, 丹贝, 单飞, 荡漾, 挡雨, 丹皮, 盗采, 倒灌, 导管, 刀郎, 倒数, 盗图, 导向, 到怡, 道义, 大钱, 大全, 大山, 搭讪, 大事, 大世纪, 大使级, 大四, 打他, 大厅, 大爷, 打野, 大一, 大战, 大正, 大众化, 达州, 大专, 得瑟, 电厂, 电感, 店家, 点酒, 点球, 电扇, 店长, 刁斗, 吊杆, 吊兰, 调式, 调转, 地处, 地方菜, 地核, 定案, 定案, 定吧, 定的, 叮叮当当, 顶骨, 定音, 地球化, 的确良, 第十, 第十一, 低俗, 地台, 底蕴, 东城, 东东, 栋梁, 动人, 冬日, 东协, 冬阴功, 动辄, 冬至, 豆苗, 断句, 短剧, 断了, 短路, 断码, 短线, 杜拜, 独白, 杜比, 都柏林, 独处, 嘟嘟, 杜甫, 度过, 顿号, 敦刻尔克, 敦刻尔克, 蹲守, 多变, 多大, 多加, 多件, 多孔, 多为, 多想, 独特性, 独占, 独自, 肚子, 嘟嘴, 峨边, 二房, 而来, 尔雅, 发奋, 法国, 发迹, 发家, 法家, 珐琅, 泛白, 反差, 反衬, 范畴, 反复操作, 妨碍, 翻盖, 房车, 放毒, 芳华, 放生, 翻过, 房屋, 方形, 房源, 防止, 放纵, 泛红, 泛滥, 烦请, 反思, 烦死, 法网, 废柴, 费城, 绯红, 蜚声, 飞升, 肥实, 费时, 废水, 沸水, 匪徒, 飞涨, 分包, 分店, 峰回路转, 丰沛, 奉陪, 丰盛, 风俗, 风向, 风姿绰约, 分会, 分期, 分歧, 分钱, 粉芡, 分校, 佛得角, 父爱, 福安, 父爱, 福安, 复查, 副词, 复发, 服法, 复工, 复古, 负离子, 负粒子, 富农, 福泉, 扶桑, 复试, 服饰, 腐蚀性, 附属, 附体, 福田, 俯卧, 负向, 阜新, 敷衍, 副业, 复议, 附议, 改改, 改好, 盖好, 盖头, 干翻, 干饭, 刚到, 港湾, 干姜, 甘露, 赶路, 敢忘, 赶往, 肝俞穴, 高尔基体, 高材生, 搞成, 高程, 高处, 搞的, 高的, 高尔基体, 高发, 高举, 高居, 告密, 高强, 高桥, 高跷, 高清, 高升, 睾酮, 搞笑, 高效, 高原, 高远, 隔断, 各个, 哥哥, 给他们, 格局, 更爱, 更矮, 更爱, 更矮, 更丑, 更臭, 更厚, 更后, 更优, 更右, 更左, 耕作, 搁置, 革职, 共度, 公害, 攻击, 攻坚, 巩膜, 公顷, 共情, 共青, 公室, 公式, 共性, 公园, 公章, 公正, 苟安, 勾搭, 沟谷, 构建, 狗粮, 够呛, 狗子, 瓜氨酸, 瓜氨酸, 怪癖, 挂马, 光滑, 广袤, 光山, 广域, 管家, 管井, 官媒, 管你, 管他, 管线, 官职, 管制, 挂住, 瓜子, 褂子, 古典, 古国, 规程, 贵的, 轨迹, 鬼片, 归隐, 故伎重演, 顾客, 国宾, 过不, 过度, 果腹, 国漫, 果糖, 过堂, 国营, 过硬, 过早, 过着, 国资, 果子, 骨盆底, 骨痛, 雇员, 海报, 害得, 海底, 海浪, 海陵, 海砂, 海西, 汉城, 汉服, 喊过, 韩国, 哈妮, 哈尼, 含金, 汗颜, 喊冤, 好不, 毫不, 好大, 好事, 好使, 毫无意义, 河边, 喝彩, 河道, 合共, 合乎, 呵护, 黑板, 黑河, 黑乎乎, 黑桃, 核可, 河南, 桁架, 横加, 横拍, 横排, 狠狠地, 很厚, 很后, 很久, 很苦, 很酷, 狠心, 很右, 很有, 合阳, 合页, 何以, 合宜, 合意, 河鱼, 合约, 何在, 合纵, 红茶, 宏碁, 红旗, 洪雅, 后买, 后卖, 后人, 后任, 后卫, 后置, 化成, 画成, 划等号, 画幅, 花环, 淮北, 怀着, 华龙, 换成, 环城, 环创, 幻灯, 换房, 黄历, 黄牌, 簧片, 荒原, 还他, 换位, 环卫, 欢迎, 患者, 换证, 花蕊, 化武, 华夏, 花絮, 华裔, 花子, 互补, 湖底, 回合, 绘画, 会记, 汇集, 回教, 会议, 回忆, 会展, 户籍, 沪江, 婚后, 诨名, 荤素, 伙计, 活力, 火力, 货轮, 火气, 火钳, 火炭, 火星, 获益, 货源, 火烛, 获罪, 胡人, 护士, 互通, 胡同, 呼吸机, 护着, 极爱, 极矮, 甲胺, 甲胺, 假扮, 加班, 夹菜, 价差, 家的, 加的夫, 假发, 价格, 加工, 夹攻, 极爱, 极矮, 加急, 夹击, 家教, 加紧, 加码, 价目, 减吧, 简报, 渐变, 建成, 简称, 减法, 将将, 讲讲, 将就, 讲究, 江米, 讲明, 奖牌, 匠心, 降智, 降至, 僵住, 尖叫, 渐近, 监禁, 健美, 建物, 简约, 健壮, 简装, 剪子, 教案, 茭白, 较白, 交叉, 教导, 缴费, 交锋, 教官, 叫过, 教过, 教会, 较会, 交货, 脚尖, 较贱, 较劲, 较量, 搅乱, 娇嫩, 较嫩, 脚上, 较上, 叫停, 教头, 教研, 教养, 焦躁, 教主, 焦灼, 轿子, 饺子, 叫做, 较左, 加蓬, 家人, 假使, 驾驶, 家乡, 加载, 夹住, 几百, 极白, 即便, 基层, 机床, 基地, 极低, 激动, 极端, 挤兑, 洁白, 解绑, 捷豹, 结冰, 接单, 接的, 揭发, 解法, 秸秆, 结构型, 结构性, 解惑, 借鉴, 结局, 杰拉, 解谜游戏, 街区, 接替, 阶梯, 借条, 界限, 皆因, 结账, 技法, 激发, 积分, 忌恨, 记恨, 季候, 极厚, 极后, 几件, 季节, 季节性, 基金, 寂静, 急救, 几句, 几块, 极了, 积累, 蓟马, 挤满, 极难, 济南, 近地, 紧盯, 静安, 静安, 敬拜, 京城, 京东, 惊动, 警服, 靖江, 精力, 经历, 仅供, 进攻, 静态, 警惕, 惊喜, 惊吓, 竞选, 精选, 敬意, 精装, 进化, 禁酒, 金翎, 金陵, 仅凭, 仅剩, 晋升, 近视, 紧缩, 今昔, 禁烟, 进言, 紧要, 金鱼, 鸡排, 稷山, 鸡汤, 久保, 就被, 酒杯, 救兵, 酒菜, 韭菜, 九点, 酒店, 舅父, 酒馆, 救护, 酒壶, 救济, 就减, 就买, 就拿, 就那, 就你, 九千, 就我, 久已, 就医, 九一一, 九章, 九只, 就只, 就职, 酒庄, 几万, 吉祥, 绩效, 机要, 纪要, 急躁, 几张, 记者, 集中, 几周, 几幢, 集资, 机组, 几座, 极左, 聚氨酯, 卷子, 巨变, 聚变, 绝命, 觉悟, 焗饭, 举火, 居家, 聚聚, 骏马, 聚饮, 龃龉, 举重, 咖啡师, 开吧, 开房, 开放, 开胶, 凯里, 凯撒大帝, 开线, 抗震, 看透, 考场, 烤焦, 考期, 卡司, 课本, 可变, 可加, 客家, 可就, 磕磕巴巴, 克利夫兰, 克隆, 科氏力, 客栈, 克制, 可知, 空洞, 孔雀, 扣动, 口技, 抠门, 狂野, 亏缺, 扩音器, 拉黑他, 来电, 莱特, 懒得, 蓝的, 浪迹, 蓝鲸, 栏目, 蓝图, 老二, 老兵, 老城, 老弟, 老二, 老茧, 老妈, 老母, 老人斑, 劳神, 老杨, 老友, 牢狱, 邋遢, 雷电, 肋骨, 雷射, 雷子, 冷却剂, 李敖, 里奥, 连笔, 脸部, 两倍, 两方, 梁山, 凉亭, 两万, 良渚, 连环, 连襟, 联通, 李冰, 猎头, 立法院, 李广, 里贾纳, 李逵, 理亏, 林冰, 淋病, 林场, 灵宝, 凌乱不堪, 领跑, 令他, 令他们, 领先, 领养, 另有, 零嘴, 邻家, 鳞甲, 临沂, 林荫大道, 厉声, 流程, 留成, 流放, 硫化, 硫磺, 榴莲, 琉球国, 流言蜚语, 李燕, 李洋, 溧阳, 利爪, 例证, 力争, 例子, 粒子, 龙船, 龙岗, 陇南, 隆中, 隆重, 楼市, 路痴, 路基, 轮胎, 螺钉, 罗拉, 萝莉控, 罗马, 螺丝, 啰嗦, 露宿, 芦苇, 录像, 路向, 旅途, 旅行, 抹布, 马步, 买吧, 卖惨, 买的, 买家, 买了没, 买吗, 买没, 买账, 麻辣, 马力, 马里, 芒草, 蛮力, 埋怨, 毛肚, 毛巾, 毛料, 茂名, 冒头, 矛头, 码头, 马头, 马衔, 马月, 马约, 蚂蚱, 每步, 每部, 美钞, 没定, 没订, 没发, 没法, 每逢, 没讲, 没降, 没买, 没卖, 妹妹, 每每, 美妙, 眉山, 美声, 没睡, 没头, 眉头, 每晚, 没完, 美味, 没想, 美誉, 每张, 没涨, 妹子, 孟轲, 朦胧, 面馆, 面纱, 庙宇, 弥补, 米国, 密林, 迷路, 民风, 明初, 冥界, 明确地, 明确的, 名为, 名位, 民宿, 米奇, 密探, 迷雾, 密支那, 墨迹, 墨江, 摩羯, 魔戒, 默默, 默念, 摩丝, 牟取, 谋取, 莫言, 模板, 木桶, 那不, 那部, 奶昔, 那拉, 哪里, 南半, 难办, 南岔, 难度, 哪能, 南非, 南丰, 南竿, 男孩, 南极, 南京, 南开, 难买, 脑裂, 那时, 那是, 纳税, 那一刻, 那一片, 内爆, 内积, 年资, 尿痛, 你把, 你爸, 逆反, 你高, 你和他, 你和她, 宁德, 泥沙, 牛百叶, 牛了, 牛一, 逆行, 你也, 你爷, 你这, 弄得, 女声, 女生, 排版, 排除, 拍的, 排放, 拍过, 拍了, 派遣, 拍照, 牌照, 盘古, 跑到, 跑吗, 跑马, 泡泡糖, 泡汤, 陪笑, 捧红, 癖好, 噼里啪啦, 拼词, 频次, 品读, 平方, 平滑, 平话, 平江, 评判, 平山, 萍乡, 评语, 品位, 品味, 贫铀, 破旧, 脯氨酸, 脯氨酸, 蒲包, 莆田, 埔心, 铺子, 迁安, 迁安, 铅笔, 前尘, 前翅, 签到, 欠费, 强风, 羟脯氨酸, 羟脯氨酸, 抢先, 抢占, 潜江, 前倾, 前任, 浅水, 潜水, 潜艇, 前行, 前一, 迁移, 前兆, 前者, 巧了, 敲门, 七步诗, 岂不是, 切忌, 切记, 七份, 气氛, 乞丐, 齐国, 企划, 脐静脉, 起立, 骑楼, 起码, 骑马, 凄美, 起名, 情报, 清册, 情敌, 轻浮, 清高, 请教, 清亮, 清凉, 清零, 青柠, 氢气, 轻纱, 情势, 请示, 请他, 青苔, 清谈, 晴天, 请勿, 清新, 情形, 清醒, 轻易, 青衣, 青云, 清蒸, 轻症, 情状, 轻装, 亲和力, 亲亲, 齐全, 气人, 乞讨, 七条, 起跳, 秋千, 奇效, 汽修, 启用, 起用, 欺诈, 七只, 岂止, 气质, 妻子, 棋子, 全场, 全程, 拳脚, 权利, 权利人, 全是, 全试, 全套, 权位, 权威, 全无, 全职, 确诊, 缺阵, 屈服, 区间, 去买, 去哪, 躯壳, 去睡, 取水, 躯体, 取走, 让他干, 让他做, 热风, 热河, 忍吧, 壬辰, 人工授精, 人马, 认吗, 人面, 仁义, 任意, 热源, 日式, 融化, 溶质, 入股, 乳胶, 入境, 乳母, 弱点, 如许, 入住, 入座, 萨拉, 三份, 三分, 散开, 三沙, 三鲜, 色斑, 沙河, 沙门, 纱门, 山包, 山本, 伤悲, 上乘, 商城, 山歌, 上古, 上路, 上市, 伤势, 上述, 闪过, 尚未, 上午, 上线, 上限, 山姆, 山区, 闪烁其词, 山竹, 韶关, 少将, 少量, 少尿, 烧钱, 少校, 少许, 烧纸, 杀他, 沙县, 傻眼, 谁叫你, 谁教你, 身板, 沈北, 身高, 盛大, 圣多明各, 生教, 圣卢西亚, 生疏, 省心, 升学, 神经嵴, 深静脉, 神庙, 深色, 神神叨叨, 伸手, 深受, 神态, 身亡, 身为, 深意, 慎重, 摄像机, 设宴, 食安, 十二, 食安, 是吧, 十倍, 食补, 使出, 试错, 十二, 释放, 石斛, 实惠, 时间表, 视角, 十九, 示例代码, 十六, 侍女, 适配, 事权, 十全, 失声, 师生, 失手, 十四, 石涛, 世外, 室外, 食物, 实效, 时效, 实验, 实验性, 十一, 实证, 市政, 十足, 失足, 手办, 受保人, 手边, 受挫, 瘦的, 首付, 受雇, 受过, 手脚, 收紧, 收进, 瘦了, 受命, 寿命, 首任, 寿堂, 首推, 手札, 帅的, 甩掉, 曙光, 水稻, 睡到, 税法, 水果, 谁叫你, 谁教你, 水面, 睡眠, 水墨, 水幕, 水母, 睡前, 水生, 税务局, 水下, 睡下, 水性, 睡醒, 树懒, 顺眼, 硕士, 说是, 蜀山, 熟睡, 树下, 书香门第, 束腰, 树荫, 输赢, 赎罪, 丝氨酸, 丝氨酸, 四方, 四份, 四分, 四海, 四会, 司机, 死机, 四角, 撕开, 司空, 私立, 私密, 四起, 死期, 四十, 思想, 四只, 四肢, 松动, 耸动, 送人, 松子, 蒜泥, 俗称, 速成, 绥靖, 岁末, 随他去, 随行, 随缘, 宿命, 孙怡, 损益, 索道, 索契, 所属, 苏萨, 塑身, 苏醒, 拓本, 他不行, 他干的, 他哥, 她哥, 踏歌, 他黑, 太暗, 泰安, 台秤, 太夫, 太富, 太会, 太灰, 钛灰, 太极, 太美, 台山市, 泰晤士, 泰晤士河, 台下, 太下, 太爷, 台中, 台座, 太左, 他俩, 她俩, 他们俩, 她们俩, 他们说, 他奶, 她奶, 她男, 探案, 躺平, 躺下, 唐寅, 探勘, 叹口气, 摊牌, 探伤, 贪玩, 逃犯, 套票, 淘气, 叨扰, 桃树, 他强, 他穷, 他人, 她人, 他手, 他帅, 他说的, 他忘了, 他也, 他爷, 她爷, 特爱, 特矮, 特爱, 特矮, 特厚, 特后, 特会, 特惠, 特小, 特效, 田东县, 天翻地覆, 天宫, 田径, 天亮, 天棚, 天王, 跳得, 跳的, 调理, 挑唆, 提灯, 贴画, 铁甲, 帖木儿, 帖木儿, 贴士, 提了, 涕零, 挺丑, 听后, 停机, 停水, 听完, 厅长, 汀州, 提琴, 体坛, 体香, 通报, 通达, 通风, 童工, 同行, 统建, 同乐, 同名, 童年, 同上, 通商, 同堂, 同行, 统御, 童真, 投保, 头孢他啶, 投靠, 透气, 头衔, 凸版, 图版, 土地徵, 涂改, 推倒, 退的, 退货, 推手, 颓唐, 推脱, 推移, 退役, 豚鼠, 脱欧, 脱机, 脱欧, 驼色, 妥帖, 妥贴, 脱销, 唾液, 凸起, 涂炭, 图瓦卢, 图文, 徒长, 外部链接, 外貌协会, 外泄, 网吧, 望城, 王充, 王储, 王道, 王虹, 网红, 忘家, 王家, 王母, 枉然, 网上, 往事, 忘事, 顽固, 妄想, 望月, 王者, 玩家, 万千, 完胜, 卫报, 胃病, 微尘, 围城, 未成, 未定, 卫东, 潍坊, 微风, 未果, 畏惧, 微克, 威力, 威武, 威胁, 卫星, 伟业, 唯有, 未有, 违章, 温饱, 文联, 文人, 问人, 闻声, 温室, 问问, 闻闻, 问问看, 闻闻看, 温馨, 问心, 文职, 文中, 稳重, 我把, 我爸, 蜗居, 握拳, 我收, 握手, 我也, 我爷, 午安, 午安, 无毒, 无缝, 无感, 雾化, 物件, 无尽, 污蔑, 五十, 午睡, 无水, 无糖, 舞厅, 武侠, 无邪, 无需, 无氧, 物业, 五一, 无语, 物种, 屋子, 无罪, 下班, 下功夫, 下课, 馅饼, 香菜, 香椿, 相待, 向东, 相仿, 想喝, 香火, 想家, 香蕉, 橡胶垫, 详解, 相聚, 响亮, 相片, 香山, 湘潭, 象限, 湘绣, 象牙, 襄阳, 相遇, 相撞, 贤惠, 显灵, 先买, 先卖, 闲情, 现任, 闲人, 闲谈, 险滩, 先要, 险要, 先祖, 小贝, 小病, 小菜, 小店, 小豆, 小姑, 小河, 销魂, 小脚, 小名, 小强, 萧蔷, 小球, 小沈, 小王, 校招, 消肿, 小酌, 下士, 夏装, 写吧, 写到, 鞋底, 亵渎, 协和, 邪教, 写了, 写吗, 歇斯底里, 西非, 细化, 希拉里, 席拉利, 西凉, 心安, 心爱, 新店, 心扉, 信封, 心肝, 星际, 姓名, 形势, 形式, 行书, 新规, 星星, 兴业, 心肌, 新晋, 新几内亚, 心率, 新奇, 新桥, 心思, 心死, 息怒, 凶器, 胸腔, 胸罩, 西皮, 吸入, 吸水, 西乡, 夕阳, 旋光, 宣教士, 选题, 悬疑, 学历, 雪梨, 血清蛋白, 血清素, 雪人, 雪影, 许可, 逊克, 寻人启事, 徐总, 雅典, 亚丁, 丫鬟, 亚麻籽油, 延安, 沿岸, 延安, 沿岸, 眼袋, 严防, 养病, 央行, 羊角, 养料, 阳明, 央视, 仰天, 羊油, 咽喉, 烟花, 演讲, 眼眉, 眼目, 眼圈, 言泉, 芫荽, 燕窝, 眼下, 眼线, 言行, 言语, 眼罩, 要到, 要道, 要和, 要喝, 腰间, 要领, 妖魔, 要摸, 妖孽, 要甜, 要舔, 腰斩, 要站, 腰子, 要做, 要坐, 亚齐, 压线, 押韵, 雅正, 夜班, 夜叉, 液滴, 夜店, 夜间, 夜景, 也门, 爷们, 椰蓉, 野兽, 耶稣会士, 夜晚, 野味, 叶问, 夜莺, 议案, 一杯, 椅背, 一波, 衣钵, 一场, 一处, 移除, 依从, 已从, 一道, 移到, 一栋, 移动, 已发布, 一贯, 已关闭, 一会, 疑惑, 一讲, 一角, 衣角, 一家子, 一句, 依靠, 倚靠, 以来, 依赖, 一览, 一愣, 一脸, 异亮氨酸, 异亮氨酸, 衣领, 一流, 一楼, 遗漏, 溢美之词, 一秒, 疫苗, 阴暗, 音符, 硬撑, 硬的, 赢得, 莺歌, 荧光素, 英国, 应尽, 英明, 因公, 硬派, 硬伤, 影视, 营收, 鹰潭, 引脚, 阴茎, 引燃, 隐式, 饮食, 饮水, 印太, 隐血, 隐隐, 引用, 因缘, 印证, 以强凌弱, 一曲, 一扇, 一说, 已说, 意外, 一万, 已完成, 义务兵, 一席话, 一心, 依循, 一夜, 一页, 已用, 宜于, 抑郁, 意蕴, 一张, 一章, 用尽, 涌入, 用心, 有备, 有悖, 有差, 有的, 有点, 右舵, 有光, 有何, 诱惑, 油价, 有理性, 又没, 有没, 有趣, 悠然, 忧伤, 有神, 由他去, 游艇, 幼童, 游玩, 有无, 游戏, 有效率, 有希望, 游戏王, 友谊, 又有, 犹豫, 由于, 由着他, 有种, 游走, 冤案, 冤案, 原价, 元山, 原生, 远藤, 圆通, 原图, 圆舞, 原有, 缘由, 原子, 院子, 远足, 语病, 玉成, 月底, 越过, 月季, 越级, 越剧, 月龄, 越南, 越文, 月薪, 乐章, 语法, 鱼缸, 雨果, 于洪, 雨湖, 瑜伽, 愚昧, 裕美, 育苗, 晕动病, 蕴含, 蕴涵, 晕死, 云台, 浴袍, 雨声, 与他, 鱼丸, 预习, 语序, 育有, 咋会, 在哪里, 在那里, 在线, 在意, 再有, 在有, 咋想, 铡刀, 诈唬, 摘记, 长官, 丈量, 仗义, 张总, 战绩, 占据, 战局, 着花, 招数, 招摇, 照耀, 这会, 这回, 真爱, 真矮, 真丑, 真愁, 真臭, 真短, 诊断, 针法, 整饬, 正的, 征地, 争锋, 整风, 政府, 整副, 整幅, 整件, 整间, 证件, 睁开, 郑码, 整面, 正面, 正品, 整瓶, 正平, 整容, 整数, 证书, 珍贵, 真贵, 整形, 整夜, 政治, 整只, 政治化, 整幢, 症状, 镇海, 真腊, 真辣, 真是, 珍惜, 珍重, 珍珠岩, 真珠岩, 这一首, 褶子, 制霸, 支撑, 职称, 指代, 值得, 制定好, 制定了, 制度, 之多, 至多, 执法, 指法, 之光, 酯化, 知觉, 值类型, 之美, 质谱, 之气, 制取, 植入, 置身, 指示灯, 指纹, 植物, 职务, 窒息, 支线, 直线, 职衔, 之心, 指责, 职责, 蜘蛛, 中北, 中标, 重病, 忠臣, 中毒, 中缝, 中风, 中级, 中介, 仲尼, 中水, 重水, 中兴, 中学, 中原, 重症, 周而复, 周长, 周而复, 周书, 周扬, 转递, 装逼, 专辑, 转录, 赚钱, 转圈, 专人, 转正, 住处, 主次, 猪肚, 祝福, 猪肝, 诸葛, 追回, 追星, 赘婿, 住了, 著录, 侏罗, 桌边, 猪排, 煮熟, 主体, 主题, 主语, 逐玉, 自成, 自称, 自大, 自打, 子宫, 字画, 自毁, 自理, 自立, 自欺, 恣情, 紫檀, 滋味, 自慰, 自行, 自证, 资政, 自重, 辎重, 自传, 自转, 纵深, 纵身, 揍他, 祖传, 祖坟, 最爱, 最矮, 最爱, 最矮, 最后一站, 嘴尖, 最贱, 最久, 醉酒, 嘴上, 最上, 最为, 最尾, 最右, 最有, 组建, 足见, 作答, 做大, 做东, 做过, 左键, 佐料, 做吗, 作文, 做主, 祖屋, 组织, 租住).
+爱爱	愛愛	0.144	ai'ai	exact_rank	0.131
+埃德蒙顿	埃德蒙頓	0.193	aidemengdun	exact_rank
+挨个	挨個	0.688	aige	exact_rank	0.610
+爱国	愛國	0.701	aiguo	exact_rank	0.911
+哀家	哀家	0.383	aijia	exact_rank
+爱丽丝	愛麗絲	0.354	ailisi	exact_rank	0.420
+爱买	愛買	0.701	aimai	exact_rank
+爱犬	愛犬	0.849	aiquan	exact_rank
+艾条	艾條	0.701	aitiao	exact_rank
+艾叶	艾葉	0.281	aiye	exact_rank
+阿鲁巴	阿魯巴	0.428	aluba	exact_rank	0.678
+安保	安保	0.322	anbao	exact_rank
+鹌鹑	鵪鶉	0.441	anchun	exact_rank
+安东	安東	0.281	andong	exact_rank
+暗合	暗合	0.349	anhe	exact_rank	0.427
+按揭	按揭	0.517	anjie	exact_rank	0.349
+暗恋	暗戀	0.529	anlian	exact_rank	0.521
+安那罕	安那罕	0.659	annahan	exact_rank	0.641
+傲视	傲視	0.376	aoshi	exact_rank	0.440
+芭比	芭比	0.890	babi	exact_rank	0.484
+巴布	巴布	0.677	babu	exact_rank
+八方	八方	0.421	bafang	exact_rank
+八份	八份	0.999	bafen	exact_rank
+八分	八分	1.000	bafen	exact_rank
+把关	把關	0.629	baguan	exact_rank	0.616
+百合	百合	0.402	baihe	exact_rank	0.323
+白了	白了	0.701	baile	exact_rank	0.420
+白领	白領	0.601	bailing	exact_rank	0.598
+摆拍	擺拍	0.175	baipai	exact_rank	0.202
+白起	白起	0.504	baiqi	exact_rank
+白沙	白沙	0.281	baisha	exact_rank
+白糖	白糖	0.561	baitang	exact_rank
+败血症	敗血症	0.630	baixuezheng	exact_rank	0.814
+白夜	白夜	0.607	baiye	exact_rank	0.655
+白宇	白宇	0.999	baiyu	exact_rank	0.663
+白玉	白玉	1.000	baiyu	exact_rank	0.664
+拔尖	拔尖	0.421	bajian	exact_rank	0.969
+巴克	巴克	0.894	bake	exact_rank	0.753
+巴拉	巴拉	0.520	bala	exact_rank	0.357
+芭蕾	芭蕾	0.701	balei	exact_rank	1.000
+巴黎	巴黎	0.691	bali	exact_rank	0.688
+搬到	搬到	0.887	bandao	exact_rank	0.857
+半分	半分	0.701	banfen	exact_rank
+拌和	拌和	0.701	banhuo	exact_rank
+半旗	半旗	0.281	banqi	exact_rank
+班上	班上	0.877	banshang	exact_rank
+版主	版主	0.329	banzhu	exact_rank
+保安	保安	0.637	bao'an	exact_rank	0.734
+保安	保安	0.637	baoan	exact_rank	0.734
+宝宝	寶寶	0.561	baobao	exact_rank
+保藏	保藏	0.733	baocang	exact_rank	0.764
+爆炒	爆炒	0.939	baochao	exact_rank
+报仇	報仇	0.999	baochou	exact_rank
+报酬	報酬	1.000	baochou	exact_rank
+爆出	爆出	0.281	baochu	exact_rank
+包袱	包袱	0.999	baofu	exact_rank
+报复	報復	1.000	baofu	exact_rank
+包谷	包穀	0.471	baogu	exact_rank	0.516
+宝鸡	寶雞	0.495	baoji	exact_rank	0.465
+报价	報價	0.938	baojia	exact_rank	0.950
+爆料	爆料	0.380	baoliao	exact_rank
+保湿	保濕	0.457	baoshi	exact_rank	0.744
+报摊	報攤	0.338	baotan	exact_rank	0.424
+报亭	報亭	0.300	baoting	exact_rank	0.355
+保险柜	保險櫃	0.781	baoxiangui	exact_rank	0.884
+报业	報業	0.441	baoye	exact_rank
+包圆	包圓	0.999	baoyuan	exact_rank
+抱怨	抱怨	1.000	baoyuan	exact_rank
+巴士	巴士	0.761	bashi	exact_rank	0.576
+把他们	把他們	0.281	batamen	exact_rank
+北海	北海	0.998	beihai	exact_rank	0.975
+备货	備貨	0.561	beihuo	exact_rank
+背篓	背簍	0.361	beilou	exact_rank	0.424
+卑南	卑南	0.524	beinan	exact_rank	0.584
+背叛	背叛	0.281	beipan	exact_rank
+北齐	北齊	0.711	beiqi	exact_rank	0.257
+背书	背書	0.561	beishu	exact_rank
+北宋	北宋	0.999	beisong	exact_rank
+背诵	背誦	1.000	beisong	exact_rank
+卑微	卑微	0.682	beiwei	exact_rank	0.719
+崩裂	崩裂	0.923	benglie	exact_rank
+变丑	變醜	0.701	bianchou	exact_rank	0.700
+变得	變得	1.000	biande	exact_rank
+编的	編的	0.999	biande	exact_rank
+变电	變電	0.281	biandian	exact_rank
+边防	邊防	0.701	bianfang	exact_rank	0.825
+变过	變過	0.701	bianguo	exact_rank
+变化	變化	0.701	bianhua	exact_rank	0.700
+变量	變量	0.701	bianliang	exact_rank	1.000
+变慢	變慢	0.701	bianman	exact_rank
+变迁	變遷	0.701	bianqian	exact_rank	1.000
+辨认	辨認	0.701	bianren	exact_rank	1.000
+变弯	變彎	0.701	bianwan	exact_rank
+变文	變文	0.701	bianwen	exact_rank
+变相	變相	0.701	bianxiang	exact_rank
+编译器	編譯器	1.000	bianyiqi	exact_rank
+编译期	編譯期	0.999	bianyiqi	exact_rank
+辩证	辯證	0.872	bianzheng	exact_rank
+编制	編制	0.701	bianzhi	exact_rank	0.821
+变种	變種	0.534	bianzhong	exact_rank	0.579
+表姐	表姐	0.283	biaojie	exact_rank	0.340
+弊病	弊病	0.441	bibing	exact_rank
+别买	別買	0.701	biemai	exact_rank
+比划	比劃	0.999	bihua	exact_rank
+笔画	筆畫	1.000	bihua	exact_rank
+避讳	避諱	1.000	bihui	exact_rank
+闭会	閉會	0.999	bihui	exact_rank
+比较像	比較像	1.000	bijiaoxiang	exact_rank
+比较想	比較想	0.999	bijiaoxiang	exact_rank
+碧蓝	碧藍	0.899	bilan	exact_rank
+秘鲁	秘魯	0.583	bilu	exact_rank	0.761
+鼻毛	鼻毛	0.284	bimao	exact_rank	0.442
+饼干	餅乾	0.441	binggan	exact_rank
+兵家	兵家	0.999	bingjia	exact_rank
+病假	病假	1.000	bingjia	exact_rank
+病苦	病苦	0.281	bingku	exact_rank
+冰糖	冰糖	0.313	bingtang	exact_rank	0.333
+病痛	病痛	0.776	bingtong	exact_rank
+并无	並無	0.867	bingwu	exact_rank	0.917
+病邪	病邪	0.419	bingxie	exact_rank	0.418
+病症	病症	0.425	bingzheng	exact_rank	0.410
+滨海	濱海	0.872	binhai	exact_rank	0.884
+滨田	濱田	0.207	bintian	exact_rank
+璧山	璧山	0.465	bishan	exact_rank	0.535
+鼻头	鼻頭	0.550	bitou	exact_rank	0.505
+鼻音	鼻音	0.344	biyin	exact_rank	0.298
+壁纸	壁紙	0.447	bizhi	exact_rank	0.436
+波比	波比	0.561	bobi	exact_rank
+博茨瓦纳	博茨瓦納	0.596	bociwana	exact_rank	0.650
+拨打	撥打	0.977	boda	exact_rank	0.982
+波兰	波蘭	0.281	bolan	exact_rank
+菠萝	菠蘿	0.930	boluo	exact_rank	0.926
+薄命	薄命	0.545	boming	exact_rank
+泊头	泊頭	1.000	botou	exact_rank
+波形	波形	0.741	boxing	exact_rank
+不变	不變	0.870	bubian	exact_rank	0.834
+不差	不差	0.701	bucha	exact_rank
+补偿	補償	0.281	buchang	exact_rank
+不吵	不吵	0.701	buchao	exact_rank
+不带	不帶	0.701	budai	exact_rank
+不到的	不到的	0.682	budaode	exact_rank	0.851
+不定	不定	0.281	buding	exact_rank
+不服	不服	0.882	bufu	exact_rank
+不敢	不敢	0.281	bugan	exact_rank
+捕捞	捕撈	0.915	bulao	exact_rank
+不理	不理	0.900	buli	exact_rank
+不良	不良	0.701	buliang	exact_rank
+不怕	不怕	1.000	bupa	exact_rank
+不爬	不爬	0.999	bupa	exact_rank
+不起	不起	1.000	buqi	exact_rank
+不骑	不騎	0.999	buqi	exact_rank
+补齐	補齊	0.998	buqi	exact_rank
+不巧	不巧	1.000	buqiao	exact_rank
+不敲	不敲	0.999	buqiao	exact_rank
+不去	不去	1.000	buqu	exact_rank
+不取	不取	0.999	buqu	exact_rank
+不溶性	不溶性	0.661	burongxing	exact_rank	0.643
+不上	不上	0.701	bushang	exact_rank	0.700
+不受	不受	1.000	bushou	exact_rank
+不收	不收	0.999	bushou	exact_rank
+不烫	不燙	0.701	butang	exact_rank
+不休	不休	0.882	buxiu	exact_rank	0.788
+不义	不義	0.999	buyi	exact_rank
+不易	不易	1.000	buyi	exact_rank
+不应	不應	0.281	buying	exact_rank
+不止一	不止一	0.720	buzhiyi	exact_rank	0.702
+才出	才出	0.701	caichu	exact_rank
+才敢	才敢	0.429	caigan	exact_rank	0.483
+裁剪	裁剪	0.772	caijian	exact_rank	0.690
+彩泥	彩泥	1.000	caini	exact_rank
+踩泥	踩泥	0.999	caini	exact_rank
+草甸	草甸	0.658	caodian	exact_rank
+操纵	操縱	0.281	caozong	exact_rank
+测验	測驗	0.281	ceyan	exact_rank
+查处	查處	0.701	chachu	exact_rank
+差的	差的	0.701	chade	exact_rank
+查房	查房	0.485	chafang	exact_rank	0.466
+拆除	拆除	0.701	chaichu	exact_rank
+产房	產房	0.456	chanfang	exact_rank	0.431
+产妇	產婦	0.732	chanfu	exact_rank	0.959
+长达	長達	0.453	changda	exact_rank
+唱的	唱的	0.999	changde	exact_rank
+长的	長的	1.000	changde	exact_rank
+长骨	長骨	0.431	changgu	exact_rank
+长乐区	長樂區	0.621	changlequ	exact_rank
+敞亮	敞亮	0.360	changliang	exact_rank
+偿命	償命	0.774	changming	exact_rank	0.801
+长跑	長跑	0.661	changpao	exact_rank	0.643
+唱片	唱片	0.909	changpian	exact_rank	0.898
+唱腔	唱腔	0.500	changqiang	exact_rank	0.450
+长筒袜	長筒襪	0.408	changtongwa	exact_rank	0.391
+畅销	暢銷	1.000	changxiao	exact_rank
+长效	長效	0.999	changxiao	exact_rank
+常州	常州	0.566	changzhou	exact_rank	0.616
+常驻	常駐	0.798	changzhu	exact_rank	0.824
+产假	產假	0.372	chanjia	exact_rank	0.415
+炒饭	炒飯	0.488	chaofan	exact_rank	0.530
+超前	超前	0.281	chaoqian	exact_rank
+抄袭	抄襲	0.720	chaoxi	exact_rank	0.726
+超值	超值	0.453	chaozhi	exact_rank
+车里	車裡	0.606	cheli	exact_rank	0.822
+城池	城池	0.783	chengchi	exact_rank	0.776
+乘船	乘船	0.688	chengchuan	exact_rank
+撑到	撐到	0.836	chengdao	exact_rank	0.782
+盛饭	盛飯	0.909	chengfan	exact_rank	0.901
+成家	成家	0.514	chengjia	exact_rank	0.468
+承天府	承天府	0.701	chengtianfu	exact_rank	1.000
+程天赋	程天賦	0.700	chengtianfu	exact_rank	0.999
+承托	承托	0.617	chengtuo	exact_rank	0.590
+城西	城西	0.996	chengxi	exact_rank	0.990
+诚意	誠意	0.568	chengyi	exact_rank	0.586
+橙子	橙子	0.986	chengzi	exact_rank	0.561
+沉积	沉積	0.999	chenji	exact_rank
+趁机	趁機	1.000	chenji	exact_rank
+陈胜	陳勝	0.701	chensheng	exact_rank
+晨曦	晨曦	1.000	chenxi	exact_rank
+陈希	陳希	0.999	chenxi	exact_rank
+扯远	扯遠	0.397	cheyuan	exact_rank	0.386
+赤道	赤道	0.999	chidao	exact_rank
+迟到	遲到	1.000	chidao	exact_rank
+吃了没	吃了沒	0.601	chilemei	exact_rank	0.280
+冲进	衝進	0.430	chongjin	exact_rank	0.362
+憧憬	憧憬	0.772	chongjing	exact_rank
+宠溺	寵溺	0.701	chongni	exact_rank
+充实	充實	1.000	chongshi	exact_rank
+重试	重試	0.999	chongshi	exact_rank
+冲完	衝完	0.135	chongwan	exact_rank
+充值	充值	0.448	chongzhi	exact_rank	0.488
+床上	床上	0.281	chuangshang	exact_rank
+穿过	穿過	0.701	chuanguo	exact_rank	1.000
+床位	床位	0.608	chuangwei	exact_rank	1.000
+船票	船票	0.429	chuanpiao	exact_rank	0.376
+串行	串行	0.999	chuanxing	exact_rank
+穿行	穿行	1.000	chuanxing	exact_rank
+初创	初創	0.999	chuchuang	exact_rank
+橱窗	櫥窗	1.000	chuchuang	exact_rank
+触底	觸底	0.281	chudi	exact_rank
+厨工	廚工	0.588	chugong	exact_rank	0.630
+出汗	出汗	0.701	chuhan	exact_rank
+吹干	吹乾	0.561	chuigan	exact_rank
+初级	初級	0.856	chuji	exact_rank	0.832
+出家	出家	0.872	chujia	exact_rank
+出借	出借	0.524	chujie	exact_rank	0.523
+触媒	觸媒	0.701	chumei	exact_rank
+纯爱	純愛	0.277	chun'ai	exact_rank	0.386
+纯爱	純愛	0.277	chunai	exact_rank	0.386
+纯属	純屬	0.929	chunshu	exact_rank	0.937
+春游	春遊	0.899	chunyou	exact_rank
+春雨	春雨	0.588	chunyu	exact_rank	0.657
+初始	初始	0.701	chushi	exact_rank
+出售	出售	0.821	chushou	exact_rank
+出演	出演	0.880	chuyan	exact_rank
+初一	初一	0.789	chuyi	exact_rank
+辞官	辭官	0.453	ciguan	exact_rank	0.561
+刺杀	刺殺	0.757	cisha	exact_rank	0.655
+慈禧	慈禧	0.421	cixi	exact_rank
+丛书	叢書	0.995	congshu	exact_rank	0.993
+撺掇	攛掇	0.745	cuanduo	exact_rank	0.717
+搓板	搓板	0.334	cuoban	exact_rank	0.373
+矬子	矬子	0.371	cuozi	exact_rank	0.999
+错字	錯字	0.372	cuozi	exact_rank	1.000
+大二	大二	0.666	da'er	exact_rank	0.759
+打败	打敗	0.799	dabai	exact_rank	0.712
+打扮	打扮	0.772	daban	exact_rank
+大笔	大筆	0.701	dabi	exact_rank
+大便	大便	0.701	dabian	exact_rank
+大伯	大伯	1.000	dabo	exact_rank
+达博	達博	0.999	dabo	exact_rank
+大步	大步	1.000	dabu	exact_rank
+大部	大部	0.999	dabu	exact_rank
+大葱	大蔥	0.864	dacong	exact_rank
+打错	打錯	0.701	dacuo	exact_rank
+大的	大的	0.701	dade	exact_rank
+大二	大二	0.666	daer	exact_rank	0.759
+打翻	打翻	0.793	dafan	exact_rank
+大汉	大漢	0.402	dahan	exact_rank	0.648
+大河	大河	0.866	dahe	exact_rank
+代币	代幣	0.279	daibi	exact_rank	0.320
+带病	帶病	0.835	daibing	exact_rank
+带刺	帶刺	0.528	daici	exact_rank	0.533
+代工	代工	0.611	daigong	exact_rank
+带回	帶回	0.701	daihui	exact_rank
+贷款	貸款	0.948	daikuan	exact_rank	0.939
+代理人	代理人	0.381	dailiren	exact_rank	0.654
+带上	帶上	0.701	daishang	exact_rank
+带着	帶著	0.701	daizhe	exact_rank
+岱宗	岱宗	0.281	daizong	exact_rank
+大奖	大獎	0.788	dajiang	exact_rank	0.787
+打卡	打卡	0.281	daka	exact_rank
+大开眼界	大開眼界	0.783	dakaiyanjie	exact_rank
+大口	大口	1.000	dakou	exact_rank
+搭扣	搭扣	0.999	dakou	exact_rank
+大路	大路	0.999	dalu	exact_rank
+大陆	大陸	1.000	dalu	exact_rank
+大吗	大嗎	0.291	dama	exact_rank	0.280
+丹贝	丹貝	0.510	danbei	exact_rank	0.648
+单飞	單飛	0.474	danfei	exact_rank	0.460
+荡漾	盪漾	0.741	dangyang	exact_rank	0.809
+挡雨	擋雨	0.330	dangyu	exact_rank	0.340
+丹皮	丹皮	0.561	danpi	exact_rank
+盗采	盜採	0.496	daocai	exact_rank
+倒灌	倒灌	0.999	daoguan	exact_rank
+导管	導管	1.000	daoguan	exact_rank
+刀郎	刀郎	0.705	daolang	exact_rank
+倒数	倒數	0.444	daoshu	exact_rank	0.479
+盗图	盜圖	0.281	daotu	exact_rank
+导向	導向	0.939	daoxiang	exact_rank	0.949
+到怡	到怡	0.999	daoyi	exact_rank	0.708
+道义	道義	1.000	daoyi	exact_rank	0.709
+大钱	大錢	0.701	daqian	exact_rank
+大全	大全	0.281	daquan	exact_rank	0.989
+大山	大山	1.000	dashan	exact_rank
+搭讪	搭訕	0.999	dashan	exact_rank
+大事	大事	0.887	dashi	exact_rank	0.910
+大世纪	大世紀	0.999	dashiji	exact_rank
+大使级	大使級	1.000	dashiji	exact_rank
+大四	大四	0.823	dasi	exact_rank
+打他	打他	0.701	data	exact_rank
+大厅	大廳	0.977	dating	exact_rank	0.975
+大爷	大爺	1.000	daye	exact_rank
+打野	打野	0.999	daye	exact_rank
+大一	大一	0.701	dayi	exact_rank
+大战	大戰	0.842	dazhan	exact_rank	0.871
+大正	大正	0.575	dazheng	exact_rank	0.532
+大众化	大眾化	0.326	dazhonghua	exact_rank	0.577
+达州	達州	0.321	dazhou	exact_rank	0.360
+大专	大專	0.701	dazhuan	exact_rank	0.495
+得瑟	得瑟	0.427	dese	exact_rank
+电厂	電廠	0.390	dianchang	exact_rank	0.539
+电感	電感	0.522	diangan	exact_rank	0.559
+店家	店家	0.489	dianjia	exact_rank	0.421
+点酒	點酒	0.461	dianjiu	exact_rank
+点球	點球	0.879	dianqiu	exact_rank
+电扇	電扇	0.394	dianshan	exact_rank	0.429
+店长	店長	0.583	dianzhang	exact_rank	0.672
+刁斗	刁斗	0.974	diaodou	exact_rank
+吊杆	吊杆	0.471	diaogan	exact_rank	0.502
+吊兰	吊蘭	0.642	diaolan	exact_rank	0.624
+调式	調式	0.546	diaoshi	exact_rank	0.566
+调转	調轉	0.930	diaozhuan	exact_rank	0.940
+地处	地處	0.880	dichu	exact_rank	0.823
+地方菜	地方菜	0.502	difangcai	exact_rank
+地核	地核	0.842	dihe	exact_rank
+定案	定案	0.441	ding'an	exact_rank
+定案	定案	0.441	dingan	exact_rank
+定吧	定吧	0.281	dingba	exact_rank
+定的	定的	0.281	dingde	exact_rank
+叮叮当当	叮叮噹噹	0.808	dingdingdangdang	exact_rank
+顶骨	頂骨	0.421	dinggu	exact_rank
+定音	定音	0.587	dingyin	exact_rank	0.464
+地球化	地球化	0.557	diqiuhua	exact_rank	0.556
+的确良	的確良	0.513	diqueliang	exact_rank	0.502
+第十	第十	0.581	dishi	exact_rank
+第十一	第十一	0.701	dishiyi	exact_rank
+低俗	低俗	0.811	disu	exact_rank	0.815
+地台	地臺	0.820	ditai	exact_rank	0.803
+底蕴	底蘊	0.419	diyun	exact_rank	0.399
+东城	東城	0.544	dongcheng	exact_rank	0.501
+东东	東東	0.514	dongdong	exact_rank	0.561
+栋梁	棟樑	0.047	dongliang	exact_rank
+动人	動人	0.281	dongren	exact_rank
+冬日	冬日	0.425	dongri	exact_rank
+东协	東協	0.177	dongxie	exact_rank	0.270
+冬阴功	冬陰功	0.288	dongyingong	exact_rank	0.294
+动辄	動輒	0.521	dongzhe	exact_rank	1.000
+冬至	冬至	0.810	dongzhi	exact_rank	0.766
+豆苗	豆苗	0.322	doumiao	exact_rank
+断句	斷句	1.000	duanju	exact_rank
+短剧	短劇	0.999	duanju	exact_rank
+断了	斷了	0.701	duanle	exact_rank
+短路	短路	0.867	duanlu	exact_rank	0.858
+断码	斷碼	0.281	duanma	exact_rank
+短线	短線	0.964	duanxian	exact_rank	0.356
+杜拜	杜拜	0.999	dubai	exact_rank
+独白	獨白	1.000	dubai	exact_rank
+杜比	杜比	0.849	dubi	exact_rank
+都柏林	都柏林	0.871	dubolin	exact_rank	0.869
+独处	獨處	0.715	duchu	exact_rank	0.764
+嘟嘟	嘟嘟	0.561	dudu	exact_rank	0.630
+杜甫	杜甫	0.957	dufu	exact_rank	0.959
+度过	度過	0.701	duguo	exact_rank	0.805
+顿号	頓號	0.281	dunhao	exact_rank
+敦刻尔克	敦刻爾克	0.553	dunke'erke	exact_rank
+敦刻尔克	敦刻爾克	0.553	dunkeerke	exact_rank
+蹲守	蹲守	0.943	dunshou	exact_rank	0.935
+多变	多變	0.742	duobian	exact_rank	0.746
+多大	多大	0.450	duoda	exact_rank
+多加	多加	0.281	duojia	exact_rank
+多件	多件	0.281	duojian	exact_rank
+多孔	多孔	0.691	duokong	exact_rank
+多为	多為	0.281	duowei	exact_rank
+多想	多想	0.281	duoxiang	exact_rank
+独特性	獨特性	0.437	dutexing	exact_rank	0.453
+独占	獨佔	0.575	duzhan	exact_rank
+独自	獨自	0.999	duzi	exact_rank
+肚子	肚子	1.000	duzi	exact_rank
+嘟嘴	嘟嘴	0.281	duzui	exact_rank
+峨边	峨邊	0.199	ebian	exact_rank
+二房	二房	0.635	erfang	exact_rank
+而来	而來	0.786	erlai	exact_rank	0.793
+尔雅	爾雅	0.684	erya	exact_rank
+发奋	發奮	0.539	fafen	exact_rank	0.501
+法国	法國	0.701	faguo	exact_rank
+发迹	發跡	0.621	faji	exact_rank	0.649
+发家	發家	0.045	fajia	exact_rank	1.000
+法家	法家	0.044	fajia	exact_rank	0.999
+珐琅	琺琅	0.628	falang	exact_rank	0.759
+泛白	泛白	0.561	fanbai	exact_rank
+反差	反差	0.701	fancha	exact_rank
+反衬	反襯	0.694	fanchen	exact_rank	0.741
+范畴	範疇	0.973	fanchou	exact_rank
+反复操作	反覆操作	0.571	fanfucaozuo	exact_rank	0.570
+妨碍	妨礙	1.000	fangai	exact_rank
+翻盖	翻蓋	0.999	fangai	exact_rank
+房车	房車	0.426	fangche	exact_rank	0.386
+放毒	放毒	0.441	fangdu	exact_rank
+芳华	芳華	0.774	fanghua	exact_rank
+放生	放生	0.814	fangsheng	exact_rank	0.720
+翻过	翻過	0.933	fanguo	exact_rank	0.836
+房屋	房屋	0.966	fangwu	exact_rank	0.863
+方形	方形	0.301	fangxing	exact_rank
+房源	房源	0.813	fangyuan	exact_rank	0.684
+防止	防止	0.857	fangzhi	exact_rank	0.826
+放纵	放縱	0.281	fangzong	exact_rank
+泛红	泛紅	0.326	fanhong	exact_rank
+泛滥	氾濫	0.281	fanlan	exact_rank
+烦请	煩請	0.428	fanqing	exact_rank	0.508
+反思	反思	1.000	fansi	exact_rank
+烦死	煩死	0.999	fansi	exact_rank
+法网	法網	0.391	fawang	exact_rank	0.662
+废柴	廢柴	0.420	feichai	exact_rank	0.459
+费城	費城	0.417	feicheng	exact_rank
+绯红	緋紅	0.249	feihong	exact_rank	0.482
+蜚声	蜚聲	0.999	feisheng	exact_rank
+飞升	飛昇	1.000	feisheng	exact_rank
+肥实	肥實	0.999	feishi	exact_rank
+费时	費時	1.000	feishi	exact_rank
+废水	廢水	1.000	feishui	exact_rank
+沸水	沸水	0.999	feishui	exact_rank
+匪徒	匪徒	0.553	feitu	exact_rank	0.498
+飞涨	飛漲	0.376	feizhang	exact_rank	0.302
+分包	分包	0.387	fenbao	exact_rank
+分店	分店	0.561	fendian	exact_rank
+峰回路转	峰迴路轉	0.459	fenghuiluzhuan	exact_rank	0.651
+丰沛	豐沛	0.999	fengpei	exact_rank
+奉陪	奉陪	1.000	fengpei	exact_rank
+丰盛	豐盛	0.913	fengsheng	exact_rank	0.895
+风俗	風俗	0.995	fengsu	exact_rank
+风向	風向	0.860	fengxiang	exact_rank	0.501
+风姿绰约	風姿綽約	0.615	fengzichuoyue	exact_rank	0.627
+分会	分會	0.953	fenhui	exact_rank	0.736
+分期	分期	1.000	fenqi	exact_rank
+分歧	分歧	0.999	fenqi	exact_rank
+分钱	分錢	1.000	fenqian	exact_rank
+粉芡	粉芡	0.999	fenqian	exact_rank
+分校	分校	0.753	fenxiao	exact_rank	0.707
+佛得角	佛得角	0.373	fodejiao	exact_rank	0.571
+父爱	父愛	0.420	fu'ai	exact_rank	0.268
+福安	福安	0.362	fu'an	exact_rank	0.383
+父爱	父愛	0.420	fuai	exact_rank	0.268
+福安	福安	0.362	fuan	exact_rank	0.383
+复查	複查	0.335	fucha	exact_rank	0.616
+副词	副詞	0.554	fuci	exact_rank	0.445
+复发	復發	1.000	fufa	exact_rank
+服法	服法	0.999	fufa	exact_rank
+复工	復工	0.428	fugong	exact_rank	0.468
+复古	復古	0.441	fugu	exact_rank	0.425
+负离子	負離子	0.995	fulizi	exact_rank	1.000
+负粒子	負粒子	0.994	fulizi	exact_rank	0.999
+富农	富農	0.614	funong	exact_rank	0.627
+福泉	福泉	0.449	fuquan	exact_rank
+扶桑	扶桑	0.689	fusang	exact_rank	0.627
+复试	複試	1.000	fushi	exact_rank
+服饰	服飾	0.999	fushi	exact_rank
+腐蚀性	腐蝕性	0.641	fushixing	exact_rank	0.666
+附属	附屬	0.790	fushu	exact_rank	0.844
+附体	附體	0.617	futi	exact_rank	0.543
+福田	福田	0.561	futian	exact_rank
+俯卧	俯臥	0.281	fuwo	exact_rank
+负向	負向	0.701	fuxiang	exact_rank
+阜新	阜新	0.636	fuxin	exact_rank	0.650
+敷衍	敷衍	0.692	fuyan	exact_rank	0.693
+副业	副業	0.561	fuye	exact_rank	0.517
+复议	複議	1.000	fuyi	exact_rank
+附议	附議	0.999	fuyi	exact_rank
+改改	改改	0.701	gaigai	exact_rank	0.700
+改好	改好	0.999	gaihao	exact_rank
+盖好	蓋好	1.000	gaihao	exact_rank
+盖头	蓋頭	0.790	gaitou	exact_rank	0.264
+干翻	幹翻	0.999	ganfan	exact_rank
+干饭	乾飯	1.000	ganfan	exact_rank
+刚到	剛到	0.340	gangdao	exact_rank
+港湾	港灣	0.701	gangwan	exact_rank	0.533
+干姜	乾薑	0.529	ganjiang	exact_rank	0.504
+甘露	甘露	0.999	ganlu	exact_rank
+赶路	趕路	1.000	ganlu	exact_rank
+敢忘	敢忘	0.999	ganwang	exact_rank
+赶往	趕往	1.000	ganwang	exact_rank
+肝俞穴	肝俞穴	0.492	ganyuxue	exact_rank
+高尔基体	高爾基體	0.596	gao'erjiti	exact_rank	0.582
+高材生	高材生	0.509	gaocaisheng	exact_rank
+搞成	搞成	1.000	gaocheng	exact_rank
+高程	高程	0.999	gaocheng	exact_rank
+高处	高處	0.701	gaochu	exact_rank
+搞的	搞的	0.999	gaode	exact_rank
+高的	高的	1.000	gaode	exact_rank
+高尔基体	高爾基體	0.596	gaoerjiti	exact_rank	0.582
+高发	高發	0.724	gaofa	exact_rank	0.722
+高举	高舉	1.000	gaoju	exact_rank
+高居	高居	0.999	gaoju	exact_rank
+告密	告密	1.000	gaomi	exact_rank
+高强	高強	0.397	gaoqiang	exact_rank	0.453
+高桥	高橋	1.000	gaoqiao	exact_rank
+高跷	高蹺	0.999	gaoqiao	exact_rank
+高清	高清	0.281	gaoqing	exact_rank
+高升	高升	0.990	gaosheng	exact_rank	0.936
+睾酮	睪酮	0.292	gaotong	exact_rank
+搞笑	搞笑	1.000	gaoxiao	exact_rank
+高效	高效	0.999	gaoxiao	exact_rank
+高原	高原	1.000	gaoyuan	exact_rank	0.894
+高远	高遠	0.999	gaoyuan	exact_rank	0.893
+隔断	隔斷	0.711	geduan	exact_rank	0.710
+各个	各個	0.999	gege	exact_rank
+哥哥	哥哥	1.000	gege	exact_rank
+给他们	給他們	0.801	geitamen	exact_rank
+格局	格局	0.891	geju	exact_rank	0.892
+更爱	更愛	1.000	geng'ai	exact_rank
+更矮	更矮	0.999	geng'ai	exact_rank
+更爱	更愛	1.000	gengai	exact_rank
+更矮	更矮	0.999	gengai	exact_rank
+更丑	更醜	1.000	gengchou	exact_rank
+更臭	更臭	0.999	gengchou	exact_rank
+更厚	更厚	1.000	genghou	exact_rank
+更后	更後	0.999	genghou	exact_rank
+更优	更優	1.000	gengyou	exact_rank
+更右	更右	0.999	gengyou	exact_rank
+更左	更左	0.999	gengzuo	exact_rank
+耕作	耕作	1.000	gengzuo	exact_rank
+搁置	擱置	1.000	gezhi	exact_rank
+革职	革職	0.999	gezhi	exact_rank
+共度	共度	0.670	gongdu	exact_rank	0.628
+公害	公害	0.632	gonghai	exact_rank
+攻击	攻擊	0.701	gongji	exact_rank
+攻坚	攻堅	0.970	gongjian	exact_rank	0.979
+巩膜	鞏膜	0.405	gongmo	exact_rank	0.414
+公顷	公頃	1.000	gongqing	exact_rank
+共情	共情	0.999	gongqing	exact_rank
+共青	共青	0.998	gongqing	exact_rank
+公室	公室	0.999	gongshi	exact_rank
+公式	公式	1.000	gongshi	exact_rank
+共性	共性	0.435	gongxing	exact_rank	0.497
+公园	公園	0.421	gongyuan	exact_rank
+公章	公章	0.873	gongzhang	exact_rank	0.860
+公正	公正	0.785	gongzheng	exact_rank	0.784
+苟安	苟安	0.281	gouan	exact_rank
+勾搭	勾搭	0.701	gouda	exact_rank	0.952
+沟谷	溝谷	0.441	gougu	exact_rank
+构建	構建	0.747	goujian	exact_rank	0.711
+狗粮	狗糧	0.281	gouliang	exact_rank
+够呛	夠嗆	0.701	gouqiang	exact_rank
+狗子	狗子	0.222	gouzi	exact_rank	0.281
+瓜氨酸	瓜氨酸	0.511	gua'ansuan	exact_rank
+瓜氨酸	瓜氨酸	0.511	guaansuan	exact_rank
+怪癖	怪癖	0.498	guaipi	exact_rank
+挂马	掛馬	0.281	guama	exact_rank
+光滑	光滑	0.742	guanghua	exact_rank	0.958
+广袤	廣袤	0.281	guangmao	exact_rank
+光山	光山	0.423	guangshan	exact_rank
+广域	廣域	0.287	guangyu	exact_rank
+管家	管家	0.534	guanjia	exact_rank	0.576
+管井	管井	0.529	guanjing	exact_rank	0.491
+官媒	官媒	0.281	guanmei	exact_rank
+管你	管你	0.701	guanni	exact_rank
+管他	管他	0.701	guanta	exact_rank
+管线	管線	0.581	guanxian	exact_rank
+官职	官職	0.999	guanzhi	exact_rank
+管制	管制	1.000	guanzhi	exact_rank
+挂住	掛住	0.679	guazhu	exact_rank
+瓜子	瓜子	1.000	guazi	exact_rank
+褂子	褂子	0.999	guazi	exact_rank
+古典	古典	0.518	gudian	exact_rank	0.551
+古国	古國	0.561	guguo	exact_rank
+规程	規程	0.849	guicheng	exact_rank
+贵的	貴的	0.701	guide	exact_rank
+轨迹	軌跡	0.978	guiji	exact_rank	0.977
+鬼片	鬼片	0.394	guipian	exact_rank
+归隐	歸隱	0.561	guiyin	exact_rank	0.479
+故伎重演	故伎重演	0.667	gujichongyan	exact_rank	0.675
+顾客	顧客	0.623	guke	exact_rank	0.627
+国宾	國賓	0.453	guobin	exact_rank	0.341
+过不	過不	0.701	guobu	exact_rank
+过度	過度	0.495	guodu	exact_rank
+果腹	果腹	0.512	guofu	exact_rank	0.481
+国漫	國漫	0.701	guoman	exact_rank
+果糖	果糖	1.000	guotang	exact_rank	0.254
+过堂	過堂	0.999	guotang	exact_rank	0.253
+国营	國營	0.999	guoying	exact_rank
+过硬	過硬	1.000	guoying	exact_rank
+过早	過早	0.502	guozao	exact_rank	0.582
+过着	過著	0.281	guozhe	exact_rank
+国资	國資	0.999	guozi	exact_rank
+果子	果子	1.000	guozi	exact_rank
+骨盆底	骨盆底	0.641	gupendi	exact_rank
+骨痛	骨痛	0.505	gutong	exact_rank	0.504
+雇员	僱員	0.779	guyuan	exact_rank	0.774
+海报	海報	0.789	haibao	exact_rank	0.847
+害得	害得	0.427	haide	exact_rank	0.493
+海底	海底	0.701	haidi	exact_rank	0.632
+海浪	海浪	0.316	hailang	exact_rank	0.341
+海陵	海陵	0.329	hailing	exact_rank
+海砂	海砂	0.355	haisha	exact_rank	0.374
+海西	海西	0.701	haixi	exact_rank	0.743
+汉城	漢城	0.481	hancheng	exact_rank	0.426
+汉服	漢服	0.289	hanfu	exact_rank	0.479
+喊过	喊過	0.999	hanguo	exact_rank
+韩国	韓國	1.000	hanguo	exact_rank
+哈妮	哈妮	0.999	hani	exact_rank
+哈尼	哈尼	1.000	hani	exact_rank
+含金	含金	0.196	hanjin	exact_rank	0.202
+汗颜	汗顏	0.541	hanyan	exact_rank	0.545
+喊冤	喊冤	0.888	hanyuan	exact_rank
+好不	好不	1.000	haobu	exact_rank
+毫不	毫不	0.999	haobu	exact_rank
+好大	好大	0.940	haoda	exact_rank	0.955
+好事	好事	1.000	haoshi	exact_rank
+好使	好使	0.999	haoshi	exact_rank
+毫无意义	毫無意義	0.708	haowuyiyi	exact_rank	0.718
+河边	河邊	0.754	hebian	exact_rank	0.753
+喝彩	喝彩	0.717	hecai	exact_rank
+河道	河道	0.823	hedao	exact_rank
+合共	合共	0.417	hegong	exact_rank
+合乎	合乎	0.999	hehu	exact_rank
+呵护	呵護	1.000	hehu	exact_rank
+黑板	黑板	0.699	heiban	exact_rank
+黑河	黑河	0.453	heihe	exact_rank
+黑乎乎	黑乎乎	0.599	heihuhu	exact_rank
+黑桃	黑桃	0.359	heitao	exact_rank	0.360
+核可	核可	0.213	heke	exact_rank	0.243
+河南	河南	0.701	henan	exact_rank
+桁架	桁架	1.000	hengjia	exact_rank
+横加	橫加	0.999	hengjia	exact_rank
+横拍	橫拍	0.999	hengpai	exact_rank
+横排	橫排	1.000	hengpai	exact_rank
+狠狠地	狠狠地	0.665	henhende	exact_rank	0.647
+很厚	很厚	1.000	henhou	exact_rank
+很后	很後	0.999	henhou	exact_rank
+很久	很久	0.701	henjiu	exact_rank	0.700
+很苦	很苦	0.999	henku	exact_rank
+很酷	很酷	1.000	henku	exact_rank
+狠心	狠心	0.701	henxin	exact_rank
+很右	很右	0.999	henyou	exact_rank
+很有	很有	1.000	henyou	exact_rank
+合阳	合陽	0.632	heyang	exact_rank	0.594
+合页	合頁	0.353	heye	exact_rank	0.323
+何以	何以	1.000	heyi	exact_rank
+合宜	合宜	0.999	heyi	exact_rank
+合意	合意	0.998	heyi	exact_rank
+河鱼	河魚	0.621	heyu	exact_rank
+合约	合約	0.627	heyue	exact_rank	0.610
+何在	何在	0.701	hezai	exact_rank
+合纵	合縱	0.281	hezong	exact_rank
+红茶	紅茶	0.281	hongcha	exact_rank
+宏碁	宏碁	0.999	hongqi	exact_rank
+红旗	紅旗	1.000	hongqi	exact_rank
+洪雅	洪雅	0.561	hongya	exact_rank
+后买	後買	1.000	houmai	exact_rank
+后卖	後賣	0.999	houmai	exact_rank
+后人	後人	1.000	houren	exact_rank
+后任	後任	0.999	houren	exact_rank
+后卫	後衛	0.775	houwei	exact_rank	0.734
+后置	後置	0.515	houzhi	exact_rank	0.573
+化成	化成	1.000	huacheng	exact_rank
+画成	畫成	0.999	huacheng	exact_rank
+划等号	劃等號	0.273	huadenghao	exact_rank	0.432
+画幅	畫幅	0.421	huafu	exact_rank	0.716
+花环	花環	0.299	huahuan	exact_rank	0.296
+淮北	淮北	0.517	huaibei	exact_rank	0.428
+怀着	懷著	0.701	huaizhe	exact_rank
+华龙	華龍	0.241	hualong	exact_rank
+换成	換成	1.000	huancheng	exact_rank
+环城	環城	0.999	huancheng	exact_rank
+环创	環創	0.701	huanchuang	exact_rank
+幻灯	幻燈	0.701	huandeng	exact_rank
+换房	換房	0.294	huanfang	exact_rank	0.286
+黄历	黃曆	0.427	huangli	exact_rank	0.524
+黄牌	黃牌	0.882	huangpai	exact_rank	0.972
+簧片	簧片	0.462	huangpian	exact_rank
+荒原	荒原	0.832	huangyuan	exact_rank	0.505
+还他	還他	0.701	huanta	exact_rank
+换位	換位	0.999	huanwei	exact_rank
+环卫	環衛	1.000	huanwei	exact_rank
+欢迎	歡迎	0.281	huanying	exact_rank
+患者	患者	0.701	huanzhe	exact_rank	1.000
+换证	換證	0.383	huanzheng	exact_rank	0.414
+花蕊	花蕊	0.320	huarui	exact_rank	0.385
+化武	化武	0.404	huawu	exact_rank
+华夏	華夏	0.281	huaxia	exact_rank
+花絮	花絮	0.561	huaxu	exact_rank
+华裔	華裔	0.334	huayi	exact_rank	0.282
+花子	花子	0.561	huazi	exact_rank
+互补	互補	0.401	hubu	exact_rank	0.340
+湖底	湖底	0.605	hudi	exact_rank
+回合	回合	0.882	huihe	exact_rank
+绘画	繪畫	0.490	huihua	exact_rank	0.435
+会记	會記	0.999	huiji	exact_rank
+汇集	彙集	1.000	huiji	exact_rank
+回教	回教	0.346	huijiao	exact_rank
+会议	會議	0.999	huiyi	exact_rank
+回忆	回憶	1.000	huiyi	exact_rank
+会展	會展	0.485	huizhan	exact_rank	0.431
+户籍	戶籍	0.287	huji	exact_rank
+沪江	滬江	0.557	hujiang	exact_rank	0.444
+婚后	婚後	0.624	hunhou	exact_rank	0.636
+诨名	諢名	0.386	hunming	exact_rank	0.398
+荤素	葷素	0.521	hunsu	exact_rank	0.440
+伙计	夥計	0.786	huoji	exact_rank
+活力	活力	1.000	huoli	exact_rank
+火力	火力	0.999	huoli	exact_rank
+货轮	貨輪	0.561	huolun	exact_rank
+火气	火氣	0.243	huoqi	exact_rank	0.300
+火钳	火鉗	0.354	huoqian	exact_rank	0.333
+火炭	火炭	0.625	huotan	exact_rank	0.656
+火星	火星	0.857	huoxing	exact_rank
+获益	獲益	0.281	huoyi	exact_rank
+货源	貨源	0.564	huoyuan	exact_rank	0.597
+火烛	火燭	0.418	huozhu	exact_rank	0.448
+获罪	獲罪	0.547	huozui	exact_rank	0.612
+胡人	胡人	0.602	huren	exact_rank
+护士	護士	0.982	hushi	exact_rank
+互通	互通	0.999	hutong	exact_rank	0.366
+胡同	衚衕	1.000	hutong	exact_rank	0.367
+呼吸机	呼吸機	0.512	huxiji	exact_rank	0.531
+护着	護著	0.281	huzhe	exact_rank
+极爱	極愛	1.000	ji'ai	exact_rank
+极矮	極矮	0.999	ji'ai	exact_rank
+甲胺	甲胺	0.944	jia'an	exact_rank
+甲胺	甲胺	0.944	jiaan	exact_rank
+假扮	假扮	0.999	jiaban	exact_rank
+加班	加班	1.000	jiaban	exact_rank
+夹菜	夾菜	0.701	jiacai	exact_rank
+价差	價差	0.395	jiacha	exact_rank	0.447
+家的	家的	0.701	jiade	exact_rank
+加的夫	加的夫	0.914	jiadefu	exact_rank	0.825
+假发	假髮	0.965	jiafa	exact_rank	0.978
+价格	價格	0.701	jiage	exact_rank
+加工	加工	1.000	jiagong	exact_rank
+夹攻	夾攻	0.999	jiagong	exact_rank
+极爱	極愛	1.000	jiai	exact_rank
+极矮	極矮	0.999	jiai	exact_rank
+加急	加急	1.000	jiaji	exact_rank
+夹击	夾擊	0.999	jiaji	exact_rank
+家教	家教	0.209	jiajiao	exact_rank	0.237
+加紧	加緊	0.906	jiajin	exact_rank
+加码	加碼	0.281	jiama	exact_rank
+价目	價目	0.442	jiamu	exact_rank	0.561
+减吧	減吧	0.306	jianba	exact_rank
+简报	簡報	0.530	jianbao	exact_rank	0.383
+渐变	漸變	0.774	jianbian	exact_rank
+建成	建成	0.999	jiancheng	exact_rank
+简称	簡稱	1.000	jiancheng	exact_rank
+减法	減法	0.648	jianfa	exact_rank	0.652
+将将	將將	0.999	jiangjiang	exact_rank
+讲讲	講講	1.000	jiangjiang	exact_rank
+将就	將就	0.999	jiangjiu	exact_rank
+讲究	講究	1.000	jiangjiu	exact_rank
+江米	江米	0.281	jiangmi	exact_rank
+讲明	講明	0.342	jiangming	exact_rank	0.354
+奖牌	獎牌	0.799	jiangpai	exact_rank	0.810
+匠心	匠心	0.382	jiangxin	exact_rank
+降智	降智	0.999	jiangzhi	exact_rank
+降至	降至	1.000	jiangzhi	exact_rank
+僵住	僵住	0.480	jiangzhu	exact_rank	0.447
+尖叫	尖叫	0.882	jianjiao	exact_rank
+渐近	漸近	0.999	jianjin	exact_rank
+监禁	監禁	1.000	jianjin	exact_rank
+健美	健美	0.281	jianmei	exact_rank
+建物	建物	0.532	jianwu	exact_rank	0.484
+简约	簡約	0.805	jianyue	exact_rank	0.779
+健壮	健壯	1.000	jianzhuang	exact_rank
+简装	簡裝	0.999	jianzhuang	exact_rank
+剪子	剪子	0.629	jianzi	exact_rank	0.596
+教案	教案	0.701	jiaoan	exact_rank	0.700
+茭白	茭白	1.000	jiaobai	exact_rank
+较白	較白	0.999	jiaobai	exact_rank
+交叉	交叉	0.701	jiaocha	exact_rank
+教导	教導	0.701	jiaodao	exact_rank
+缴费	繳費	0.757	jiaofei	exact_rank	0.774
+交锋	交鋒	0.421	jiaofeng	exact_rank
+教官	教官	0.946	jiaoguan	exact_rank	0.942
+叫过	叫過	0.999	jiaoguo	exact_rank
+教过	教過	1.000	jiaoguo	exact_rank
+教会	教會	1.000	jiaohui	exact_rank
+较会	較會	0.999	jiaohui	exact_rank
+交货	交貨	0.770	jiaohuo	exact_rank	0.757
+脚尖	腳尖	1.000	jiaojian	exact_rank
+较贱	較賤	0.999	jiaojian	exact_rank
+较劲	較勁	0.701	jiaojin	exact_rank	0.296
+较量	較量	0.701	jiaoliang	exact_rank	0.971
+搅乱	攪亂	0.701	jiaoluan	exact_rank	0.939
+娇嫩	嬌嫩	1.000	jiaonen	exact_rank
+较嫩	較嫩	0.999	jiaonen	exact_rank
+脚上	腳上	1.000	jiaoshang	exact_rank
+较上	較上	0.999	jiaoshang	exact_rank
+叫停	叫停	0.866	jiaoting	exact_rank	0.811
+教头	教頭	0.973	jiaotou	exact_rank
+教研	教研	0.810	jiaoyan	exact_rank	0.800
+教养	教養	0.899	jiaoyang	exact_rank	0.861
+焦躁	焦躁	0.701	jiaozao	exact_rank	1.000
+教主	教主	0.619	jiaozhu	exact_rank	0.442
+焦灼	焦灼	0.287	jiaozhuo	exact_rank	0.252
+轿子	轎子	0.999	jiaozi	exact_rank
+饺子	餃子	1.000	jiaozi	exact_rank
+叫做	叫做	1.000	jiaozuo	exact_rank
+较左	較左	0.999	jiaozuo	exact_rank
+加蓬	加蓬	0.262	jiapeng	exact_rank	0.355
+家人	家人	0.701	jiaren	exact_rank
+假使	假使	0.999	jiashi	exact_rank
+驾驶	駕駛	1.000	jiashi	exact_rank
+家乡	家鄉	0.701	jiaxiang	exact_rank
+加载	加載	0.701	jiazai	exact_rank	0.700
+夹住	夾住	0.327	jiazhu	exact_rank	0.370
+几百	幾百	1.000	jibai	exact_rank
+极白	極白	0.999	jibai	exact_rank
+即便	即便	0.701	jibian	exact_rank	0.840
+基层	基層	0.701	jiceng	exact_rank
+机床	機床	0.879	jichuang	exact_rank
+基地	基地	1.000	jidi	exact_rank
+极低	極低	0.999	jidi	exact_rank
+激动	激動	0.421	jidong	exact_rank	0.701
+极端	極端	0.701	jiduan	exact_rank
+挤兑	擠兌	0.281	jidui	exact_rank
+洁白	潔白	0.923	jiebai	exact_rank	0.919
+解绑	解綁	0.462	jiebang	exact_rank	0.485
+捷豹	捷豹	0.313	jiebao	exact_rank	0.317
+结冰	結冰	0.338	jiebing	exact_rank	0.441
+接单	接單	0.561	jiedan	exact_rank
+接的	接的	0.281	jiede	exact_rank
+揭发	揭發	1.000	jiefa	exact_rank
+解法	解法	0.999	jiefa	exact_rank
+秸秆	秸稈	0.853	jiegan	exact_rank	0.858
+结构型	結構型	0.999	jiegouxing	exact_rank
+结构性	結構性	1.000	jiegouxing	exact_rank
+解惑	解惑	0.701	jiehuo	exact_rank	0.684
+借鉴	借鑑	0.837	jiejian	exact_rank	0.832
+结局	結局	0.689	jieju	exact_rank	0.615
+杰拉	傑拉	0.561	jiela	exact_rank
+解谜游戏	解謎遊戲	0.893	jiemiyouxi	exact_rank	0.913
+街区	街區	0.701	jiequ	exact_rank
+接替	接替	0.999	jieti	exact_rank
+阶梯	階梯	1.000	jieti	exact_rank
+借条	借條	0.614	jietiao	exact_rank	0.613
+界限	界限	0.673	jiexian	exact_rank	0.804
+皆因	皆因	0.638	jieyin	exact_rank
+结账	結賬	0.730	jiezhang	exact_rank	0.792
+技法	技法	0.999	jifa	exact_rank
+激发	激發	1.000	jifa	exact_rank
+积分	積分	0.701	jifen	exact_rank
+忌恨	忌恨	0.999	jihen	exact_rank
+记恨	記恨	1.000	jihen	exact_rank
+季候	季候	1.000	jihou	exact_rank
+极厚	極厚	0.999	jihou	exact_rank
+极后	極後	0.998	jihou	exact_rank
+几件	幾件	0.701	jijian	exact_rank
+季节	季節	0.701	jijie	exact_rank
+季节性	季節性	0.455	jijiexing	exact_rank
+基金	基金	0.605	jijin	exact_rank	0.885
+寂静	寂靜	0.867	jijing	exact_rank	0.916
+急救	急救	0.701	jijiu	exact_rank	1.000
+几句	幾句	0.701	jiju	exact_rank
+几块	幾塊	0.701	jikuai	exact_rank	0.700
+极了	極了	0.701	jile	exact_rank
+积累	積累	0.805	jilei	exact_rank	0.714
+蓟马	薊馬	0.281	jima	exact_rank
+挤满	擠滿	0.701	jiman	exact_rank	0.989
+极难	極難	0.999	jinan	exact_rank
+济南	濟南	1.000	jinan	exact_rank
+近地	近地	0.825	jindi	exact_rank
+紧盯	緊盯	0.747	jinding	exact_rank	0.828
+静安	靜安	0.441	jing'an	exact_rank
+静安	靜安	0.441	jingan	exact_rank
+敬拜	敬拜	0.365	jingbai	exact_rank
+京城	京城	0.720	jingcheng	exact_rank	0.696
+京东	京東	1.000	jingdong	exact_rank
+惊动	驚動	0.999	jingdong	exact_rank
+警服	警服	0.631	jingfu	exact_rank
+靖江	靖江	0.909	jingjiang	exact_rank	0.866
+精力	精力	0.999	jingli	exact_rank
+经历	經歷	1.000	jingli	exact_rank
+仅供	僅供	0.999	jingong	exact_rank
+进攻	進攻	1.000	jingong	exact_rank
+静态	靜態	0.306	jingtai	exact_rank	1.000
+警惕	警惕	0.902	jingti	exact_rank	0.892
+惊喜	驚喜	0.849	jingxi	exact_rank	0.851
+惊吓	驚嚇	0.429	jingxia	exact_rank	0.477
+竞选	競選	0.999	jingxuan	exact_rank
+精选	精選	1.000	jingxuan	exact_rank
+敬意	敬意	0.822	jingyi	exact_rank	0.814
+精装	精裝	0.948	jingzhuang	exact_rank
+进化	進化	0.407	jinhua	exact_rank	0.389
+禁酒	禁酒	0.281	jinjiu	exact_rank
+金翎	金翎	0.999	jinling	exact_rank	0.611
+金陵	金陵	1.000	jinling	exact_rank	0.612
+仅凭	僅憑	0.890	jinping	exact_rank	0.922
+仅剩	僅剩	0.999	jinsheng	exact_rank
+晋升	晉升	1.000	jinsheng	exact_rank
+近视	近視	0.551	jinshi	exact_rank	0.656
+紧缩	緊縮	0.281	jinsuo	exact_rank
+今昔	今昔	0.911	jinxi	exact_rank	0.894
+禁烟	禁菸	1.000	jinyan	exact_rank
+进言	進言	0.999	jinyan	exact_rank
+紧要	緊要	0.281	jinyao	exact_rank
+金鱼	金魚	0.848	jinyu	exact_rank	0.994
+鸡排	雞排	0.281	jipai	exact_rank
+稷山	稷山	0.421	jishan	exact_rank	0.701
+鸡汤	雞湯	0.701	jitang	exact_rank	0.973
+久保	久保	0.500	jiubao	exact_rank	0.501
+就被	就被	1.000	jiubei	exact_rank
+酒杯	酒杯	0.999	jiubei	exact_rank
+救兵	救兵	0.441	jiubing	exact_rank
+酒菜	酒菜	0.999	jiucai	exact_rank
+韭菜	韭菜	1.000	jiucai	exact_rank
+九点	九點	0.999	jiudian	exact_rank
+酒店	酒店	1.000	jiudian	exact_rank
+舅父	舅父	0.701	jiufu	exact_rank
+酒馆	酒館	0.701	jiuguan	exact_rank
+救护	救護	1.000	jiuhu	exact_rank
+酒壶	酒壺	0.999	jiuhu	exact_rank
+救济	救濟	0.701	jiuji	exact_rank
+就减	就減	0.421	jiujian	exact_rank	0.280
+就买	就買	0.701	jiumai	exact_rank
+就拿	就拿	1.000	jiuna	exact_rank
+就那	就那	0.999	jiuna	exact_rank
+就你	就你	0.701	jiuni	exact_rank
+九千	九千	0.701	jiuqian	exact_rank
+就我	就我	0.701	jiuwo	exact_rank
+久已	久已	0.999	jiuyi	exact_rank
+就医	就醫	1.000	jiuyi	exact_rank
+九一一	九一一	0.835	jiuyiyi	exact_rank	0.837
+九章	九章	0.906	jiuzhang	exact_rank
+九只	九隻	0.420	jiuzhi	exact_rank	0.998
+就只	就只	1.000	jiuzhi	exact_rank
+就职	就職	0.999	jiuzhi	exact_rank
+酒庄	酒莊	0.701	jiuzhuang	exact_rank
+几万	幾萬	0.701	jiwan	exact_rank
+吉祥	吉祥	0.421	jixiang	exact_rank	0.701
+绩效	績效	0.803	jixiao	exact_rank
+机要	機要	1.000	jiyao	exact_rank
+纪要	紀要	0.999	jiyao	exact_rank
+急躁	急躁	0.798	jizao	exact_rank
+几张	幾張	0.701	jizhang	exact_rank
+记者	記者	0.701	jizhe	exact_rank
+集中	集中	0.421	jizhong	exact_rank	0.701
+几周	幾週	0.757	jizhou	exact_rank	0.792
+几幢	幾幢	0.741	jizhuang	exact_rank	0.793
+集资	集資	0.984	jizi	exact_rank
+机组	機組	0.701	jizu	exact_rank
+几座	幾座	1.000	jizuo	exact_rank
+极左	極左	0.999	jizuo	exact_rank
+聚氨酯	聚氨酯	0.283	juanzhi	exact_rank	0.319
+卷子	卷子	0.953	juanzi	exact_rank	0.943
+巨变	巨變	1.000	jubian	exact_rank
+聚变	聚變	0.999	jubian	exact_rank
+绝命	絕命	0.374	jueming	exact_rank	0.363
+觉悟	覺悟	0.281	juewu	exact_rank	0.655
+焗饭	焗飯	0.323	jufan	exact_rank	0.312
+举火	舉火	0.391	juhuo	exact_rank	0.446
+居家	居家	0.510	jujia	exact_rank	0.536
+聚聚	聚聚	0.361	juju	exact_rank
+骏马	駿馬	0.710	junma	exact_rank	0.625
+聚饮	聚飲	0.561	juyin	exact_rank
+龃龉	齟齬	0.455	juyu	exact_rank	0.475
+举重	舉重	0.782	juzhong	exact_rank
+咖啡师	咖啡師	0.917	kafeishi	exact_rank
+开吧	開吧	0.294	kaiba	exact_rank	0.614
+开房	開房	0.999	kaifang	exact_rank
+开放	開放	1.000	kaifang	exact_rank
+开胶	開膠	0.410	kaijiao	exact_rank	0.441
+凯里	凱里	0.784	kaili	exact_rank	0.761
+凯撒大帝	凱撒大帝	0.605	kaisadadi	exact_rank	0.551
+开线	開線	0.344	kaixian	exact_rank	0.435
+抗震	抗震	0.441	kangzhen	exact_rank
+看透	看透	0.967	kantou	exact_rank	0.871
+考场	考場	0.281	kaochang	exact_rank
+烤焦	烤焦	0.415	kaojiao	exact_rank	0.380
+考期	考期	0.281	kaoqi	exact_rank
+卡司	卡司	0.571	kasi	exact_rank
+课本	課本	0.452	keben	exact_rank	0.493
+可变	可變	0.281	kebian	exact_rank
+可加	可加	0.999	kejia	exact_rank
+客家	客家	1.000	kejia	exact_rank
+可就	可就	0.525	kejiu	exact_rank	0.524
+磕磕巴巴	磕磕巴巴	0.673	kekebaba	exact_rank	0.607
+克利夫兰	克利夫蘭	0.610	kelifulan	exact_rank	0.504
+克隆	克隆	0.397	kelong	exact_rank
+科氏力	科氏力	0.769	keshili	exact_rank
+客栈	客棧	0.678	kezhan	exact_rank	0.544
+克制	剋制	1.000	kezhi	exact_rank
+可知	可知	0.999	kezhi	exact_rank
+空洞	空洞	0.281	kongdong	exact_rank
+孔雀	孔雀	0.997	kongque	exact_rank
+扣动	扣動	0.281	koudong	exact_rank
+口技	口技	0.281	kouji	exact_rank
+抠门	摳門	0.556	koumen	exact_rank	0.569
+狂野	狂野	0.520	kuangye	exact_rank	0.460
+亏缺	虧缺	0.348	kuique	exact_rank
+扩音器	擴音器	0.281	kuoyinqi	exact_rank
+拉黑他	拉黑他	0.801	laheita	exact_rank
+来电	來電	0.701	laidian	exact_rank	0.996
+莱特	萊特	0.538	laite	exact_rank
+懒得	懶得	1.000	lande	exact_rank
+蓝的	藍的	0.999	lande	exact_rank
+浪迹	浪跡	0.805	langji	exact_rank	0.812
+蓝鲸	藍鯨	0.701	lanjing	exact_rank
+栏目	欄目	0.614	lanmu	exact_rank	0.595
+蓝图	藍圖	0.559	lantu	exact_rank	0.560
+老二	老二	0.561	lao'er	exact_rank	0.492
+老兵	老兵	0.441	laobing	exact_rank
+老城	老城	0.642	laocheng	exact_rank
+老弟	老弟	0.380	laodi	exact_rank
+老二	老二	0.561	laoer	exact_rank	0.492
+老茧	老繭	0.925	laojian	exact_rank	0.928
+老妈	老媽	0.882	laoma	exact_rank	0.437
+老母	老母	0.522	laomu	exact_rank
+老人斑	老人斑	0.641	laorenban	exact_rank	0.690
+劳神	勞神	0.773	laoshen	exact_rank	0.769
+老杨	老楊	0.825	laoyang	exact_rank	0.380
+老友	老友	0.949	laoyou	exact_rank	0.933
+牢狱	牢獄	0.814	laoyu	exact_rank	0.808
+邋遢	邋遢	0.701	lata	exact_rank
+雷电	雷電	0.281	leidian	exact_rank
+肋骨	肋骨	0.999	leigu	exact_rank	0.868
+雷射	雷射	0.668	leishe	exact_rank	0.679
+雷子	雷子	0.281	leizi	exact_rank	0.251
+冷却剂	冷卻劑	0.768	lengqueji	exact_rank	0.769
+李敖	李敖	0.999	li'ao	exact_rank	0.921
+里奥	里奧	1.000	li'ao	exact_rank	0.922
+连笔	連筆	0.561	lianbi	exact_rank
+脸部	臉部	0.281	lianbu	exact_rank
+两倍	兩倍	0.281	liangbei	exact_rank
+两方	兩方	0.298	liangfang	exact_rank	0.287
+梁山	梁山	0.766	liangshan	exact_rank	0.804
+凉亭	涼亭	0.873	liangting	exact_rank	0.287
+两万	兩萬	0.281	liangwan	exact_rank
+良渚	良渚	0.473	liangzhu	exact_rank	0.463
+连环	連環	0.904	lianhuan	exact_rank
+连襟	連襟	0.561	lianjin	exact_rank
+联通	聯通	0.843	liantong	exact_rank	0.818
+李冰	李冰	0.614	libing	exact_rank
+猎头	獵頭	0.701	lietou	exact_rank	0.440
+立法院	立法院	0.380	lifayuan	exact_rank	0.445
+李广	李廣	0.315	liguang	exact_rank	0.365
+里贾纳	里賈納	0.249	lijiana	exact_rank	0.259
+李逵	李逵	1.000	likui	exact_rank
+理亏	理虧	0.999	likui	exact_rank
+林冰	林冰	0.999	linbing	exact_rank	0.416
+淋病	淋病	1.000	linbing	exact_rank	0.417
+林场	林場	0.454	linchang	exact_rank	0.455
+灵宝	靈寶	0.623	lingbao	exact_rank	0.721
+凌乱不堪	凌亂不堪	0.841	lingluanbukan	exact_rank
+领跑	領跑	0.361	lingpao	exact_rank
+令他	令他	0.281	lingta	exact_rank
+令他们	令他們	0.281	lingtamen	exact_rank
+领先	領先	0.832	lingxian	exact_rank	0.831
+领养	領養	0.682	lingyang	exact_rank	0.842
+另有	另有	0.756	lingyou	exact_rank
+零嘴	零嘴	0.357	lingzui	exact_rank	0.339
+邻家	鄰家	1.000	linjia	exact_rank
+鳞甲	鱗甲	0.999	linjia	exact_rank
+临沂	臨沂	0.482	linyi	exact_rank	0.528
+林荫大道	林蔭大道	0.299	linyindadao	exact_rank	0.295
+厉声	厲聲	0.701	lisheng	exact_rank
+流程	流程	1.000	liucheng	exact_rank
+留成	留成	0.999	liucheng	exact_rank
+流放	流放	0.349	liufang	exact_rank
+硫化	硫化	0.244	liuhua	exact_rank	0.884
+硫磺	硫磺	0.402	liuhuang	exact_rank	0.417
+榴莲	榴蓮	0.768	liulian	exact_rank	0.810
+琉球国	琉球國	0.382	liuqiuguo	exact_rank	0.636
+流言蜚语	流言蜚語	0.632	liuyanfeiyu	exact_rank	0.614
+李燕	李燕	0.952	liyan	exact_rank	0.780
+李洋	李洋	0.999	liyang	exact_rank
+溧阳	溧陽	1.000	liyang	exact_rank
+利爪	利爪	0.643	lizhao	exact_rank	0.652
+例证	例證	0.999	lizheng	exact_rank
+力争	力爭	1.000	lizheng	exact_rank
+例子	例子	1.000	lizi	exact_rank
+粒子	粒子	0.999	lizi	exact_rank
+龙船	龍船	0.879	longchuan	exact_rank
+龙岗	龍崗	0.417	longgang	exact_rank
+陇南	隴南	0.417	longnan	exact_rank
+隆中	隆中	0.999	longzhong	exact_rank
+隆重	隆重	1.000	longzhong	exact_rank
+楼市	樓市	0.989	loushi	exact_rank
+路痴	路痴	0.561	luchi	exact_rank	0.525
+路基	路基	0.367	luji	exact_rank	0.454
+轮胎	輪胎	0.924	luntai	exact_rank	0.754
+螺钉	螺釘	0.548	luoding	exact_rank
+罗拉	羅拉	0.413	luola	exact_rank
+萝莉控	蘿莉控	0.489	luolikong	exact_rank	0.482
+罗马	羅馬	0.991	luoma	exact_rank
+螺丝	螺絲	0.692	luosi	exact_rank	0.711
+啰嗦	囉嗦	0.747	luosuo	exact_rank
+露宿	露宿	0.441	lusu	exact_rank
+芦苇	蘆葦	1.000	luwei	exact_rank
+录像	錄像	1.000	luxiang	exact_rank
+路向	路向	0.999	luxiang	exact_rank
+旅途	旅途	0.651	lvtu	exact_rank	0.442
+旅行	旅行	0.713	lvxing	exact_rank
+抹布	抹布	1.000	mabu	exact_rank
+马步	馬步	0.999	mabu	exact_rank
+买吧	買吧	0.281	maiba	exact_rank
+卖惨	賣慘	0.281	maican	exact_rank
+买的	買的	0.281	maide	exact_rank
+买家	買家	0.622	maijia	exact_rank	0.624
+买了没	買了沒	0.281	mailemei	exact_rank
+买吗	買嗎	0.281	maima	exact_rank
+买没	買沒	0.281	maimei	exact_rank
+买账	買賬	0.389	maizhang	exact_rank
+麻辣	麻辣	0.566	mala	exact_rank	0.549
+马力	馬力	1.000	mali	exact_rank
+马里	馬里	0.999	mali	exact_rank
+芒草	芒草	0.339	mangcao	exact_rank
+蛮力	蠻力	0.481	manli	exact_rank	0.484
+埋怨	埋怨	0.701	manyuan	exact_rank	1.000
+毛肚	毛肚	0.564	maodu	exact_rank	0.537
+毛巾	毛巾	0.988	maojin	exact_rank	0.914
+毛料	毛料	0.608	maoliao	exact_rank	0.572
+茂名	茂名	0.559	maoming	exact_rank
+冒头	冒頭	0.999	maotou	exact_rank
+矛头	矛頭	1.000	maotou	exact_rank
+码头	碼頭	1.000	matou	exact_rank
+马头	馬頭	0.999	matou	exact_rank
+马衔	馬銜	0.201	maxian	exact_rank	0.205
+马月	馬月	0.999	mayue	exact_rank
+马约	馬約	1.000	mayue	exact_rank
+蚂蚱	螞蚱	0.566	mazha	exact_rank	0.611
+每步	每步	0.999	meibu	exact_rank
+每部	每部	1.000	meibu	exact_rank
+美钞	美鈔	0.421	meichao	exact_rank
+没定	沒定	1.000	meiding	exact_rank
+没订	沒訂	0.999	meiding	exact_rank
+没发	沒發	0.999	meifa	exact_rank
+没法	沒法	1.000	meifa	exact_rank
+每逢	每逢	0.449	meifeng	exact_rank	0.413
+没讲	沒講	1.000	meijiang	exact_rank
+没降	沒降	0.999	meijiang	exact_rank
+没买	沒買	1.000	meimai	exact_rank
+没卖	沒賣	0.999	meimai	exact_rank
+妹妹	妹妹	1.000	meimei	exact_rank
+每每	每每	0.999	meimei	exact_rank
+美妙	美妙	0.281	meimiao	exact_rank
+眉山	眉山	0.421	meishan	exact_rank
+美声	美聲	0.701	meisheng	exact_rank
+没睡	沒睡	0.701	meishui	exact_rank	0.280
+没头	沒頭	0.999	meitou	exact_rank	0.351
+眉头	眉頭	1.000	meitou	exact_rank	0.944
+每晚	每晚	1.000	meiwan	exact_rank
+没完	沒完	0.999	meiwan	exact_rank
+美味	美味	0.701	meiwei	exact_rank
+没想	沒想	0.421	meixiang	exact_rank	0.280
+美誉	美譽	0.701	meiyu	exact_rank
+每张	每張	1.000	meizhang	exact_rank
+没涨	沒漲	0.999	meizhang	exact_rank
+妹子	妹子	0.556	meizi	exact_rank	0.605
+孟轲	孟軻	0.247	mengke	exact_rank	0.248
+朦胧	朦朧	0.564	menglong	exact_rank	0.340
+面馆	麵館	0.561	mianguan	exact_rank
+面纱	面紗	0.400	miansha	exact_rank
+庙宇	廟宇	0.676	miaoyu	exact_rank	0.660
+弥补	彌補	0.827	mibu	exact_rank	0.794
+米国	米國	1.000	miguo	exact_rank
+密林	密林	0.417	milin	exact_rank
+迷路	迷路	0.900	milu	exact_rank
+民风	民風	0.381	minfeng	exact_rank	0.386
+明初	明初	0.611	mingchu	exact_rank	0.531
+冥界	冥界	0.400	mingjie	exact_rank
+明确地	明確地	0.999	mingquede	exact_rank
+明确的	明確的	1.000	mingquede	exact_rank
+名为	名為	1.000	mingwei	exact_rank
+名位	名位	0.999	mingwei	exact_rank
+民宿	民宿	0.688	minsu	exact_rank	0.699
+米奇	米奇	0.281	miqi	exact_rank
+密探	密探	0.715	mitan	exact_rank	0.698
+迷雾	迷霧	0.790	miwu	exact_rank	0.788
+密支那	密支那	0.905	mizhina	exact_rank	0.838
+墨迹	墨跡	0.649	moji	exact_rank	0.653
+墨江	墨江	0.879	mojiang	exact_rank
+摩羯	摩羯	1.000	mojie	exact_rank
+魔戒	魔戒	0.999	mojie	exact_rank
+默默	默默	0.701	momo	exact_rank
+默念	默唸	0.806	monian	exact_rank
+摩丝	摩絲	0.201	mosi	exact_rank	0.242
+牟取	牟取	0.999	mouqu	exact_rank
+谋取	謀取	1.000	mouqu	exact_rank
+莫言	莫言	0.661	moyan	exact_rank
+模板	模板	0.345	muban	exact_rank
+木桶	木桶	0.469	mutong	exact_rank
+那不	那不	1.000	nabu	exact_rank
+那部	那部	0.999	nabu	exact_rank
+奶昔	奶昔	0.345	naixi	exact_rank
+那拉	那拉	0.525	nala	exact_rank
+哪里	哪裡	0.841	nali	exact_rank	0.835
+南半	南半	0.999	nanban	exact_rank
+难办	難辦	1.000	nanban	exact_rank
+南岔	南岔	0.701	nancha	exact_rank
+难度	難度	0.701	nandu	exact_rank	1.000
+哪能	哪能	0.647	naneng	exact_rank
+南非	南非	0.701	nanfei	exact_rank	0.892
+南丰	南豐	0.303	nanfeng	exact_rank	0.334
+南竿	南竿	0.701	nangan	exact_rank
+男孩	男孩	0.369	nanhai	exact_rank	0.370
+南极	南極	0.701	nanji	exact_rank
+南京	南京	0.782	nanjing	exact_rank	0.797
+南开	南開	0.701	nankai	exact_rank	0.756
+难买	難買	0.701	nanmai	exact_rank
+脑裂	腦裂	0.774	naolie	exact_rank	0.625
+那时	那時	0.999	nashi	exact_rank
+那是	那是	1.000	nashi	exact_rank
+纳税	納稅	0.701	nashui	exact_rank
+那一刻	那一刻	0.801	nayike	exact_rank
+那一片	那一片	0.801	nayipian	exact_rank
+内爆	內爆	0.704	neibao	exact_rank
+内积	內積	0.533	neiji	exact_rank	0.603
+年资	年資	0.615	nianzi	exact_rank	0.698
+尿痛	尿痛	0.281	niaotong	exact_rank
+你把	你把	1.000	niba	exact_rank
+你爸	你爸	0.999	niba	exact_rank
+逆反	逆反	0.548	nifan	exact_rank	0.609
+你高	你高	0.701	nigao	exact_rank
+你和他	你和他	1.000	niheta	exact_rank
+你和她	你和她	0.999	niheta	exact_rank
+宁德	寧德	0.701	ningde	exact_rank
+泥沙	泥沙	0.328	nisha	exact_rank	0.380
+牛百叶	牛百葉	0.524	niubaiye	exact_rank	0.525
+牛了	牛了	0.701	niule	exact_rank
+牛一	牛一	0.348	niuyi	exact_rank	0.368
+逆行	逆行	0.701	nixing	exact_rank
+你也	你也	1.000	niye	exact_rank
+你爷	你爺	0.999	niye	exact_rank
+你这	你這	0.281	nizhe	exact_rank
+弄得	弄得	0.701	nongde	exact_rank
+女声	女聲	0.999	nvsheng	exact_rank
+女生	女生	1.000	nvsheng	exact_rank
+排版	排版	0.359	paiban	exact_rank
+排除	排除	0.823	paichu	exact_rank
+拍的	拍的	0.701	paide	exact_rank
+排放	排放	0.648	paifang	exact_rank
+拍过	拍過	0.701	paiguo	exact_rank
+拍了	拍了	0.701	paile	exact_rank
+派遣	派遣	0.701	paiqian	exact_rank
+拍照	拍照	1.000	paizhao	exact_rank
+牌照	牌照	0.999	paizhao	exact_rank
+盘古	盤古	0.441	pangu	exact_rank
+跑到	跑到	0.778	paodao	exact_rank	0.951
+跑吗	跑嗎	0.999	paoma	exact_rank
+跑马	跑馬	1.000	paoma	exact_rank
+泡泡糖	泡泡糖	0.489	paopaotang	exact_rank
+泡汤	泡湯	0.811	paotang	exact_rank	0.867
+陪笑	陪笑	0.634	peixiao	exact_rank	0.280
+捧红	捧紅	0.881	penghong	exact_rank
+癖好	癖好	0.391	pihao	exact_rank	0.412
+噼里啪啦	噼里啪啦	0.856	pilipala	exact_rank	0.811
+拼词	拼詞	0.999	pinci	exact_rank
+频次	頻次	1.000	pinci	exact_rank
+品读	品讀	0.421	pindu	exact_rank
+平方	平方	0.999	pingfang	exact_rank
+平滑	平滑	1.000	pinghua	exact_rank	0.975
+平话	平話	0.999	pinghua	exact_rank	0.974
+平江	平江	0.845	pingjiang	exact_rank	0.726
+评判	評判	0.900	pingpan	exact_rank	0.907
+平山	平山	0.942	pingshan	exact_rank	0.901
+萍乡	萍鄉	0.480	pingxiang	exact_rank	0.446
+评语	評語	0.354	pingyu	exact_rank
+品位	品位	0.999	pinwei	exact_rank
+品味	品味	1.000	pinwei	exact_rank
+贫铀	貧鈾	0.411	pinyou	exact_rank	0.429
+破旧	破舊	0.281	pojiu	exact_rank
+脯氨酸	脯氨酸	0.511	pu'ansuan	exact_rank
+脯氨酸	脯氨酸	0.511	puansuan	exact_rank
+蒲包	蒲包	0.347	pubao	exact_rank	0.351
+莆田	莆田	0.697	putian	exact_rank	0.504
+埔心	埔心	0.207	puxin	exact_rank
+铺子	鋪子	0.879	puzi	exact_rank
+迁安	遷安	0.677	qian'an	exact_rank	0.708
+迁安	遷安	0.677	qianan	exact_rank	0.708
+铅笔	鉛筆	0.701	qianbi	exact_rank
+前尘	前塵	0.462	qianchen	exact_rank	0.449
+前翅	前翅	0.281	qianchi	exact_rank
+签到	簽到	0.735	qiandao	exact_rank	0.865
+欠费	欠費	0.621	qianfei	exact_rank	0.571
+强风	強風	0.731	qiangfeng	exact_rank	0.743
+羟脯氨酸	羥脯氨酸	0.581	qiangpu'ansuan	exact_rank	0.580
+羟脯氨酸	羥脯氨酸	0.581	qiangpuansuan	exact_rank	0.580
+抢先	搶先	0.859	qiangxian	exact_rank	0.851
+抢占	搶佔	0.781	qiangzhan	exact_rank	0.771
+潜江	潛江	0.569	qianjiang	exact_rank	0.610
+前倾	前傾	0.337	qianqing	exact_rank	0.376
+前任	前任	0.708	qianren	exact_rank
+浅水	淺水	0.999	qianshui	exact_rank
+潜水	潛水	1.000	qianshui	exact_rank
+潜艇	潛艇	0.396	qianting	exact_rank	0.320
+前行	前行	0.336	qianxing	exact_rank	0.299
+前一	前一	0.999	qianyi	exact_rank
+迁移	遷移	1.000	qianyi	exact_rank
+前兆	前兆	0.481	qianzhao	exact_rank
+前者	前者	0.281	qianzhe	exact_rank	0.552
+巧了	巧了	0.701	qiaole	exact_rank
+敲门	敲門	0.684	qiaomen	exact_rank	0.683
+七步诗	七步詩	0.999	qibushi	exact_rank
+岂不是	豈不是	1.000	qibushi	exact_rank
+切忌	切忌	0.999	qieji	exact_rank
+切记	切記	1.000	qieji	exact_rank
+七份	七份	0.999	qifen	exact_rank
+气氛	氣氛	1.000	qifen	exact_rank
+乞丐	乞丐	0.702	qigai	exact_rank	0.624
+齐国	齊國	0.271	qiguo	exact_rank	0.319
+企划	企劃	0.830	qihua	exact_rank	0.840
+脐静脉	臍靜脈	0.511	qijingmai	exact_rank
+起立	起立	0.772	qili	exact_rank	0.796
+骑楼	騎樓	0.468	qilou	exact_rank	0.352
+起码	起碼	1.000	qima	exact_rank
+骑马	騎馬	0.999	qima	exact_rank
+凄美	悽美	0.441	qimei	exact_rank
+起名	起名	0.964	qiming	exact_rank	0.956
+情报	情報	0.247	qingbao	exact_rank	0.296
+清册	清冊	0.384	qingce	exact_rank	0.339
+情敌	情敵	0.498	qingdi	exact_rank	0.421
+轻浮	輕浮	0.807	qingfu	exact_rank
+清高	清高	0.701	qinggao	exact_rank
+请教	請教	0.701	qingjiao	exact_rank	1.000
+清亮	清亮	0.999	qingliang	exact_rank
+清凉	清涼	1.000	qingliang	exact_rank
+清零	清零	0.720	qingling	exact_rank	0.637
+青柠	青檸	0.477	qingning	exact_rank
+氢气	氫氣	0.670	qingqi	exact_rank	0.689
+轻纱	輕紗	0.378	qingsha	exact_rank
+情势	情勢	0.999	qingshi	exact_rank
+请示	請示	1.000	qingshi	exact_rank
+请他	請他	0.701	qingta	exact_rank
+青苔	青苔	0.448	qingtai	exact_rank	0.399
+清谈	清談	0.441	qingtan	exact_rank
+晴天	晴天	0.512	qingtian	exact_rank
+请勿	請勿	0.281	qingwu	exact_rank
+清新	清新	0.701	qingxin	exact_rank
+情形	情形	0.999	qingxing	exact_rank
+清醒	清醒	1.000	qingxing	exact_rank
+轻易	輕易	1.000	qingyi	exact_rank
+青衣	青衣	0.999	qingyi	exact_rank
+青云	青雲	0.701	qingyun	exact_rank	0.913
+清蒸	清蒸	1.000	qingzheng	exact_rank
+轻症	輕症	0.999	qingzheng	exact_rank
+情状	情狀	0.999	qingzhuang	exact_rank
+轻装	輕裝	1.000	qingzhuang	exact_rank
+亲和力	親和力	0.631	qinheli	exact_rank	0.642
+亲亲	親親	0.561	qinqin	exact_rank	0.274
+齐全	齊全	0.517	qiquan	exact_rank	0.551
+气人	氣人	0.592	qiren	exact_rank	0.597
+乞讨	乞討	0.421	qitao	exact_rank
+七条	七條	0.420	qitiao	exact_rank	0.999
+起跳	起跳	0.421	qitiao	exact_rank	1.000
+秋千	鞦韆	0.577	qiuqian	exact_rank	0.536
+奇效	奇效	0.281	qixiao	exact_rank
+汽修	汽修	0.849	qixiu	exact_rank
+启用	啟用	1.000	qiyong	exact_rank
+起用	起用	0.999	qiyong	exact_rank
+欺诈	欺詐	0.494	qizha	exact_rank	0.452
+七只	七隻	0.420	qizhi	exact_rank	0.999
+岂止	豈止	0.999	qizhi	exact_rank	0.256
+气质	氣質	1.000	qizhi	exact_rank
+妻子	妻子	1.000	qizi	exact_rank
+棋子	棋子	0.999	qizi	exact_rank
+全场	全場	0.507	quanchang	exact_rank	0.502
+全程	全程	0.482	quancheng	exact_rank	0.524
+拳脚	拳腳	0.701	quanjiao	exact_rank
+权利	權利	0.857	quanli	exact_rank
+权利人	權利人	0.281	quanliren	exact_rank
+全是	全是	1.000	quanshi	exact_rank
+全试	全試	0.999	quanshi	exact_rank
+全套	全套	0.706	quantao	exact_rank
+权位	權位	0.999	quanwei	exact_rank
+权威	權威	1.000	quanwei	exact_rank
+全无	全無	0.701	quanwu	exact_rank
+全职	全職	0.543	quanzhi	exact_rank
+确诊	確診	1.000	quezhen	exact_rank
+缺阵	缺陣	0.999	quezhen	exact_rank
+屈服	屈服	0.658	qufu	exact_rank	0.704
+区间	區間	0.701	qujian	exact_rank
+去买	去買	0.701	qumai	exact_rank
+去哪	去哪	0.701	quna	exact_rank
+躯壳	軀殼	0.552	quqiao	exact_rank	0.561
+去睡	去睡	1.000	qushui	exact_rank
+取水	取水	0.999	qushui	exact_rank
+躯体	軀體	0.788	quti	exact_rank
+取走	取走	0.562	quzou	exact_rank	0.515
+让他干	讓他幹	0.801	rangtagan	exact_rank
+让他做	讓他做	0.801	rangtazuo	exact_rank
+热风	熱風	0.281	refeng	exact_rank
+热河	熱河	0.300	rehe	exact_rank	0.285
+忍吧	忍吧	0.281	renba	exact_rank
+壬辰	壬辰	0.391	renchen	exact_rank
+人工授精	人工授精	0.609	rengongshoujing	exact_rank
+人马	人馬	1.000	renma	exact_rank
+认吗	認嗎	0.999	renma	exact_rank
+人面	人面	0.880	renmian	exact_rank
+仁义	仁義	0.999	renyi	exact_rank
+任意	任意	1.000	renyi	exact_rank
+热源	熱源	0.441	reyuan	exact_rank
+日式	日式	0.561	rishi	exact_rank
+融化	融化	0.809	ronghua	exact_rank
+溶质	溶質	0.286	rongzhi	exact_rank	0.781
+入股	入股	0.798	rugu	exact_rank
+乳胶	乳膠	0.281	rujiao	exact_rank
+入境	入境	0.281	rujing	exact_rank	0.331
+乳母	乳母	0.433	rumu	exact_rank
+弱点	弱點	0.881	ruodian	exact_rank
+如许	如許	0.281	ruxu	exact_rank
+入住	入住	0.783	ruzhu	exact_rank	0.785
+入座	入座	0.701	ruzuo	exact_rank
+萨拉	薩拉	0.481	sala	exact_rank	0.497
+三份	三份	0.999	sanfen	exact_rank
+三分	三分	1.000	sanfen	exact_rank
+散开	散開	0.732	sankai	exact_rank	0.706
+三沙	三沙	0.392	sansha	exact_rank
+三鲜	三鮮	0.473	sanxian	exact_rank	0.419
+色斑	色斑	0.701	seban	exact_rank
+沙河	沙河	0.895	shahe	exact_rank	0.915
+沙门	沙門	1.000	shamen	exact_rank
+纱门	紗門	0.999	shamen	exact_rank
+山包	山包	0.446	shanbao	exact_rank
+山本	山本	0.982	shanben	exact_rank
+伤悲	傷悲	0.906	shangbei	exact_rank
+上乘	上乘	0.999	shangcheng	exact_rank
+商城	商城	1.000	shangcheng	exact_rank
+山歌	山歌	0.461	shange	exact_rank	0.366
+上古	上古	0.475	shanggu	exact_rank	0.428
+上路	上路	0.516	shanglu	exact_rank
+上市	上市	1.000	shangshi	exact_rank
+伤势	傷勢	0.999	shangshi	exact_rank
+上述	上述	0.491	shangshu	exact_rank
+闪过	閃過	0.701	shanguo	exact_rank	0.700
+尚未	尚未	0.697	shangwei	exact_rank	0.738
+上午	上午	0.867	shangwu	exact_rank	0.905
+上线	上線	1.000	shangxian	exact_rank
+上限	上限	0.999	shangxian	exact_rank
+山姆	山姆	0.681	shanmu	exact_rank	0.592
+山区	山區	0.976	shanqu	exact_rank
+闪烁其词	閃爍其詞	0.759	shanshuoqici	exact_rank	0.768
+山竹	山竹	0.721	shanzhu	exact_rank
+韶关	韶關	0.701	shaoguan	exact_rank
+少将	少將	0.701	shaojiang	exact_rank	0.900
+少量	少量	0.701	shaoliang	exact_rank
+少尿	少尿	0.809	shaoniao	exact_rank	0.564
+烧钱	燒錢	0.701	shaoqian	exact_rank
+少校	少校	0.701	shaoxiao	exact_rank
+少许	少許	0.932	shaoxu	exact_rank
+烧纸	燒紙	0.685	shaozhi	exact_rank	0.747
+杀他	殺他	0.281	shata	exact_rank
+沙县	沙縣	0.451	shaxian	exact_rank	0.488
+傻眼	傻眼	0.765	shayan	exact_rank	0.766
+谁叫你	誰叫你	1.000	sheijiaoni	exact_rank
+谁教你	誰教你	0.999	sheijiaoni	exact_rank
+身板	身板	0.481	shenban	exact_rank	0.416
+沈北	沈北	0.439	shenbei	exact_rank
+身高	身高	0.701	shengao	exact_rank
+盛大	盛大	0.609	shengda	exact_rank	0.351
+圣多明各	聖多明各	0.717	shengduomingge	exact_rank	0.824
+生教	生教	0.561	shengjiao	exact_rank
+圣卢西亚	聖盧西亞	0.291	shengluxiya	exact_rank	0.618
+生疏	生疏	0.701	shengshu	exact_rank
+省心	省心	0.396	shengxin	exact_rank	0.430
+升学	升學	0.765	shengxue	exact_rank	0.683
+神经嵴	神經嵴	0.530	shenjingji	exact_rank
+深静脉	深靜脈	0.511	shenjingmai	exact_rank
+神庙	神廟	0.798	shenmiao	exact_rank	0.911
+深色	深色	0.980	shense	exact_rank
+神神叨叨	神神叨叨	0.467	shenshendaodao	exact_rank
+伸手	伸手	0.999	shenshou	exact_rank
+深受	深受	1.000	shenshou	exact_rank
+神态	神態	0.849	shentai	exact_rank
+身亡	身亡	0.939	shenwang	exact_rank
+身为	身為	0.815	shenwei	exact_rank
+深意	深意	0.853	shenyi	exact_rank	0.840
+慎重	慎重	0.782	shenzhong	exact_rank
+摄像机	攝像機	0.877	shexiangji	exact_rank	0.876
+设宴	設宴	0.441	sheyan	exact_rank
+食安	食安	0.255	shi'an	exact_rank	0.377
+十二	十二	0.581	shi'er	exact_rank
+食安	食安	0.255	shian	exact_rank	0.377
+是吧	是吧	0.701	shiba	exact_rank	0.700
+十倍	十倍	0.962	shibei	exact_rank	0.503
+食补	食補	0.701	shibu	exact_rank	1.000
+使出	使出	0.701	shichu	exact_rank	0.842
+试错	試錯	0.786	shicuo	exact_rank	0.751
+十二	十二	0.581	shier	exact_rank
+释放	釋放	0.421	shifang	exact_rank
+石斛	石斛	0.561	shihu	exact_rank
+实惠	實惠	0.515	shihui	exact_rank	0.430
+时间表	時間表	0.904	shijianbiao	exact_rank	0.968
+视角	視角	0.733	shijiao	exact_rank
+十九	十九	0.542	shijiu	exact_rank	0.580
+示例代码	示例代碼	0.729	shilidaima	exact_rank	0.716
+十六	十六	0.890	shiliu	exact_rank	0.902
+侍女	侍女	0.864	shinv	exact_rank
+适配	適配	0.900	shipei	exact_rank	0.907
+事权	事權	0.999	shiquan	exact_rank
+十全	十全	1.000	shiquan	exact_rank
+失声	失聲	0.999	shisheng	exact_rank
+师生	師生	1.000	shisheng	exact_rank
+失手	失手	0.924	shishou	exact_rank	0.933
+十四	十四	0.809	shisi	exact_rank
+石涛	石濤	0.421	shitao	exact_rank
+世外	世外	0.999	shiwai	exact_rank	0.422
+室外	室外	1.000	shiwai	exact_rank	0.423
+食物	食物	0.633	shiwu	exact_rank
+实效	實效	0.999	shixiao	exact_rank
+时效	時效	1.000	shixiao	exact_rank
+实验	實驗	0.915	shiyan	exact_rank
+实验性	實驗性	0.801	shiyanxing	exact_rank
+十一	十一	0.521	shiyi	exact_rank
+实证	實證	0.999	shizheng	exact_rank
+市政	市政	1.000	shizheng	exact_rank
+十足	十足	1.000	shizu	exact_rank
+失足	失足	0.999	shizu	exact_rank
+手办	手辦	0.403	shouban	exact_rank
+受保人	受保人	0.380	shoubaoren	exact_rank	0.398
+手边	手邊	0.680	shoubian	exact_rank	0.623
+受挫	受挫	0.701	shoucuo	exact_rank
+瘦的	瘦的	0.701	shoude	exact_rank
+首付	首付	0.281	shoufu	exact_rank
+受雇	受僱	0.337	shougu	exact_rank	0.441
+受过	受過	0.701	shouguo	exact_rank	1.000
+手脚	手腳	0.760	shoujiao	exact_rank
+收紧	收緊	1.000	shoujin	exact_rank
+收进	收進	0.999	shoujin	exact_rank
+瘦了	瘦了	0.701	shoule	exact_rank
+受命	受命	0.999	shouming	exact_rank
+寿命	壽命	1.000	shouming	exact_rank
+首任	首任	0.701	shouren	exact_rank
+寿堂	壽堂	0.721	shoutang	exact_rank
+首推	首推	0.281	shoutui	exact_rank
+手札	手札	0.348	shouzha	exact_rank
+帅的	帥的	0.701	shuaide	exact_rank
+甩掉	甩掉	0.701	shuaidiao	exact_rank
+曙光	曙光	0.281	shuguang	exact_rank	0.840
+水稻	水稻	0.999	shuidao	exact_rank
+睡到	睡到	1.000	shuidao	exact_rank
+税法	稅法	0.559	shuifa	exact_rank	0.597
+水果	水果	0.701	shuiguo	exact_rank	1.000
+谁叫你	誰叫你	1.000	shuijiaoni	exact_rank
+谁教你	誰教你	0.999	shuijiaoni	exact_rank
+水面	水面	0.999	shuimian	exact_rank
+睡眠	睡眠	1.000	shuimian	exact_rank
+水墨	水墨	0.795	shuimo	exact_rank	0.552
+水幕	水幕	0.999	shuimu	exact_rank
+水母	水母	1.000	shuimu	exact_rank
+睡前	睡前	0.341	shuiqian	exact_rank	0.378
+水生	水生	0.281	shuisheng	exact_rank
+税务局	稅務局	0.730	shuiwuju	exact_rank	0.568
+水下	水下	1.000	shuixia	exact_rank
+睡下	睡下	0.999	shuixia	exact_rank
+水性	水性	0.999	shuixing	exact_rank
+睡醒	睡醒	1.000	shuixing	exact_rank
+树懒	樹懶	0.545	shulan	exact_rank	0.588
+顺眼	順眼	0.523	shunyan	exact_rank	0.521
+硕士	碩士	0.999	shuoshi	exact_rank
+说是	說是	1.000	shuoshi	exact_rank
+蜀山	蜀山	0.561	shushan	exact_rank	0.326
+熟睡	熟睡	0.977	shushui	exact_rank	0.913
+树下	樹下	0.799	shuxia	exact_rank	0.831
+书香门第	書香門第	0.601	shuxiangmendi	exact_rank
+束腰	束腰	0.441	shuyao	exact_rank
+树荫	樹蔭	0.443	shuyin	exact_rank	0.430
+输赢	輸贏	0.701	shuying	exact_rank	0.981
+赎罪	贖罪	0.631	shuzui	exact_rank	0.656
+丝氨酸	絲氨酸	0.511	si'ansuan	exact_rank
+丝氨酸	絲氨酸	0.511	siansuan	exact_rank
+四方	四方	0.287	sifang	exact_rank
+四份	四份	0.999	sifen	exact_rank
+四分	四分	1.000	sifen	exact_rank
+四海	四海	0.997	sihai	exact_rank
+四会	四會	0.987	sihui	exact_rank	0.993
+司机	司機	1.000	siji	exact_rank
+死机	死機	0.999	siji	exact_rank
+四角	四角	0.771	sijiao	exact_rank
+撕开	撕開	0.530	sikai	exact_rank	0.679
+司空	司空	0.388	sikong	exact_rank
+私立	私立	0.650	sili	exact_rank	0.774
+私密	私密	0.421	simi	exact_rank
+四起	四起	1.000	siqi	exact_rank
+死期	死期	0.999	siqi	exact_rank
+四十	四十	0.595	sishi	exact_rank	0.556
+思想	思想	0.421	sixiang	exact_rank	1.000
+四只	四隻	0.420	sizhi	exact_rank	0.999
+四肢	四肢	0.421	sizhi	exact_rank	1.000
+松动	鬆動	1.000	songdong	exact_rank
+耸动	聳動	0.999	songdong	exact_rank
+送人	送人	0.225	songren	exact_rank
+松子	松子	0.476	songzi	exact_rank
+蒜泥	蒜泥	0.430	suanni	exact_rank
+俗称	俗稱	1.000	sucheng	exact_rank
+速成	速成	0.999	sucheng	exact_rank
+绥靖	綏靖	0.561	suijing	exact_rank
+岁末	歲末	0.561	suimo	exact_rank
+随他去	隨他去	0.801	suitaqu	exact_rank
+随行	隨行	0.281	suixing	exact_rank
+随缘	隨緣	0.614	suiyuan	exact_rank	0.713
+宿命	宿命	0.813	suming	exact_rank
+孙怡	孫怡	0.999	sunyi	exact_rank
+损益	損益	1.000	sunyi	exact_rank
+索道	索道	0.399	suodao	exact_rank	0.379
+索契	索契	0.281	suoqi	exact_rank
+所属	所屬	0.701	suoshu	exact_rank
+苏萨	蘇薩	0.561	susa	exact_rank
+塑身	塑身	0.522	sushen	exact_rank	0.473
+苏醒	甦醒	0.349	suxing	exact_rank	0.282
+拓本	拓本	0.915	taben	exact_rank	0.869
+他不行	他不行	0.801	tabuxing	exact_rank
+他干的	他幹的	0.801	tagande	exact_rank
+他哥	他哥	0.999	tage	exact_rank
+她哥	她哥	0.998	tage	exact_rank
+踏歌	踏歌	1.000	tage	exact_rank
+他黑	他黑	0.281	tahei	exact_rank
+太暗	太暗	0.999	taian	exact_rank
+泰安	泰安	1.000	taian	exact_rank
+台秤	台秤	0.363	taicheng	exact_rank	0.418
+太夫	太夫	1.000	taifu	exact_rank
+太富	太富	0.999	taifu	exact_rank
+太会	太會	1.000	taihui	exact_rank
+太灰	太灰	0.999	taihui	exact_rank
+钛灰	鈦灰	0.998	taihui	exact_rank
+太极	太極	0.281	taiji	exact_rank
+太美	太美	0.301	taimei	exact_rank
+台山市	台山市	0.832	taishanshi	exact_rank	0.937
+泰晤士	泰晤士	0.845	taiwushi	exact_rank	0.758
+泰晤士河	泰晤士河	0.615	taiwushihe	exact_rank	0.548
+台下	臺下	1.000	taixia	exact_rank
+太下	太下	0.999	taixia	exact_rank
+太爷	太爺	0.441	taiye	exact_rank
+台中	臺中	0.344	taizhong	exact_rank	0.241
+台座	臺座	1.000	taizuo	exact_rank
+太左	太左	0.999	taizuo	exact_rank
+他俩	他倆	1.000	talia	exact_rank
+她俩	她倆	0.999	talia	exact_rank
+他们俩	他們倆	1.000	tamenlia	exact_rank
+她们俩	她們倆	0.999	tamenlia	exact_rank
+他们说	他們說	0.801	tamenshuo	exact_rank
+他奶	他奶	1.000	tanai	exact_rank
+她奶	她奶	0.999	tanai	exact_rank
+她男	她男	0.999	tanan	exact_rank
+探案	探案	1.000	tanan	exact_rank
+躺平	躺平	0.341	tangping	exact_rank	0.320
+躺下	躺下	0.281	tangxia	exact_rank
+唐寅	唐寅	0.251	tangyin	exact_rank	0.327
+探勘	探勘	0.358	tankan	exact_rank
+叹口气	嘆口氣	0.380	tankouqi	exact_rank	0.391
+摊牌	攤牌	0.433	tanpai	exact_rank
+探伤	探傷	0.974	tanshang	exact_rank
+贪玩	貪玩	0.281	tanwan	exact_rank
+逃犯	逃犯	0.797	taofan	exact_rank	0.763
+套票	套票	0.583	taopiao	exact_rank
+淘气	淘氣	0.398	taoqi	exact_rank	0.488
+叨扰	叨擾	0.492	taorao	exact_rank	0.509
+桃树	桃樹	0.393	taoshu	exact_rank	0.405
+他强	他強	0.281	taqiang	exact_rank
+他穷	他窮	0.281	taqiong	exact_rank
+他人	他人	1.000	taren	exact_rank
+她人	她人	0.999	taren	exact_rank
+他手	他手	0.281	tashou	exact_rank
+他帅	他帥	0.281	tashuai	exact_rank
+他说的	他說的	0.801	tashuode	exact_rank
+他忘了	他忘了	0.801	tawangle	exact_rank
+他也	他也	1.000	taye	exact_rank
+他爷	他爺	0.999	taye	exact_rank
+她爷	她爺	0.998	taye	exact_rank
+特爱	特愛	1.000	te'ai	exact_rank
+特矮	特矮	0.999	te'ai	exact_rank
+特爱	特愛	1.000	teai	exact_rank
+特矮	特矮	0.999	teai	exact_rank
+特厚	特厚	1.000	tehou	exact_rank
+特后	特後	0.999	tehou	exact_rank
+特会	特會	0.999	tehui	exact_rank
+特惠	特惠	1.000	tehui	exact_rank
+特小	特小	0.999	texiao	exact_rank
+特效	特效	1.000	texiao	exact_rank
+田东县	田東縣	0.581	tiandongxian	exact_rank
+天翻地覆	天翻地覆	0.649	tianfandifu	exact_rank	0.077
+天宫	天宮	0.591	tiangong	exact_rank	0.634
+田径	田徑	0.567	tianjing	exact_rank	0.629
+天亮	天亮	0.281	tianliang	exact_rank	0.301
+天棚	天棚	0.550	tianpeng	exact_rank
+天王	天王	0.357	tianwang	exact_rank	0.349
+跳得	跳得	0.999	tiaode	exact_rank
+跳的	跳的	1.000	tiaode	exact_rank
+调理	調理	0.945	tiaoli	exact_rank	0.946
+挑唆	挑唆	0.479	tiaosuo	exact_rank	0.489
+提灯	提燈	0.276	tideng	exact_rank	0.290
+贴画	貼畫	0.350	tiehua	exact_rank
+铁甲	鐵甲	0.281	tiejia	exact_rank
+帖木儿	帖木兒	0.854	tiemu'er	exact_rank	0.855
+帖木儿	帖木兒	0.854	tiemuer	exact_rank	0.855
+贴士	貼士	0.244	tieshi	exact_rank	0.200
+提了	提了	0.701	tile	exact_rank
+涕零	涕零	0.332	tiling	exact_rank	0.382
+挺丑	挺醜	0.701	tingchou	exact_rank
+听后	聽後	0.702	tinghou	exact_rank	0.775
+停机	停機	0.281	tingji	exact_rank
+停水	停水	0.701	tingshui	exact_rank
+听完	聽完	0.701	tingwan	exact_rank
+厅长	廳長	0.554	tingzhang	exact_rank	0.550
+汀州	汀州	0.162	tingzhou	exact_rank	0.258
+提琴	提琴	0.792	tiqin	exact_rank	0.769
+体坛	體壇	0.528	titan	exact_rank	0.683
+体香	體香	0.827	tixiang	exact_rank
+通报	通報	0.688	tongbao	exact_rank	0.765
+通达	通達	0.441	tongda	exact_rank
+通风	通風	0.275	tongfeng	exact_rank	0.245
+童工	童工	0.384	tonggong	exact_rank	0.285
+同行	同行	0.458	tonghang	exact_rank
+统建	統建	0.421	tongjian	exact_rank
+同乐	同樂	0.701	tongle	exact_rank
+同名	同名	0.773	tongming	exact_rank
+童年	童年	0.885	tongnian	exact_rank
+同上	同上	1.000	tongshang	exact_rank
+通商	通商	0.999	tongshang	exact_rank
+同堂	同堂	0.441	tongtang	exact_rank
+同行	同行	0.757	tongxing	exact_rank	0.756
+统御	統御	0.441	tongyu	exact_rank
+童真	童真	0.243	tongzhen	exact_rank	0.270
+投保	投保	0.753	toubao	exact_rank
+头孢他啶	頭孢他啶	0.568	toubaotading	exact_rank	0.602
+投靠	投靠	0.499	toukao	exact_rank
+透气	透氣	0.849	touqi	exact_rank
+头衔	頭銜	0.879	touxian	exact_rank
+凸版	凸版	0.999	tuban	exact_rank
+图版	圖版	1.000	tuban	exact_rank
+土地徵	土地徵	0.724	tudizheng	exact_rank	0.572
+涂改	塗改	0.781	tugai	exact_rank
+推倒	推倒	0.919	tuidao	exact_rank	0.910
+退的	退的	0.701	tuide	exact_rank
+退货	退貨	0.467	tuihuo	exact_rank	0.512
+推手	推手	0.940	tuishou	exact_rank
+颓唐	頹唐	0.487	tuitang	exact_rank	0.643
+推脱	推脫	0.943	tuituo	exact_rank	0.760
+推移	推移	0.999	tuiyi	exact_rank
+退役	退役	1.000	tuiyi	exact_rank
+豚鼠	豚鼠	0.553	tunshu	exact_rank
+脱欧	脫歐	0.849	tuo'ou	exact_rank
+脱机	脫機	0.552	tuoji	exact_rank	0.681
+脱欧	脫歐	0.849	tuoou	exact_rank
+驼色	駝色	0.453	tuose	exact_rank	0.560
+妥帖	妥帖	1.000	tuotie	exact_rank
+妥贴	妥貼	0.999	tuotie	exact_rank
+脱销	脫銷	0.849	tuoxiao	exact_rank
+唾液	唾液	0.906	tuoye	exact_rank
+凸起	凸起	0.935	tuqi	exact_rank
+涂炭	塗炭	0.716	tutan	exact_rank	0.841
+图瓦卢	圖瓦盧	0.471	tuwalu	exact_rank	0.747
+图文	圖文	0.535	tuwen	exact_rank
+徒长	徒長	0.561	tuzhang	exact_rank
+外部链接	外部鏈接	0.266	waibulianjie	exact_rank	0.274
+外貌协会	外貌協會	0.271	waimaoxiehui	exact_rank	0.262
+外泄	外泄	0.747	waixie	exact_rank
+网吧	網吧	0.853	wangba	exact_rank	0.844
+望城	望城	0.422	wangcheng	exact_rank	0.472
+王充	王充	0.346	wangchong	exact_rank	0.348
+王储	王儲	0.561	wangchu	exact_rank
+王道	王道	0.548	wangdao	exact_rank	0.470
+王虹	王虹	0.999	wanghong	exact_rank
+网红	網紅	1.000	wanghong	exact_rank
+忘家	忘家	0.999	wangjia	exact_rank
+王家	王家	1.000	wangjia	exact_rank
+王母	王母	0.392	wangmu	exact_rank
+枉然	枉然	0.398	wangran	exact_rank
+网上	網上	0.701	wangshang	exact_rank
+往事	往事	1.000	wangshi	exact_rank
+忘事	忘事	0.999	wangshi	exact_rank
+顽固	頑固	0.441	wangu	exact_rank
+妄想	妄想	0.701	wangxiang	exact_rank
+望月	望月	0.397	wangyue	exact_rank	0.320
+王者	王者	0.701	wangzhe	exact_rank	0.678
+玩家	玩家	0.613	wanjia	exact_rank	0.565
+万千	萬千	0.920	wanqian	exact_rank	0.921
+完胜	完勝	0.562	wansheng	exact_rank	0.500
+卫报	衛報	0.441	weibao	exact_rank
+胃病	胃病	0.476	weibing	exact_rank	0.515
+微尘	微塵	0.562	weichen	exact_rank	0.609
+围城	圍城	1.000	weicheng	exact_rank
+未成	未成	0.999	weicheng	exact_rank
+未定	未定	0.301	weiding	exact_rank	0.281
+卫东	衛東	0.513	weidong	exact_rank	0.580
+潍坊	濰坊	0.561	weifang	exact_rank
+微风	微風	0.788	weifeng	exact_rank
+未果	未果	0.962	weiguo	exact_rank	0.973
+畏惧	畏懼	0.821	weiju	exact_rank
+微克	微克	0.959	weike	exact_rank
+威力	威力	0.701	weili	exact_rank
+威武	威武	0.756	weiwu	exact_rank
+威胁	威脅	0.701	weixie	exact_rank
+卫星	衛星	0.421	weixing	exact_rank
+伟业	偉業	0.701	weiye	exact_rank
+唯有	唯有	1.000	weiyou	exact_rank
+未有	未有	0.999	weiyou	exact_rank
+违章	違章	0.410	weizhang	exact_rank	0.396
+温饱	溫飽	0.811	wenbao	exact_rank	0.246
+文联	文聯	0.283	wenlian	exact_rank	0.243
+文人	文人	1.000	wenren	exact_rank
+问人	問人	0.999	wenren	exact_rank
+闻声	聞聲	0.325	wensheng	exact_rank	0.280
+温室	溫室	0.915	wenshi	exact_rank
+问问	問問	1.000	wenwen	exact_rank
+闻闻	聞聞	0.999	wenwen	exact_rank
+问问看	問問看	1.000	wenwenkan	exact_rank
+闻闻看	聞聞看	0.999	wenwenkan	exact_rank
+温馨	溫馨	1.000	wenxin	exact_rank
+问心	問心	0.999	wenxin	exact_rank
+文职	文職	0.825	wenzhi	exact_rank	0.319
+文中	文中	0.999	wenzhong	exact_rank
+稳重	穩重	1.000	wenzhong	exact_rank
+我把	我把	1.000	woba	exact_rank
+我爸	我爸	0.999	woba	exact_rank
+蜗居	蝸居	0.422	woju	exact_rank
+握拳	握拳	0.701	woquan	exact_rank
+我收	我收	0.999	woshou	exact_rank
+握手	握手	1.000	woshou	exact_rank
+我也	我也	1.000	woye	exact_rank
+我爷	我爺	0.999	woye	exact_rank
+午安	午安	0.319	wu'an	exact_rank
+午安	午安	0.319	wuan	exact_rank
+无毒	無毒	0.810	wudu	exact_rank
+无缝	無縫	0.827	wufeng	exact_rank	0.946
+无感	無感	0.441	wugan	exact_rank
+雾化	霧化	0.835	wuhua	exact_rank
+物件	物件	0.421	wujian	exact_rank	0.505
+无尽	無盡	0.468	wujin	exact_rank	0.500
+污蔑	汙衊	0.932	wumie	exact_rank	0.758
+五十	五十	0.565	wushi	exact_rank	0.567
+午睡	午睡	1.000	wushui	exact_rank	0.909
+无水	無水	0.999	wushui	exact_rank	0.908
+无糖	無糖	0.304	wutang	exact_rank	0.342
+舞厅	舞廳	0.421	wuting	exact_rank	0.773
+武侠	武俠	0.987	wuxia	exact_rank	0.950
+无邪	無邪	0.974	wuxie	exact_rank	0.261
+无需	無需	0.806	wuxu	exact_rank
+无氧	無氧	0.815	wuyang	exact_rank	0.791
+物业	物業	0.721	wuye	exact_rank	0.790
+五一	五一	0.841	wuyi	exact_rank
+无语	無語	0.661	wuyu	exact_rank
+物种	物種	0.421	wuzhong	exact_rank
+屋子	屋子	0.526	wuzi	exact_rank	0.515
+无罪	無罪	0.281	wuzui	exact_rank
+下班	下班	0.915	xiaban	exact_rank
+下功夫	下功夫	0.436	xiagongfu	exact_rank
+下课	下課	0.281	xiake	exact_rank
+馅饼	餡餅	0.808	xianbing	exact_rank	0.760
+香菜	香菜	0.929	xiangcai	exact_rank
+香椿	香椿	0.441	xiangchun	exact_rank
+相待	相待	0.701	xiangdai	exact_rank	1.000
+向东	向東	0.997	xiangdong	exact_rank	0.976
+相仿	相仿	0.701	xiangfang	exact_rank
+想喝	想喝	0.701	xianghe	exact_rank
+香火	香火	0.701	xianghuo	exact_rank
+想家	想家	0.701	xiangjia	exact_rank
+香蕉	香蕉	0.802	xiangjiao	exact_rank
+橡胶垫	橡膠墊	0.645	xiangjiaodian	exact_rank	0.357
+详解	詳解	0.843	xiangjie	exact_rank	0.849
+相聚	相聚	0.816	xiangju	exact_rank
+响亮	響亮	0.828	xiangliang	exact_rank	0.837
+相片	相片	0.491	xiangpian	exact_rank	0.444
+香山	香山	0.701	xiangshan	exact_rank	0.646
+湘潭	湘潭	0.281	xiangtan	exact_rank
+象限	象限	0.441	xiangxian	exact_rank
+湘绣	湘繡	0.701	xiangxiu	exact_rank
+象牙	象牙	0.701	xiangya	exact_rank
+襄阳	襄陽	0.701	xiangyang	exact_rank
+相遇	相遇	0.991	xiangyu	exact_rank	0.997
+相撞	相撞	0.701	xiangzhuang	exact_rank
+贤惠	賢惠	0.281	xianhui	exact_rank
+显灵	顯靈	0.492	xianling	exact_rank	0.585
+先买	先買	1.000	xianmai	exact_rank
+先卖	先賣	0.999	xianmai	exact_rank
+闲情	閒情	0.448	xianqing	exact_rank	0.482
+现任	現任	1.000	xianren	exact_rank
+闲人	閒人	0.999	xianren	exact_rank
+闲谈	閒談	1.000	xiantan	exact_rank
+险滩	險灘	0.999	xiantan	exact_rank
+先要	先要	1.000	xianyao	exact_rank
+险要	險要	0.999	xianyao	exact_rank
+先祖	先祖	0.506	xianzu	exact_rank	0.472
+小贝	小貝	0.561	xiaobei	exact_rank
+小病	小病	0.349	xiaobing	exact_rank	0.369
+小菜	小菜	0.281	xiaocai	exact_rank
+小店	小店	0.701	xiaodian	exact_rank
+小豆	小豆	0.877	xiaodou	exact_rank	0.764
+小姑	小姑	0.701	xiaogu	exact_rank
+小河	小河	0.701	xiaohe	exact_rank
+销魂	銷魂	0.423	xiaohun	exact_rank	0.413
+小脚	小腳	0.281	xiaojiao	exact_rank
+小名	小名	0.957	xiaoming	exact_rank
+小强	小強	0.531	xiaoqiang	exact_rank	1.000
+萧蔷	蕭薔	0.530	xiaoqiang	exact_rank	0.999
+小球	小球	0.477	xiaoqiu	exact_rank
+小沈	小沈	0.281	xiaoshen	exact_rank
+小王	小王	0.576	xiaowang	exact_rank
+校招	校招	0.281	xiaozhao	exact_rank
+消肿	消腫	0.139	xiaozhong	exact_rank
+小酌	小酌	0.281	xiaozhuo	exact_rank
+下士	下士	0.431	xiashi	exact_rank	0.503
+夏装	夏裝	0.654	xiazhuang	exact_rank
+写吧	寫吧	0.281	xieba	exact_rank
+写到	寫到	0.701	xiedao	exact_rank
+鞋底	鞋底	0.621	xiedi	exact_rank	0.659
+亵渎	褻瀆	0.441	xiedu	exact_rank
+协和	協和	0.970	xiehe	exact_rank
+邪教	邪教	0.395	xiejiao	exact_rank	0.362
+写了	寫了	0.701	xiele	exact_rank
+写吗	寫嗎	0.281	xiema	exact_rank
+歇斯底里	歇斯底里	0.598	xiesidili	exact_rank
+西非	西非	0.441	xifei	exact_rank
+细化	細化	0.290	xihua	exact_rank
+希拉里	希拉里	1.000	xilali	exact_rank
+席拉利	席拉利	0.999	xilali	exact_rank
+西凉	西涼	0.721	xiliang	exact_rank
+心安	心安	0.398	xin'an	exact_rank
+心爱	心愛	0.709	xinai	exact_rank	0.704
+新店	新店	0.441	xindian	exact_rank
+心扉	心扉	0.441	xinfei	exact_rank
+信封	信封	0.816	xinfeng	exact_rank
+心肝	心肝	0.681	xingan	exact_rank	0.643
+星际	星際	0.934	xingji	exact_rank	0.943
+姓名	姓名	0.991	xingming	exact_rank
+形势	形勢	0.999	xingshi	exact_rank
+形式	形式	1.000	xingshi	exact_rank
+行书	行書	0.523	xingshu	exact_rank	0.574
+新规	新規	0.633	xingui	exact_rank	0.611
+星星	星星	0.602	xingxing	exact_rank
+兴业	興業	0.517	xingye	exact_rank	0.587
+心肌	心肌	0.701	xinji	exact_rank	0.470
+新晋	新晉	0.735	xinjin	exact_rank	0.786
+新几内亚	新幾內亞	0.231	xinjineiya	exact_rank	0.243
+心率	心率	0.471	xinlv	exact_rank
+新奇	新奇	0.281	xinqi	exact_rank
+新桥	新橋	0.441	xinqiao	exact_rank	0.270
+心思	心思	1.000	xinsi	exact_rank
+心死	心死	0.999	xinsi	exact_rank
+息怒	息怒	0.701	xinu	exact_rank
+凶器	兇器	0.577	xiongqi	exact_rank	0.622
+胸腔	胸腔	0.469	xiongqiang	exact_rank	0.622
+胸罩	胸罩	0.384	xiongzhao	exact_rank	0.493
+西皮	西皮	0.417	xipi	exact_rank
+吸入	吸入	0.281	xiru	exact_rank
+吸水	吸水	0.701	xishui	exact_rank
+西乡	西鄉	0.949	xixiang	exact_rank	0.805
+夕阳	夕陽	0.789	xiyang	exact_rank	0.814
+旋光	旋光	0.516	xuanguang	exact_rank
+宣教士	宣教士	0.519	xuanjiaoshi	exact_rank	0.534
+选题	選題	0.516	xuanti	exact_rank	0.462
+悬疑	懸疑	0.648	xuanyi	exact_rank	0.597
+学历	學歷	1.000	xueli	exact_rank
+雪梨	雪梨	0.999	xueli	exact_rank
+血清蛋白	血清蛋白	0.581	xueqingdanbai	exact_rank
+血清素	血清素	0.511	xueqingsu	exact_rank
+雪人	雪人	0.532	xueren	exact_rank	0.445
+雪影	雪影	0.412	xueying	exact_rank	0.381
+许可	許可	0.734	xuke	exact_rank	0.776
+逊克	遜克	0.561	xunke	exact_rank
+寻人启事	尋人啟事	0.801	xunrenqishi	exact_rank
+徐总	徐總	0.281	xuzong	exact_rank
+雅典	雅典	0.561	yadian	exact_rank
+亚丁	亞丁	0.721	yading	exact_rank
+丫鬟	丫鬟	0.472	yahuan	exact_rank	0.465
+亚麻籽油	亞麻籽油	0.581	yamaziyou	exact_rank
+延安	延安	1.000	yan'an	exact_rank
+沿岸	沿岸	0.999	yan'an	exact_rank
+延安	延安	1.000	yanan	exact_rank
+沿岸	沿岸	0.999	yanan	exact_rank
+眼袋	眼袋	0.561	yandai	exact_rank	0.442
+严防	嚴防	0.690	yanfang	exact_rank	0.612
+养病	養病	0.441	yangbing	exact_rank
+央行	央行	0.495	yanghang	exact_rank
+羊角	羊角	0.421	yangjiao	exact_rank
+养料	養料	0.441	yangliao	exact_rank
+阳明	陽明	0.976	yangming	exact_rank
+央视	央視	0.560	yangshi	exact_rank	0.539
+仰天	仰天	0.994	yangtian	exact_rank	0.267
+羊油	羊油	0.356	yangyou	exact_rank
+咽喉	咽喉	0.281	yanhou	exact_rank
+烟花	煙花	0.860	yanhua	exact_rank
+演讲	演講	0.884	yanjiang	exact_rank	0.857
+眼眉	眼眉	0.299	yanmei	exact_rank	0.309
+眼目	眼目	0.745	yanmu	exact_rank	0.684
+眼圈	眼圈	1.000	yanquan	exact_rank
+言泉	言泉	0.999	yanquan	exact_rank
+芫荽	芫荽	0.481	yansui	exact_rank
+燕窝	燕窩	0.455	yanwo	exact_rank
+眼下	眼下	0.701	yanxia	exact_rank
+眼线	眼線	0.746	yanxian	exact_rank
+言行	言行	0.988	yanxing	exact_rank	0.980
+言语	言語	0.281	yanyu	exact_rank
+眼罩	眼罩	0.561	yanzhao	exact_rank
+要到	要到	1.000	yaodao	exact_rank
+要道	要道	0.999	yaodao	exact_rank
+要和	要和	1.000	yaohe	exact_rank
+要喝	要喝	0.999	yaohe	exact_rank
+腰间	腰間	0.281	yaojian	exact_rank	0.311
+要领	要領	0.701	yaoling	exact_rank
+妖魔	妖魔	1.000	yaomo	exact_rank
+要摸	要摸	0.999	yaomo	exact_rank
+妖孽	妖孽	0.572	yaonie	exact_rank	0.485
+要甜	要甜	1.000	yaotian	exact_rank
+要舔	要舔	0.999	yaotian	exact_rank
+腰斩	腰斬	1.000	yaozhan	exact_rank
+要站	要站	0.999	yaozhan	exact_rank
+腰子	腰子	0.547	yaozi	exact_rank
+要做	要做	1.000	yaozuo	exact_rank
+要坐	要坐	0.999	yaozuo	exact_rank
+亚齐	亞齊	0.561	yaqi	exact_rank	0.257
+压线	壓線	0.502	yaxian	exact_rank
+押韵	押韻	0.897	yayun	exact_rank	0.888
+雅正	雅正	0.729	yazheng	exact_rank
+夜班	夜班	0.561	yeban	exact_rank
+夜叉	夜叉	0.701	yecha	exact_rank
+液滴	液滴	0.701	yedi	exact_rank
+夜店	夜店	0.701	yedian	exact_rank
+夜间	夜間	0.281	yejian	exact_rank
+夜景	夜景	0.471	yejing	exact_rank
+也门	也門	0.999	yemen	exact_rank
+爷们	爺們	1.000	yemen	exact_rank
+椰蓉	椰蓉	0.339	yerong	exact_rank	0.340
+野兽	野獸	0.701	yeshou	exact_rank
+耶稣会士	耶穌會士	0.261	yesuhuishi	exact_rank	0.279
+夜晚	夜晚	0.701	yewan	exact_rank
+野味	野味	0.701	yewei	exact_rank
+叶问	葉問	0.701	yewen	exact_rank
+夜莺	夜鶯	0.560	yeying	exact_rank	0.561
+议案	議案	0.701	yian	exact_rank
+一杯	一杯	1.000	yibei	exact_rank
+椅背	椅背	0.999	yibei	exact_rank
+一波	一波	1.000	yibo	exact_rank	0.280
+衣钵	衣缽	0.999	yibo	exact_rank	0.256
+一场	一場	0.701	yichang	exact_rank
+一处	一處	1.000	yichu	exact_rank
+移除	移除	0.999	yichu	exact_rank
+依从	依從	0.520	yicong	exact_rank	0.999
+已从	已從	0.521	yicong	exact_rank	1.000
+一道	一道	1.000	yidao	exact_rank
+移到	移到	0.999	yidao	exact_rank
+一栋	一棟	0.420	yidong	exact_rank	0.999
+移动	移動	0.436	yidong	exact_rank	1.000
+已发布	已發布	0.801	yifabu	exact_rank
+一贯	一貫	0.701	yiguan	exact_rank
+已关闭	已關閉	0.801	yiguanbi	exact_rank
+一会	一會	0.701	yihui	exact_rank
+疑惑	疑惑	0.915	yihuo	exact_rank
+一讲	一講	0.405	yijiang	exact_rank
+一角	一角	1.000	yijiao	exact_rank
+衣角	衣角	0.999	yijiao	exact_rank
+一家子	一家子	0.901	yijiazi	exact_rank
+一句	一句	0.938	yiju	exact_rank	0.940
+依靠	依靠	1.000	yikao	exact_rank
+倚靠	倚靠	0.999	yikao	exact_rank
+以来	以來	1.000	yilai	exact_rank
+依赖	依賴	0.999	yilai	exact_rank
+一览	一覽	0.658	yilan	exact_rank	0.642
+一愣	一愣	0.281	yileng	exact_rank
+一脸	一臉	0.324	yilian	exact_rank
+异亮氨酸	異亮氨酸	0.581	yiliang'ansuan	exact_rank
+异亮氨酸	異亮氨酸	0.581	yiliangansuan	exact_rank
+衣领	衣領	0.651	yiling	exact_rank
+一流	一流	0.951	yiliu	exact_rank	0.848
+一楼	一樓	1.000	yilou	exact_rank
+遗漏	遺漏	0.999	yilou	exact_rank
+溢美之词	溢美之詞	0.849	yimeizhici	exact_rank	0.843
+一秒	一秒	0.999	yimiao	exact_rank
+疫苗	疫苗	1.000	yimiao	exact_rank
+阴暗	陰暗	0.783	yinan	exact_rank
+音符	音符	0.666	yinfu	exact_rank	0.634
+硬撑	硬撐	0.994	yingcheng	exact_rank	0.993
+硬的	硬的	0.999	yingde	exact_rank
+赢得	贏得	1.000	yingde	exact_rank
+莺歌	鶯歌	0.348	yingge	exact_rank	0.341
+荧光素	熒光素	0.511	yingguangsu	exact_rank
+英国	英國	0.701	yingguo	exact_rank	1.000
+应尽	應盡	0.281	yingjin	exact_rank
+英明	英明	0.561	yingming	exact_rank
+因公	因公	0.357	yingong	exact_rank	0.315
+硬派	硬派	0.421	yingpai	exact_rank
+硬伤	硬傷	0.281	yingshang	exact_rank
+影视	影視	0.801	yingshi	exact_rank
+营收	營收	0.737	yingshou	exact_rank	0.691
+鹰潭	鷹潭	0.561	yingtan	exact_rank
+引脚	引腳	0.421	yinjiao	exact_rank	0.508
+阴茎	陰莖	0.664	yinjing	exact_rank	0.680
+引燃	引燃	0.601	yinran	exact_rank	0.642
+隐式	隱式	0.999	yinshi	exact_rank
+饮食	飲食	1.000	yinshi	exact_rank
+饮水	飲水	0.281	yinshui	exact_rank
+印太	印太	0.150	yintai	exact_rank	0.204
+隐血	隱血	0.561	yinxue	exact_rank	0.399
+隐隐	隱隱	0.573	yinyin	exact_rank	0.962
+引用	引用	0.779	yinyong	exact_rank	0.769
+因缘	因緣	0.503	yinyuan	exact_rank	0.521
+印证	印證	0.938	yinzheng	exact_rank	0.937
+以强凌弱	以強凌弱	0.833	yiqianglingruo	exact_rank	0.826
+一曲	一曲	0.419	yiqu	exact_rank	0.431
+一扇	一扇	0.530	yishan	exact_rank	0.282
+一说	一說	1.000	yishuo	exact_rank
+已说	已說	0.999	yishuo	exact_rank
+意外	意外	0.581	yiwai	exact_rank
+一万	一萬	0.561	yiwan	exact_rank	0.581
+已完成	已完成	0.801	yiwancheng	exact_rank
+义务兵	義務兵	0.471	yiwubing	exact_rank	0.481
+一席话	一席話	0.896	yixihua	exact_rank	0.917
+一心	一心	0.281	yixin	exact_rank
+依循	依循	0.488	yixun	exact_rank	0.524
+一夜	一夜	0.421	yiye	exact_rank	1.000
+一页	一頁	0.420	yiye	exact_rank	0.999
+已用	已用	0.615	yiyong	exact_rank	0.566
+宜于	宜於	0.999	yiyu	exact_rank
+抑郁	抑鬱	1.000	yiyu	exact_rank
+意蕴	意蘊	0.483	yiyun	exact_rank	0.511
+一张	一張	1.000	yizhang	exact_rank
+一章	一章	0.999	yizhang	exact_rank
+用尽	用盡	0.701	yongjin	exact_rank	0.792
+涌入	湧入	0.281	yongru	exact_rank
+用心	用心	0.830	yongxin	exact_rank
+有备	有備	0.719	youbei	exact_rank	1.000
+有悖	有悖	0.718	youbei	exact_rank	0.999
+有差	有差	0.701	youcha	exact_rank
+有的	有的	0.701	youde	exact_rank
+有点	有點	0.701	youdian	exact_rank
+右舵	右舵	0.561	youduo	exact_rank
+有光	有光	0.320	youguang	exact_rank	0.282
+有何	有何	0.701	youhe	exact_rank
+诱惑	誘惑	0.701	youhuo	exact_rank	0.996
+油价	油價	0.701	youjia	exact_rank
+有理性	有理性	0.895	youlixing	exact_rank	0.877
+又没	又沒	1.000	youmei	exact_rank
+有没	有沒	0.999	youmei	exact_rank
+有趣	有趣	0.701	youqu	exact_rank
+悠然	悠然	0.281	youran	exact_rank
+忧伤	憂傷	0.915	youshang	exact_rank
+有神	有神	0.692	youshen	exact_rank	0.778
+由他去	由他去	0.801	youtaqu	exact_rank
+游艇	遊艇	0.701	youting	exact_rank	0.611
+幼童	幼童	0.527	youtong	exact_rank	0.564
+游玩	遊玩	0.701	youwan	exact_rank
+有无	有無	0.701	youwu	exact_rank	0.984
+游戏	遊戲	0.701	youxi	exact_rank
+有效率	有效率	0.400	youxiaolv	exact_rank
+有希望	有希望	1.000	youxiwang	exact_rank
+游戏王	遊戲王	0.999	youxiwang	exact_rank
+友谊	友誼	0.701	youyi	exact_rank
+又有	又有	0.701	youyou	exact_rank
+犹豫	猶豫	0.999	youyu	exact_rank
+由于	由於	1.000	youyu	exact_rank
+由着他	由著他	0.801	youzheta	exact_rank	0.781
+有种	有種	0.835	youzhong	exact_rank	0.935
+游走	遊走	0.701	youzou	exact_rank
+冤案	冤案	0.621	yuan'an	exact_rank	0.561
+冤案	冤案	0.621	yuanan	exact_rank	0.561
+原价	原價	0.315	yuanjia	exact_rank	0.385
+元山	元山	0.421	yuanshan	exact_rank
+原生	原生	0.281	yuansheng	exact_rank
+远藤	遠藤	0.520	yuanteng	exact_rank	0.539
+圆通	圓通	0.461	yuantong	exact_rank	0.427
+原图	原圖	0.440	yuantu	exact_rank	0.456
+圆舞	圓舞	0.721	yuanwu	exact_rank
+原有	原有	1.000	yuanyou	exact_rank
+缘由	緣由	0.999	yuanyou	exact_rank
+原子	原子	0.999	yuanzi	exact_rank
+院子	院子	1.000	yuanzi	exact_rank
+远足	遠足	0.550	yuanzu	exact_rank
+语病	語病	0.261	yubing	exact_rank	0.394
+玉成	玉成	0.417	yucheng	exact_rank
+月底	月底	0.701	yuedi	exact_rank
+越过	越過	0.701	yueguo	exact_rank	1.000
+月季	月季	1.000	yueji	exact_rank
+越级	越級	0.999	yueji	exact_rank
+越剧	越劇	0.777	yueju	exact_rank
+月龄	月齡	0.398	yueling	exact_rank	0.436
+越南	越南	0.701	yuenan	exact_rank	1.000
+越文	越文	0.646	yuewen	exact_rank	0.505
+月薪	月薪	0.849	yuexin	exact_rank
+乐章	樂章	0.429	yuezhang	exact_rank	0.482
+语法	語法	0.951	yufa	exact_rank	0.931
+鱼缸	魚缸	0.480	yugang	exact_rank	0.477
+雨果	雨果	0.883	yuguo	exact_rank	0.444
+于洪	于洪	0.421	yuhong	exact_rank
+雨湖	雨湖	0.716	yuhu	exact_rank	0.708
+瑜伽	瑜伽	0.835	yujia	exact_rank	0.837
+愚昧	愚昧	0.891	yumei	exact_rank	1.000
+裕美	裕美	0.890	yumei	exact_rank	0.999
+育苗	育苗	0.521	yumiao	exact_rank
+晕动病	暈動病	0.511	yundongbing	exact_rank
+蕴含	蘊含	1.000	yunhan	exact_rank
+蕴涵	蘊涵	0.999	yunhan	exact_rank
+晕死	暈死	0.336	yunsi	exact_rank
+云台	云台	0.492	yuntai	exact_rank	0.997
+浴袍	浴袍	0.345	yupao	exact_rank
+雨声	雨聲	0.657	yusheng	exact_rank	0.398
+与他	與他	0.701	yuta	exact_rank	0.281
+鱼丸	魚丸	0.382	yuwan	exact_rank	0.402
+预习	預習	0.708	yuxi	exact_rank	0.628
+语序	語序	0.849	yuxu	exact_rank
+育有	育有	0.561	yuyou	exact_rank
+咋会	咋會	0.549	zahui	exact_rank	0.524
+在哪里	在哪裡	1.000	zainali	exact_rank
+在那里	在那裡	0.999	zainali	exact_rank
+在线	在線	0.991	zaixian	exact_rank	0.989
+在意	在意	0.915	zaiyi	exact_rank
+再有	再有	1.000	zaiyou	exact_rank
+在有	在有	0.999	zaiyou	exact_rank
+咋想	咋想	0.371	zaxiang	exact_rank
+铡刀	鍘刀	0.257	zhadao	exact_rank	0.229
+诈唬	詐唬	0.815	zhahu	exact_rank	0.835
+摘记	摘記	0.561	zhaiji	exact_rank
+长官	長官	0.970	zhangguan	exact_rank	0.981
+丈量	丈量	0.449	zhangliang	exact_rank	0.384
+仗义	仗義	0.373	zhangyi	exact_rank	0.616
+张总	張總	0.281	zhangzong	exact_rank
+战绩	戰績	0.916	zhanji	exact_rank	0.893
+占据	佔據	1.000	zhanju	exact_rank
+战局	戰局	0.999	zhanju	exact_rank
+着花	著花	0.243	zhaohua	exact_rank
+招数	招數	0.808	zhaoshu	exact_rank	0.805
+招摇	招搖	0.999	zhaoyao	exact_rank
+照耀	照耀	1.000	zhaoyao	exact_rank
+这会	這會	1.000	zhehui	exact_rank
+这回	這回	0.999	zhehui	exact_rank
+真爱	真愛	1.000	zhenai	exact_rank
+真矮	真矮	0.999	zhenai	exact_rank
+真丑	真醜	1.000	zhenchou	exact_rank
+真愁	真愁	0.999	zhenchou	exact_rank
+真臭	真臭	0.998	zhenchou	exact_rank
+真短	真短	0.999	zhenduan	exact_rank
+诊断	診斷	1.000	zhenduan	exact_rank
+针法	針法	0.441	zhenfa	exact_rank
+整饬	整飭	0.399	zhengchi	exact_rank	0.378
+正的	正的	0.701	zhengde	exact_rank
+征地	徵地	0.441	zhengdi	exact_rank	0.465
+争锋	爭鋒	1.000	zhengfeng	exact_rank
+整风	整風	0.999	zhengfeng	exact_rank
+政府	政府	1.000	zhengfu	exact_rank
+整副	整副	0.999	zhengfu	exact_rank
+整幅	整幅	0.998	zhengfu	exact_rank
+整件	整件	0.999	zhengjian	exact_rank
+整间	整間	0.998	zhengjian	exact_rank
+证件	證件	1.000	zhengjian	exact_rank
+睁开	睜開	0.351	zhengkai	exact_rank	0.436
+郑码	鄭碼	0.281	zhengma	exact_rank
+整面	整面	0.999	zhengmian	exact_rank
+正面	正面	1.000	zhengmian	exact_rank
+正品	正品	0.510	zhengpin	exact_rank	0.435
+整瓶	整瓶	0.999	zhengping	exact_rank
+正平	正平	1.000	zhengping	exact_rank
+整容	整容	0.501	zhengrong	exact_rank	0.466
+整数	整數	0.999	zhengshu	exact_rank
+证书	證書	1.000	zhengshu	exact_rank
+珍贵	珍貴	1.000	zhengui	exact_rank
+真贵	真貴	0.999	zhengui	exact_rank
+整形	整形	0.420	zhengxing	exact_rank
+整夜	整夜	0.701	zhengye	exact_rank
+政治	政治	1.000	zhengzhi	exact_rank
+整只	整隻	0.999	zhengzhi	exact_rank
+政治化	政治化	0.621	zhengzhihua	exact_rank
+整幢	整幢	0.999	zhengzhuang	exact_rank
+症状	症狀	1.000	zhengzhuang	exact_rank
+镇海	鎮海	0.420	zhenhai	exact_rank	0.433
+真腊	真臘	1.000	zhenla	exact_rank
+真辣	真辣	0.999	zhenla	exact_rank
+真是	真是	0.701	zhenshi	exact_rank
+珍惜	珍惜	0.741	zhenxi	exact_rank	0.819
+珍重	珍重	0.708	zhenzhong	exact_rank
+珍珠岩	珍珠岩	1.000	zhenzhuyan	exact_rank	0.880
+真珠岩	真珠岩	0.999	zhenzhuyan	exact_rank	0.879
+这一首	這一首	0.801	zheyishou	exact_rank	0.751
+褶子	褶子	0.768	zhezi	exact_rank	0.587
+制霸	制霸	0.281	zhiba	exact_rank
+支撑	支撐	1.000	zhicheng	exact_rank
+职称	職稱	0.999	zhicheng	exact_rank
+指代	指代	0.420	zhidai	exact_rank	0.505
+值得	值得	0.701	zhide	exact_rank
+制定好	制定好	0.801	zhidinghao	exact_rank	0.800
+制定了	制定了	0.801	zhidingle	exact_rank	0.800
+制度	制度	0.701	zhidu	exact_rank
+之多	之多	1.000	zhiduo	exact_rank
+至多	至多	0.999	zhiduo	exact_rank
+执法	執法	1.000	zhifa	exact_rank
+指法	指法	0.999	zhifa	exact_rank
+之光	之光	0.281	zhiguang	exact_rank
+酯化	酯化	0.407	zhihua	exact_rank
+知觉	知覺	0.281	zhijue	exact_rank
+值类型	值類型	0.639	zhileixing	exact_rank
+之美	之美	0.441	zhimei	exact_rank
+质谱	質譜	0.676	zhipu	exact_rank	0.733
+之气	之氣	0.315	zhiqi	exact_rank
+制取	製取	0.701	zhiqu	exact_rank
+植入	植入	0.281	zhiru	exact_rank
+置身	置身	0.660	zhishen	exact_rank	0.727
+指示灯	指示燈	0.640	zhishideng	exact_rank	0.646
+指纹	指紋	0.595	zhiwen	exact_rank	0.597
+植物	植物	1.000	zhiwu	exact_rank
+职务	職務	0.999	zhiwu	exact_rank
+窒息	窒息	0.857	zhixi	exact_rank
+支线	支線	0.999	zhixian	exact_rank	0.998
+直线	直線	1.000	zhixian	exact_rank
+职衔	職銜	0.998	zhixian	exact_rank	0.999
+之心	之心	0.744	zhixin	exact_rank
+指责	指責	0.999	zhize	exact_rank
+职责	職責	1.000	zhize	exact_rank
+蜘蛛	蜘蛛	0.881	zhizhu	exact_rank
+中北	中北	0.753	zhongbei	exact_rank
+中标	中標	0.435	zhongbiao	exact_rank	0.521
+重病	重病	0.419	zhongbing	exact_rank	0.415
+忠臣	忠臣	0.472	zhongchen	exact_rank
+中毒	中毒	0.510	zhongdu	exact_rank
+中缝	中縫	0.999	zhongfeng	exact_rank
+中风	中風	1.000	zhongfeng	exact_rank
+中级	中級	0.692	zhongji	exact_rank	0.678
+中介	中介	0.933	zhongjie	exact_rank	0.826
+仲尼	仲尼	0.224	zhongni	exact_rank
+中水	中水	1.000	zhongshui	exact_rank
+重水	重水	0.999	zhongshui	exact_rank
+中兴	中興	0.870	zhongxing	exact_rank	0.800
+中学	中學	0.701	zhongxue	exact_rank
+中原	中原	0.582	zhongyuan	exact_rank	0.608
+重症	重症	0.369	zhongzheng	exact_rank
+周而复	周而復	0.625	zhou'erfu	exact_rank	0.668
+周长	周長	0.879	zhouchang	exact_rank	0.309
+周而复	周而復	0.625	zhouerfu	exact_rank	0.668
+周书	周書	0.849	zhoushu	exact_rank
+周扬	周揚	0.275	zhouyang	exact_rank	0.242
+转递	轉遞	0.360	zhuandi	exact_rank	0.359
+装逼	裝逼	0.453	zhuangbi	exact_rank	0.447
+专辑	專輯	0.577	zhuanji	exact_rank	0.519
+转录	轉錄	0.722	zhuanlu	exact_rank	0.693
+赚钱	賺錢	0.701	zhuanqian	exact_rank	1.000
+转圈	轉圈	0.596	zhuanquan	exact_rank	0.448
+专人	專人	0.451	zhuanren	exact_rank
+转正	轉正	0.545	zhuanzheng	exact_rank	0.544
+住处	住處	0.948	zhuchu	exact_rank	0.957
+主次	主次	0.954	zhuci	exact_rank	0.958
+猪肚	豬肚	0.347	zhudu	exact_rank	0.380
+祝福	祝福	0.971	zhufu	exact_rank	0.966
+猪肝	豬肝	0.361	zhugan	exact_rank	0.437
+诸葛	諸葛	0.695	zhuge	exact_rank	0.602
+追回	追回	0.759	zhuihui	exact_rank
+追星	追星	0.648	zhuixing	exact_rank	0.613
+赘婿	贅婿	0.367	zhuixu	exact_rank	0.354
+住了	住了	0.701	zhule	exact_rank
+著录	著錄	0.924	zhulu	exact_rank	0.921
+侏罗	侏羅	0.281	zhuluo	exact_rank
+桌边	桌邊	0.424	zhuobian	exact_rank	0.359
+猪排	豬排	0.393	zhupai	exact_rank	0.426
+煮熟	煮熟	0.849	zhushu	exact_rank	0.848
+主体	主體	0.999	zhuti	exact_rank
+主题	主題	1.000	zhuti	exact_rank
+主语	主語	1.000	zhuyu	exact_rank
+逐玉	逐玉	0.999	zhuyu	exact_rank
+自成	自成	0.999	zicheng	exact_rank
+自称	自稱	1.000	zicheng	exact_rank
+自大	自大	1.000	zida	exact_rank
+自打	自打	0.999	zida	exact_rank
+子宫	子宮	0.970	zigong	exact_rank
+字画	字畫	0.701	zihua	exact_rank	0.400
+自毁	自毀	0.701	zihui	exact_rank	0.605
+自理	自理	1.000	zili	exact_rank
+自立	自立	0.999	zili	exact_rank
+自欺	自欺	0.555	ziqi	exact_rank	0.508
+恣情	恣情	0.849	ziqing	exact_rank
+紫檀	紫檀	0.281	zitan	exact_rank
+滋味	滋味	1.000	ziwei	exact_rank
+自慰	自慰	0.999	ziwei	exact_rank
+自行	自行	0.701	zixing	exact_rank
+自证	自證	1.000	zizheng	exact_rank
+资政	資政	0.999	zizheng	exact_rank
+自重	自重	1.000	zizhong	exact_rank
+辎重	輜重	0.999	zizhong	exact_rank
+自传	自傳	1.000	zizhuan	exact_rank
+自转	自轉	0.999	zizhuan	exact_rank
+纵深	縱深	1.000	zongshen	exact_rank
+纵身	縱身	0.999	zongshen	exact_rank
+揍他	揍他	0.281	zouta	exact_rank
+祖传	祖傳	0.458	zuchuan	exact_rank	0.517
+祖坟	祖墳	0.529	zufen	exact_rank	0.501
+最爱	最愛	1.000	zui'ai	exact_rank
+最矮	最矮	0.999	zui'ai	exact_rank
+最爱	最愛	1.000	zuiai	exact_rank
+最矮	最矮	0.999	zuiai	exact_rank
+最后一站	最後一站	0.655	zuihouyizhan	exact_rank	0.783
+嘴尖	嘴尖	1.000	zuijian	exact_rank
+最贱	最賤	0.999	zuijian	exact_rank
+最久	最久	0.999	zuijiu	exact_rank
+醉酒	醉酒	1.000	zuijiu	exact_rank
+嘴上	嘴上	1.000	zuishang	exact_rank
+最上	最上	0.999	zuishang	exact_rank
+最为	最為	1.000	zuiwei	exact_rank
+最尾	最尾	0.999	zuiwei	exact_rank
+最右	最右	0.999	zuiyou	exact_rank
+最有	最有	1.000	zuiyou	exact_rank
+组建	組建	1.000	zujian	exact_rank
+足见	足見	0.999	zujian	exact_rank
+作答	作答	0.999	zuoda	exact_rank
+做大	做大	1.000	zuoda	exact_rank
+做东	做東	0.420	zuodong	exact_rank	0.287
+做过	做過	0.701	zuoguo	exact_rank
+左键	左鍵	0.621	zuojian	exact_rank	0.280
+佐料	佐料	0.421	zuoliao	exact_rank	0.422
+做吗	做嗎	0.281	zuoma	exact_rank
+作文	作文	0.701	zuowen	exact_rank	0.781
+做主	做主	0.818	zuozhu	exact_rank	0.844
+祖屋	祖屋	0.712	zuwu	exact_rank	0.703
+组织	組織	0.701	zuzhi	exact_rank
+租住	租住	0.350	zuzhu	exact_rank	0.280
