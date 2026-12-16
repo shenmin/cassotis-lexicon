@@ -22,7 +22,7 @@ HEADERS = {'common': "# Everyday words, 2026-11-04, the more frequent ones: 要�
 SIZES = {'common': 142, 'less': 91}
 REQUESTED = ['要装', '要抱', '要弄', '要保', '要煲', '要报', '要包', '要房', '要车', '要找', '要招', '要带', '要戴', '要等', '要搞', '要告', '要唱', '要喊', '要黑']
 HEADER_FORCED = '# Weighted anew on 2026-11-04: import-weight words that held a word of the batch under them on its key (咬人, 窈窕, 腰腹, 妖气, 舀起, 腰际; 耀斑 and 腰板 at 202 and 201, just above 要搬: higher weights turned the long case 当下有正事要办) and 要用 and 要饭 of earlier blocks, weighted as the blocks above.'
-FORCED = [('yaoyong', '要用', '要用', 414), ('yaofan', '要饭', '要飯', 271), ('yaofu', '腰腹', '腰腹', 600), ('yaoban', '腰板', '腰板', 201), ('yaoban', '耀斑', '耀斑', 202), ('yaotiao', '窈窕', '窈窕', 600), ('yaoqi', '妖气', '妖氣', 400), ('yaoqi', '舀起', '舀起', 201), ('yaoji', '腰际', '腰際', 202), ('yaoren', '咬人', '咬人', 600)]
+FORCED = [('yaoyong', '要用', '要用', 416), ('yaofan', '要饭', '要飯', 1000), ('yaofu', '腰腹', '腰腹', 600), ('yaoban', '腰板', '腰板', 201), ('yaoban', '耀斑', '耀斑', 202), ('yaotiao', '窈窕', '窈窕', 600), ('yaoqi', '妖气', '妖氣', 400), ('yaoqi', '舀起', '舀起', 201), ('yaoji', '腰际', '腰際', 202), ('yaoren', '咬人', '咬人', 1000)]
 ROWS = tuple(row[:4] for header in HEADERS.values() for row in block(header))
 
 
@@ -81,7 +81,12 @@ class DailyYaoWordsTests(unittest.TestCase):
                 self.assertEqual([str(row[3]), "no_contains"], rows[(row[0], row[index])])
                 self.assertEqual(count_prior(variant, (row[0], row[index]), strings=True), prior[(row[0], row[index])])
             for row in FORCED:
-                self.assertEqual(str(row[3]), rows[(row[0], row[index])][0])
+                weight = LATER_TC.get(row[:2], row[3]) if variant == "tc" else row[3]
+                self.assertEqual(str(weight), rows[(row[0], row[index])][0])
+
+
+# Traditional weights the firstword2 batch (2026-12-17) gave where they differ from the simplified ones.
+LATER_TC = {('yaoyong', '要用'): 441}
 
 
 if __name__ == "__main__":

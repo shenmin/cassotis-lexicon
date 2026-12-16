@@ -36,10 +36,10 @@ BELOW = [("bazhan", "八站", "霸占"), ("shizhan", "十站", "实战"), ("sizh
 FORCED = {
     ("sanzhan", "三站"): 400,
     ("daozhan", "到站"): 600,
-    ("chuzhan", "出站"): 739,
+    ("chuzhan", "出站"): 776,
     ("baozhan", "报站"): 400,
     ("difengxian", "低风险"): 600,
-    ("jizhan", "基站"): 999,
+    ("jizhan", "基站"): 1000,
     ("jizhan", "机战"): 200,
     ("zhongwei", "中尉"): 601,
     ("zhongwei", "众位"): 401,

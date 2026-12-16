@@ -31,7 +31,7 @@ class DailyCryptoKeyTests(unittest.TestCase):
         self.assertEqual(4, len(self.exact))
         self.assertEqual((set(), set()), builder._parse_curated_contains_popularity_exclusions(self.payload))
         for index, words in enumerate((WORDS, TRADITIONAL)):
-            expected = {(READINGS[0][0], words[0]): 420, (READINGS[0][1], words[0]): 420,
+            expected = {(READINGS[0][0], words[0]): 420, (READINGS[0][1], words[0]): 693,
                         (READINGS[1][0], words[1]): 379, (READINGS[2][1], words[2]): 280}
             self.assertEqual(expected, self.maps[index])
         sc = {("miyue", WORDS[2]): 280, ("siyao", WORDS[1]): 379}

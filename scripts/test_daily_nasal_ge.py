@@ -99,7 +99,7 @@ class DailyNasalGeTests(unittest.TestCase):
         leaders = {
             "changge": ("\u5531\u6b4c", "\u5531\u6b4c"),
             "bange": ("\u534a\u4e2a", "\u534a\u500b"),
-            "dange": ("\u803d\u6401", "\u803d\u64f1"),
+            "dange": ("\u5355\u4e2a", "\u55ae\u500b"),
             "jiange": ("\u95f4\u9694", "\u9593\u9694"),
             "yange": ("\u4e25\u683c", "\u56b4\u683c"),
             "gange": ("\u5e72\u4e2a", "\u5e79\u500b"),

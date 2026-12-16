@@ -29,7 +29,7 @@ Build and release repository for the simplified and traditional base dictionarie
 - Support reproducible rebuilds from external sources (`external_broad`).
 - Keep attribution and license files synchronized with the generated artifacts.
 
-## Current dictionary snapshot (2026-12-16 build)
+## Current dictionary snapshot (2026-12-17 build)
 
 | File | Variant | Entries |
 |------|---------|---------|

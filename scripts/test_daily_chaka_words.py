@@ -22,7 +22,7 @@ HEADERS = {'common': "# Everyday words, 2026-11-17, the more frequent ones: the 
 SIZES = {'common': 667, 'less': 365}
 REQUESTED = ['插卡', '读卡', '销卡', '建卡', '注卡', '三家', '四家', '五家', '七家', '八家', '九家', '十家', '二家']
 HEADER_FORCED = '# Weighted anew on 2026-11-17: 白金卡 at an import weight, 局麻, 竹马, 煎炸, 买价, 婚假 and 划花, rows of the traditional dictionary that the simplified one lacked, at the weights the simplified key gives them.'
-FORCED = [('baijinka', '白金卡', '白金卡', 400), ('juma', '局麻', '局麻', 400), ('zhuma', '竹马', '竹馬', 100), ('jianzha', '煎炸', '煎炸', 600), ('maijia', '买价', '買價', 101), ('hunjia', '婚假', '婚假', 422), ('huahua', '划花', '劃花', 9)]
+FORCED = [('baijinka', '白金卡', '白金卡', 400), ('juma', '局麻', '局麻', 400), ('zhuma', '竹马', '竹馬', 100), ('jianzha', '煎炸', '煎炸', 600), ('maijia', '买价', '買價', 101), ('hunjia', '婚假', '婚假', 424), ('huahua', '划花', '劃花', 9)]
 ROWS = tuple(row[:4] for header in HEADERS.values() for row in block(header))
 
 
@@ -89,7 +89,12 @@ class DailyChakaWordsTests(unittest.TestCase):
                 self.assertEqual([str(row[3]), "no_contains"], rows[(row[0], row[index])])
                 self.assertEqual(count_prior(variant, (row[0], row[index]), strings=True), prior[(row[0], row[index])])
             for row in FORCED:
-                self.assertEqual(str(row[3]), rows[(row[0], row[index])][0])
+                weight = LATER_TC.get(row[:2], row[3]) if variant == "tc" else row[3]
+                self.assertEqual(str(weight), rows[(row[0], row[index])][0])
+
+
+# Traditional weights the firstword2 batch (2026-12-17) gave where they differ from the simplified ones.
+LATER_TC = {('hunjia', '婚假'): 451}
 
 
 if __name__ == "__main__":

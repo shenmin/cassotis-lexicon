@@ -24,7 +24,7 @@ HEADERS = {'common': "# Everyday words, 2026-11-04, the more frequent ones: 你�
 SIZES = {'common': 123, 'less': 132}
 REQUESTED = ['你动', '我动', '他动', '它动', '她动', '人动', '人懂', '会选', '会挑', '会调', '会回', '会来', '会写', '会打', '会吃', '会喝', '会编', '会发', '会守', '会踢', '会玩', '会完', '会晚', '会早', '会认', '会忍', '会老', '会变', '会摸', '会看', '会听', '会动', '会懂', '会喊', '会冷', '会热', '会报', '会包', '会抱', '会烫', '会躺', '会睡', '会醒', '会起', '会倒']
 HEADER_FORCED = "# Weighted anew on 2026-11-04: import-weight words that held a word of the batch under them on its key (灰心, 回乡, 会东, 会心, 会商, 会集, 汇流, 回填, 回校, 挥刀, 挥拍, 辉石, 挥师, 灰褐, 灰土, 会昌, 会首, 回班) and import-weight words of the batch's kinds (不许动, 会来事), weighted as the blocks above."
-FORCED = [('buxudong', '不许动', '不許動', 200), ('huilaishi', '会来事', '會來事', 200), ('huixiang', '回乡', '回鄉', 600), ('huishou', '会首', '會首', 200), ('huidong', '会东', '會東', 200), ('huiliu', '汇流', '匯流', 600), ('huipai', '挥拍', '揮拍', 279), ('huiji', '会集', '會集', 400), ('huishi', '辉石', '輝石', 94), ('huihe', '灰褐', '灰褐', 40), ('huixin', '灰心', '灰心', 601), ('huitu', '灰土', '灰土', 400), ('huishi', '挥师', '揮師', 93), ('huidao', '挥刀', '揮刀', 400), ('huiban', '回班', '回班', 200), ('huixiao', '回校', '回校', 600), ('huitian', '回填', '回填', 600), ('huichang', '会昌', '會昌', 566), ('huixin', '会心', '會心', 600), ('huishang', '会商', '會商', 279)]
+FORCED = [('buxudong', '不许动', '不許動', 200), ('huilaishi', '会来事', '會來事', 200), ('huixiang', '回乡', '回鄉', 600), ('huishou', '会首', '會首', 200), ('huidong', '会东', '會東', 200), ('huiliu', '汇流', '匯流', 600), ('huipai', '挥拍', '揮拍', 279), ('huiji', '会集', '會集', 400), ('huishi', '辉石', '輝石', 94), ('huihe', '灰褐', '灰褐', 40), ('huixin', '灰心', '灰心', 601), ('huitu', '灰土', '灰土', 400), ('huishi', '挥师', '揮師', 93), ('huidao', '挥刀', '揮刀', 400), ('huiban', '回班', '回班', 200), ('huixiao', '回校', '回校', 600), ('huitian', '回填', '回填', 1000), ('huichang', '会昌', '會昌', 566), ('huixin', '会心', '會心', 600), ('huishang', '会商', '會商', 279)]
 ROWS = tuple(row[:4] for header in HEADERS.values() for row in block(header))
 
 
@@ -83,7 +83,12 @@ class DailyHuiDongWordsTests(unittest.TestCase):
                 self.assertEqual([str(row[3]), "no_contains"], rows[(row[0], row[index])])
                 self.assertEqual(count_prior(variant, (row[0], row[index]), strings=True), prior[(row[0], row[index])])
             for row in FORCED:
-                self.assertEqual(str(row[3]), rows[(row[0], row[index])][0])
+                weight = LATER_TC.get(row[:2], row[3]) if variant == "tc" else row[3]
+                self.assertEqual(str(weight), rows[(row[0], row[index])][0])
+
+
+# Traditional weights the firstword2 batch (2026-12-17) gave where they differ from the simplified ones.
+LATER_TC = {('huitian', '回填'): 998}
 
 
 if __name__ == "__main__":

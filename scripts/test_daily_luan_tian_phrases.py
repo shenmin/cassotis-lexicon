@@ -33,15 +33,16 @@ REQUESTED = ("竞争集 填好 天好 填完 乱拼 乱改 乱凑 乱做 乱作 
 # (pinyin, word, other): word above other on the key
 ABOVE = [("houduan", "后端", "后段"), ("douhao", "都好", "逗号"), ("dougai", "都改", "都该"),
          ("doushi", "斗士", "都试"), ("tianhao", "填好", "天好"), ("tianwan", "填完", "田湾"), ("luanjia", "乱加", "銮驾"),
-         ("luanma", "乱麻", "乱骂"), ("luanmo", "乱摸", "卵模")]
+         ("luanma", "乱麻", "乱骂"), ("luanmo", "乱摸", "卵模"),
+         ("ceshiji", "测试集", "测试机")]
 BELOW = [("luanjiao", "乱交", "乱叫"), ("luanxiang", "乱想", "乱象"), ("tianping", "填平", "天平"),
-         ("luanchuan", "乱传", "栾川"), ("tianyixia", "填一下", "舔一下"), ("ceshiji", "测试集", "测试机"),
+         ("luanchuan", "乱传", "栾川"), ("tianyixia", "填一下", "舔一下"),
          ("luanma", "乱骂", "乱码"), ("kaifaji", "开发集", "开发机"), ("dousha", "都杀", "豆沙"),
          ("dousha", "都傻", "豆沙"), ("douxiao", "都笑", "逗笑"), ("doushi", "都试", "都是"),
          ("luandao", "乱倒", "乱道")]
 FORCED = {
     ("yanzhengji", "验证集"): 400,
-    ("ceshiji", "测试集"): 600,
+    ("ceshiji", "测试集"): 801,
     ("luanmo", "乱摸"): 200,
     ("luanfa", "乱发"): 400,
     ("luanche", "乱扯"): 200,

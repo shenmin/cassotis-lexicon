@@ -20,7 +20,7 @@ HEADERS = {'common': "# Everyday words, 2026-11-07, the more frequent ones: 这�
 SIZES = {'common': 234, 'less': 388}
 REQUESTED = ['这封', '那封']
 HEADER_FORCED = "# Weighted anew on 2026-11-07: import-weight words of the family, which the general text holds far more often than their weights say (这间, 这所, 这股, 这帮, 这根, 这棵, 这门, 这招, 那辆, 那本, 那所, 那副, 那套, 哪次); and on daojia 到家 1000 above 道家 1, by the user's judgement (到家 had stood at 1 under 道家 1000)."
-FORCED = [('zhejian', '这间', '這間', 279), ('zhesuo', '这所', '這所', 600), ('zhegu', '这股', '這股', 314), ('zhebang', '这帮', '這幫', 600), ('zhegen', '这根', '這根', 600), ('zheke', '这棵', '這棵', 600), ('zhemen', '这门', '這門', 600), ('zhezhao', '这招', '這招', 600), ('naliang', '那辆', '那輛', 600), ('naben', '那本', '那本', 600), ('nasuo', '那所', '那所', 400), ('nafu', '那副', '那副', 600), ('natao', '那套', '那套', 600), ('naci', '哪次', '哪次', 200), ('neiben', '那本', '那本', 600), ('daojia', '到家', '到家', 1000), ('daojia', '道家', '道家', 1)]
+FORCED = [('zhejian', '这间', '這間', 279), ('zhesuo', '这所', '這所', 600), ('zhegu', '这股', '這股', 316), ('zhebang', '这帮', '這幫', 600), ('zhegen', '这根', '這根', 600), ('zheke', '这棵', '這棵', 600), ('zhemen', '这门', '這門', 600), ('zhezhao', '这招', '這招', 600), ('naliang', '那辆', '那輛', 600), ('naben', '那本', '那本', 600), ('nasuo', '那所', '那所', 400), ('nafu', '那副', '那副', 600), ('natao', '那套', '那套', 600), ('naci', '哪次', '哪次', 200), ('neiben', '那本', '那本', 600), ('daojia', '到家', '到家', 1000), ('daojia', '道家', '道家', 1)]
 ROWS = tuple(row[:4] for header in HEADERS.values() for row in block(header))
 
 
@@ -77,7 +77,12 @@ class DailyZhefengWordsTests(unittest.TestCase):
                 self.assertEqual([str(row[3]), "no_contains"], rows[(row[0], row[index])])
                 self.assertEqual(count_prior(variant, (row[0], row[index]), strings=True), prior[(row[0], row[index])])
             for row in FORCED:
-                self.assertEqual(str(row[3]), rows[(row[0], row[index])][0])
+                weight = LATER_TC.get(row[:2], row[3]) if variant == "tc" else row[3]
+                self.assertEqual(str(weight), rows[(row[0], row[index])][0])
+
+
+# Traditional weights the firstword2 batch (2026-12-17) gave where they differ from the simplified ones.
+LATER_TC = {('zhegu', '这股'): 560}
 
 
 if __name__ == "__main__":
