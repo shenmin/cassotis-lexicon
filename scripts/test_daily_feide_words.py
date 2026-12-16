@@ -118,6 +118,16 @@ class DailyFeideWordsTests(unittest.TestCase):
         self.assertEqual({}, builder._parse_curated_tc_fixed_weights("饱了\t飽了\t0.700\tbaole\texact_rank\n".encode()))
         with self.assertRaises(ValueError):
             builder._parse_curated_tc_fixed_weights("饱了\t飽了\t0.82\tbaole\t\t0.700\n".encode())
+        # A key written with an apostrophe keeps it, as the row the weight belongs to is keyed: until 2026-12-16
+        # the parser dropped it, the weight was never found and the traditional row took the simplified weight.
+        payload = "西安\t西安\t0.900\txi'an\texact_rank\t0.500\n".encode()
+        weights = builder._parse_curated_tc_fixed_weights(payload)
+        self.assertEqual({("xi'an", "西安", "西安"): 500}, weights)
+        entries, _ = builder._parse_curated_daily_phrase_entries(payload, 2)
+        _, exact = builder._partition_curated_daily_post_rank_exact_entries(entries)
+        maps = ({}, {})
+        builder._inject_curated_daily_post_rank_exact_entries(*maps, exact, tc_fixed_weights=weights)
+        self.assertEqual(({("xi'an", "西安"): 900}, {("xi'an", "西安"): 500}), maps)
 
     def test_generated_entries_and_prior(self):
         for index, variant in enumerate(("sc", "tc"), 1):

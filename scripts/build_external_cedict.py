@@ -10325,7 +10325,11 @@ def _parse_curated_tc_fixed_weights(
             CURATED_DAILY_EXACT_RANK_EXACT_ONLY_MODE,
         }:
             raise ValueError(f"a traditional weight needs an exact_rank mode: {line!r}")
-        pinyin = _normalize_pinyin(parts[3].strip().lower())
+        # The reading as _inject_curated_daily_post_rank_exact_entries keys the row: a key written with an
+        # apostrophe keeps it (xi'an), else its weight would never be found and the traditional row would take
+        # the simplified weight.
+        raw_pinyin = parts[3].strip().lower()
+        pinyin = _normalize_explicit_pinyin(raw_pinyin) if "'" in raw_pinyin else _normalize_pinyin(raw_pinyin)
         sc_word = parts[0].strip()
         tc_word = parts[1].strip() or sc_word
         usage_score = float(parts[5].strip())
