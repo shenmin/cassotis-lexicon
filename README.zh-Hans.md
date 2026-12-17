@@ -33,8 +33,8 @@
 
 | 文件 | 变体 | 词条数 |
 |------|------|--------|
-| `data/generated/dict_clean_sc.txt` | 简体主词库 | 251,874 |
-| `data/generated/dict_clean_tc.txt` | 繁体主词库 | 254,465 |
+| `data/generated/dict_clean_sc.txt` | 简体主词库 | 251,926 |
+| `data/generated/dict_clean_tc.txt` | 繁体主词库 | 254,517 |
 | `data/generated/dict_unihan_sc.txt` | 简体单字（Unihan） | 24,161 |
 | `data/generated/dict_unihan_tc.txt` | 繁体单字（Unihan） | 24,351 |
 

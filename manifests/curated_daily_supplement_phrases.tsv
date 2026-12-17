@@ -50343,3 +50343,57 @@
 实时	實時	0.999	shishi	exact_rank
 卧推	臥推	0.196	wotui	exact_rank
 每栋	每棟	0.420	meidong	exact_rank	0.719
+# Everyday words, 2026-12-17, the more frequent ones: the user's numerals with 棵, 颗, 科, 客 (两棵, 两科, 两客, 两刻, 一客, 三棵, 三客, 四棵 to 十棵, 四颗 to 十颗, 四科 to 十科, 四客 to 十客), with the family of their kind the lexicon lacked: a numeral or quantity before 棵, 颗, 科 or 客 (几棵, 每客, 好几棵, 半颗, 整棵, 各科), weighted by the general text where they stand as words (600, 400 or 200; a requested word 200 at least), under every more frequent word of their key unless everyday conversation writes them far more often.
+半颗	半顆	0.329	banke	exact_rank_no_contains
+多棵	多棵	0.398	duoke	exact_rank_no_contains
+各科	各科	0.600	geke	exact_rank_no_contains
+几棵	幾棵	0.252	jike	exact_rank_no_contains
+几科	幾科	0.251	jike	exact_rank_no_contains
+几颗	幾顆	0.253	jike	exact_rank_no_contains
+每棵	每棵	0.276	meike	exact_rank_no_contains
+数颗	數顆	0.009	shuke	exact_rank_no_contains
+一科	一科	0.279	yike	exact_rank_no_contains
+整棵	整棵	0.200	zhengke	exact_rank_no_contains
+整颗	整顆	0.401	zhengke	exact_rank_no_contains
+八客	八客	0.198	bake	exact_rank_no_contains
+八棵	八棵	0.199	bake	exact_rank_no_contains
+八科	八科	0.200	bake	exact_rank_no_contains
+八颗	八顆	0.892	bake	exact_rank_no_contains	0.751
+九客	九客	0.246	jiuke	exact_rank_no_contains
+九棵	九棵	0.245	jiuke	exact_rank_no_contains
+九科	九科	0.248	jiuke	exact_rank_no_contains
+九颗	九顆	0.247	jiuke	exact_rank_no_contains
+两刻	兩刻	0.200	liangke	exact_rank_no_contains
+两客	兩客	0.400	liangke	exact_rank_no_contains
+两棵	兩棵	0.598	liangke	exact_rank_no_contains
+两科	兩科	0.599	liangke	exact_rank_no_contains
+六客	六客	0.198	liuke	exact_rank_no_contains
+六棵	六棵	0.199	liuke	exact_rank_no_contains
+六科	六科	0.392	liuke	exact_rank_no_contains
+六颗	六顆	0.200	liuke	exact_rank_no_contains
+七客	七客	0.198	qike	exact_rank_no_contains
+七棵	七棵	0.199	qike	exact_rank_no_contains
+七科	七科	0.200	qike	exact_rank_no_contains
+七颗	七顆	0.599	qike	exact_rank_no_contains
+三客	三客	0.200	sanke	exact_rank_no_contains
+三棵	三棵	0.578	sanke	exact_rank_no_contains
+十客	十客	0.197	shike	exact_rank_no_contains
+十棵	十棵	0.199	shike	exact_rank_no_contains
+十科	十科	0.198	shike	exact_rank_no_contains
+十颗	十顆	0.200	shike	exact_rank_no_contains
+四客	四客	0.199	sike	exact_rank_no_contains
+四棵	四棵	0.200	sike	exact_rank_no_contains
+四科	四科	0.519	sike	exact_rank_no_contains
+四颗	四顆	0.600	sike	exact_rank_no_contains
+五客	五客	0.200	wuke	exact_rank_no_contains
+五棵	五棵	0.400	wuke	exact_rank_no_contains
+五科	五科	0.398	wuke	exact_rank_no_contains
+五颗	五顆	0.399	wuke	exact_rank_no_contains
+一客	一客	0.211	yike	exact_rank_no_contains
+# Everyday words, 2026-12-17, the less frequent ones (a numeral before 棵, 颗, 科 or 客 and the like), that the general text seldom writes, by the same weights: at 2 or below, above a rarer word of their key where the general text writes them three times as often.
+百颗	百顆	0.002	baike	exact_rank_no_contains
+半棵	半棵	0.002	banke	exact_rank_no_contains
+好几棵	好幾棵	0.002	haojike	exact_rank_no_contains
+几客	幾客	0.002	jike	exact_rank_no_contains
+每客	每客	0.002	meike	exact_rank_no_contains
+数棵	數棵	0.002	shuke	exact_rank_no_contains

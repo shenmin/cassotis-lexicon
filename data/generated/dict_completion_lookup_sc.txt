@@ -74882,7 +74882,7 @@ jixianyundongdian	jixianyundongdianziyouxi	极限运动电子游戏	662	93	0	0	1
 jixianyundongdianzi	jixianyundongdianziyouxi	极限运动电子游戏	662	93	0	0	1	0	109	1	0	0
 jixianyundongdianziyou	jixianyundongdianziyouxi	极限运动电子游戏	662	93	0	0	1	0	109	1	0	0
 jixiao	jixiaochengda	积小成大	623	182	40	0	1	0	91	1	0	0
-jixiao	jixiaoshi	几小时	280	236	270	0	1	0	0	0	0	2
+jixiao	jixiaoshi	几小时	280	236	269	0	1	0	0	0	0	2
 jixiao	jixiaolan	纪晓岚	600	208	202	0	1	0	0	0	0	1
 jixiaocheng	jixiaochengda	积小成大	623	182	40	0	1	0	91	1	0	0
 jixicheng	jixichengsu	积习成俗	405	137	40	0	1	0	0	0	0	0
@@ -85496,7 +85496,7 @@ liangjifen	liangjifenhua	两极分化	405	137	40	0	1	511	0	0	0	0
 liangjing	liangjingjing	亮晶晶	459	225	244	0	1	0	0	0	0	0
 liangjing	liangjingru	梁静茹	198	128	40	0	1	0	0	0	0	1
 liangjiu	liangjiushi	良九世	438	38	0	0	1	0	174	2	0	0
-liangke	liangkezhong	两刻钟	280	162	95	0	1	0	0	0	0	1
+liangke	liangkezhong	两刻钟	280	162	95	0	1	0	0	0	1	1
 liangkong	liangkongchazuo	两孔插座	680	240	0	0	1	0	71	1	1	0
 liangkongcha	liangkongchazuo	两孔插座	680	240	0	0	1	0	71	1	0	0
 liangkou	liangkouzi	两口子	524	257	322	0	1	0	0	0	1	0
@@ -107672,7 +107672,7 @@ papazuo	papazuopuluosi	帕帕佐普洛斯	313	131	50	0	1	0	0	0	0	0
 papazuopu	papazuopuluosi	帕帕佐普洛斯	313	131	50	0	1	0	0	0	0	0
 papazuopuluo	papazuopuluosi	帕帕佐普洛斯	313	131	50	0	1	0	0	0	0	0
 papi	papiti	帕皮提	209	140	73	0	1	0	0	0	0	0
-paqi	paqilai	爬起来	600	286	395	0	1	0	0	0	0	0
+paqi	paqilai	爬起来	600	286	394	0	1	0	0	0	0	0
 pasa	pasazigonglangjie	帕萨兹拱廊街	660	145	0	0	1	0	98	1	0	0
 pasa	pasate	帕萨特	213	145	91	0	1	0	0	0	0	1
 pasazi	pasazigonglangjie	帕萨兹拱廊街	660	145	0	0	1	0	98	1	0	0
@@ -121494,8 +121494,8 @@ sankai	sankaidankong	三开单控	680	240	0	0	1	0	71	1	1	0
 sankai	sankaishuangkong	三开双控	680	240	0	0	1	0	71	1	1	1
 sankaidan	sankaidankong	三开单控	680	240	0	0	1	0	71	1	0	0
 sankaishuang	sankaishuangkong	三开双控	680	240	0	0	1	0	71	1	0	0
-sanke	sankezhi	三刻志	460	62	0	0	1	0	109	1	1	0
-sanke	sankeshu	三棵树	520	244	59	0	1	0	75	1	0	1
+sanke	sankezhi	三刻志	460	62	0	0	1	0	109	1	1	1
+sanke	sankeshu	三棵树	520	244	59	0	1	0	75	1	1	0
 sanke	sankezhong	三刻钟	280	171	114	0	1	0	0	0	1	2
 sanke	sankeyou	三克油	232	80	0	0	0	0	0	0	0	3
 sankong	sankongchazuo	三孔插座	680	248	0	0	1	0	68	1	1	0
@@ -196195,7 +196195,7 @@ weixiu	weixiudian	维修店	600	203	189	0	1	0	0	0	1	0
 xianniu	xianniurou	鲜牛肉	560	171	114	0	1	0	0	0	0	0
 zheliang	zheliangpian	这两篇	620	0	0	0	0	0	0	0	0	5
 faxing	faxingbao	发行包	360	156	81	0	1	0	0	0	1	4
-liangke	liangkeshu	两棵树	420	184	145	0	1	0	0	0	0	0
+liangke	liangkeshu	两棵树	420	184	145	0	1	0	0	0	1	0
 meigan	meiganshang	美感上	240	168	107	0	1	0	0	0	1	1
 shuifen	shuifense	水粉色	320	169	110	0	1	0	0	0	1	2
 yebu	yebuke	也不可	480	222	235	0	1	505	0	0	1	7
