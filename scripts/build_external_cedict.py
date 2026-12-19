@@ -530,6 +530,12 @@ CURATED_DAILY_ASPECT_VISIBILITY_CAP = 760
 CURATED_DAILY_POST_RANK_EXACT_USAGE_MAX = -1.99
 CURATED_DAILY_POST_RANK_ZERO_WEIGHT_USAGE_MAX = -2.0
 CURATED_DAILY_POST_RANK_FIXED_WEIGHT_USAGE_BASE = -3.0
+# The highest fixed weight a row may give (its usage column times 1000). Until 2026-12-18 it was 1.0: a word
+# placed first on a key whose leader weighs 1000 or more (一下 1036, 正是 1054) took 1000 and the leader went
+# to 999, which made a common word lighter than every word at 1000 wherever weights are compared across keys
+# (the engine's strong words, the heaviest words that begin with a character). The dictionary's own weights
+# reach 1235, so a fixed weight may stand one above any of them.
+CURATED_DAILY_FIXED_WEIGHT_USAGE_MAX = 1.3
 CURATED_DAILY_EXACT_ZERO_MODE = "exact_zero"
 CURATED_DAILY_EXACT_RANK_MODE = "exact_rank"
 CURATED_DAILY_NO_CONTAINS_MODE = "no_contains"
@@ -618,7 +624,7 @@ def _inject_curated_daily_post_rank_exact_entries(
             exact_weight = max(
                 1,
                 min(
-                    1000,
+                    int(round(CURATED_DAILY_FIXED_WEIGHT_USAGE_MAX * 1000.0)),
                     int(
                         round(
                             (
@@ -10222,7 +10228,7 @@ def _parse_curated_daily_phrase_entries(
             if usage_score == 0.0:
                 normalized_usage_score = CURATED_DAILY_POST_RANK_ZERO_WEIGHT_USAGE_MAX
             else:
-                bounded_rank = max(0.001, min(1.0, usage_score))
+                bounded_rank = max(0.001, min(CURATED_DAILY_FIXED_WEIGHT_USAGE_MAX, usage_score))
                 normalized_usage_score = -(
                     -CURATED_DAILY_POST_RANK_FIXED_WEIGHT_USAGE_BASE + bounded_rank
                 )
@@ -10333,9 +10339,17 @@ def _parse_curated_tc_fixed_weights(
         sc_word = parts[0].strip()
         tc_word = parts[1].strip() or sc_word
         usage_score = float(parts[5].strip())
-        if not pinyin or not (0.0 < usage_score <= 1.0):
-            raise ValueError(f"a traditional weight needs a reading and a usage in (0, 1]: {line!r}")
-        weights[(pinyin, sc_word, tc_word)] = max(1, min(1000, int(round(max(0.001, usage_score) * 1000.0))))
+        if not pinyin or not (0.0 < usage_score <= CURATED_DAILY_FIXED_WEIGHT_USAGE_MAX):
+            raise ValueError(
+                f"a traditional weight needs a reading and a usage in (0, {CURATED_DAILY_FIXED_WEIGHT_USAGE_MAX}]: {line!r}"
+            )
+        weights[(pinyin, sc_word, tc_word)] = max(
+            1,
+            min(
+                int(round(CURATED_DAILY_FIXED_WEIGHT_USAGE_MAX * 1000.0)),
+                int(round(max(0.001, usage_score) * 1000.0)),
+            ),
+        )
     return weights
 
 

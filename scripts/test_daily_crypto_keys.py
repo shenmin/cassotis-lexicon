@@ -32,7 +32,7 @@ class DailyCryptoKeyTests(unittest.TestCase):
         self.assertEqual((set(), set()), builder._parse_curated_contains_popularity_exclusions(self.payload))
         for index, words in enumerate((WORDS, TRADITIONAL)):
             expected = {(READINGS[0][0], words[0]): 420, (READINGS[0][1], words[0]): 693,
-                        (READINGS[1][0], words[1]): 379, (READINGS[2][1], words[2]): 280}
+                        (READINGS[1][0], words[1]): 379, (READINGS[2][1], words[2]): 340}
             self.assertEqual(expected, self.maps[index])
         sc = {("miyue", WORDS[2]): 280, ("siyao", WORDS[1]): 379}
         tc = {("miyue", TRADITIONAL[2]): 280, ("siyao", TRADITIONAL[1]): 422}
@@ -71,7 +71,7 @@ class DailyCryptoKeyTests(unittest.TestCase):
             for py, sc, tc in (("gongyue", "\u516c\u7ea6", "\u516c\u7d04"),
                                ("siyue", "\u56db\u6708", "\u56db\u6708"),
                                ("miyue", "\u871c\u6708", "\u871c\u6708"),
-                               ("miyao", "\u8ff7\u836f", "\u8ff7\u85e5")):
+                               ("miyao", "\u5bc6\u94a5", "\u5bc6\u9470")):  # 密钥 first since 2026-12-18, the user's order
                 self.assertEqual(sc if variant == "sc" else tc, rows[py][0][0])
 
 

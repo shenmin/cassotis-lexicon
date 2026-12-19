@@ -25,10 +25,10 @@ HEADER_READINGS = "# Readings that were missing, 2026-10-18:"
 HEADER_ERHUA = "# Erhua words typed with the syllable er"
 READINGS = (
     ("xielou", "泄露", "洩露", 1000),
-    ("yixing", "一行", "一行", 999),
+    ("yixing", "一行", "一行", 1001),
     ("neige", "哪个", "哪個", 580),
     ("neixie", "哪些", "哪些", 834),
-    ("laxia", "落下", "落下", 834),
+    ("laxia", "落下", "落下", 836),
     ("biaozhifu", "标识符", "標識符", 666),
     ("biaoshi", "标识", "標識", 600),
     ("zhaoyang", "朝阳", "朝陽", 999),
@@ -45,6 +45,8 @@ REKEYED = (("shikeyerzhi", "shikeerzhi", "适可而止", "適可而止"),
            ("zaizixixi", "zizixixi", "仔仔细细", "仔仔細細"))
 # Standard readings that may lead their key.
 STANDARD = {("xielou", "泄露"), ("biaozhifu", "标识符")}
+# First on their keys since 2026-12-18 by the user's order (the userfirst batch).
+FIRST_LATER = {("yixing", "一行"), ("laxia", "落下")}
 
 
 def block(header):
@@ -106,7 +108,7 @@ class DailyReadingsErhuaTests(unittest.TestCase):
             new = {(row[0], shown(row[index])) for row in ROWS}
             for row in ROWS:
                 pinyin, text, weight = row[0], shown(row[index]), row[3]
-                if (row[0], row[1]) in STANDARD:
+                if (row[0], row[1]) in STANDARD or (row[0], row[1]) in FIRST_LATER:
                     continue
                 others = [w for t, w in keys[pinyin].items() if t != text and (pinyin, t) not in new]
                 if others:
