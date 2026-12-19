@@ -54,6 +54,7 @@ Version ranges below indicate identical published artifacts across those release
 
 | Version | Query-path priors (SC / TC) | Word-path transitions (SC / TC) | Forward character n-gram parameters (SC / TC) | Reverse character n-gram parameters (SC / TC) |
 |---|---:|---:|---:|---:|
+| `v2.12.0` | 23,603 / 22,749 | 904,782 / 833,713 | 698,694 / 697,033 | 2,538,336 / 2,538,261 |
 | `v2.11.0` | 23,603 / 22,749 | 904,783 / 833,713 | 698,694 / 697,033 | 2,538,336 / 2,538,261 |
 | `v2.7.0` - `v2.10.0` | 23,603 / 22,749 | 904,762 / 833,694 | 698,694 / 697,033 | 2,538,336 / 2,538,261 |
 | `v2.6.0` | 23,603 / 22,683 | 904,762 / 833,701 | 698,694 / 697,013 | 2,538,336 / 2,538,235 |
@@ -93,6 +94,7 @@ Notable changes across releases:
 
 | Version | Short-word promotion (SC / TC) | Word frequency (SC / TC) | Conversation frequency (SC / TC) |
 |---|---:|---:|---:|
+| `v2.12.0` | 991 / 1,309 | 214,204 / 216,096 | 117,136 / 117,827 |
 | `v2.11.0` | 1,644 / 1,900 | 209,683 / 211,558 | 113,121 / 113,800 |
 | `v2.10.0` | 1,627 / 1,882 | 207,856 / 209,740 | 111,390 / 112,078 |
 | `v2.9.0` | 1,621 / 1,876 | 207,342 / 209,226 | 110,903 / 111,591 |
@@ -118,6 +120,7 @@ The IME dictionary build requires all three tables and fails immediately if any 
 
 | Version | Completion popularity priors (SC / TC) | Prefix lookup records (SC / TC) | Transition-completion index (SC / TC) |
 |---|---:|---:|---:|
+| `v2.12.0` | 252,533 / 255,123 | 238,457 / 249,036 | 102,451 / 96,720 |
 | `v2.11.0` | 247,942 / 250,508 | 236,703 / 247,379 | 102,451 / 96,720 |
 | `v2.10.0` | 246,077 / 248,643 | 236,261 / 246,945 | 102,449 / 96,718 |
 | `v2.9.0` | 245,538 / 248,104 | 236,255 / 246,939 | 102,449 / 96,718 |
@@ -154,7 +157,7 @@ Additional static tables for completion ranking and local continuation:
 
 | Version | Completion competition priors (SC / TC) | Pairwise switch-audit records (SC / TC) | Long-sentence continuation index (SC / TC) |
 |---|---:|---:|---:|
-| `v2.3.0` - `v2.11.0` | 42,453 / 42,448 | 4,379 / 4,379 | 103,410 / 98,277 |
+| `v2.3.0` - `v2.12.0` | 42,453 / 42,448 | 4,379 / 4,379 | 103,410 / 98,277 |
 | `v2.2.0` | 42,453 / 42,448 | 4,379 / 4,379 | 103,410 / 98,278 |
 | `v1.18.0` - `v2.1.0` | 42,453 / 42,448 | 4,379 / 4,379 | 97,589 / 92,457 |
 | `v1.17.0` | 42,453 / 42,448 | 4,379 / 4,379 | 35,423 / 32,481 |
