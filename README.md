@@ -29,12 +29,12 @@ Build and release repository for the simplified and traditional base dictionarie
 - Support reproducible rebuilds from external sources (`external_broad`).
 - Keep attribution and license files synchronized with the generated artifacts.
 
-## Current dictionary snapshot (2026-12-21 build)
+## Current dictionary snapshot (2026-12-22 build)
 
 | File | Variant | Entries |
 |------|---------|---------|
-| `data/generated/dict_clean_sc.txt` | Simplified Chinese | 253,233 |
-| `data/generated/dict_clean_tc.txt` | Traditional Chinese | 255,824 |
+| `data/generated/dict_clean_sc.txt` | Simplified Chinese | 254,160 |
+| `data/generated/dict_clean_tc.txt` | Traditional Chinese | 256,751 |
 | `data/generated/dict_unihan_sc.txt` | Simplified single-char (Unihan) | 24,161 |
 | `data/generated/dict_unihan_tc.txt` | Traditional single-char (Unihan) | 24,351 |
 

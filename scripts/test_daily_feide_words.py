@@ -51,7 +51,7 @@ WEIGHTED = (("baole", "爆了", "爆了", 701, 664), ("baole", "饱了", "飽了
             ("feidei", "非得", "非得", 483, 483), ("zenmezhao", "怎么着", "怎麼著", 716, 705))
 # The order of each key in each variant, from the first word.
 ORDER = {"sc": {"feide": ("非得", "飞的", "飞得"), "baole": ("爆了", "饱了", "报了", "抱了"), "yuanlu": ("原路", "远路"),
-                "doule": ("逗乐", "逗了", "都乐"), "huawan": ("花完", "画完"), "jiabajin": ("加把劲",),
+                "doule": ("逗乐", "逗了"), "huawan": ("花完", "画完"), "jiabajin": ("加把劲",),
                 "shibajin": ("使把劲",), "nubali": ("努把力",), "jiabayou": ("加把油",), "shishijin": ("使使劲",),
                 "jiaowan": ("较晚", "交完", "脚腕", "教完", "浇完"), "shangwan": ("上万", "上完", "赏玩"),
                 "jiangwan": ("讲完", "江湾"), "zhuwan": ("煮完", "猪湾"), "mowan": ("抹完", "磨完", "墨湾"),
@@ -61,7 +61,7 @@ ORDER = {"sc": {"feide": ("非得", "飞的", "飞得"), "baole": ("爆了", "�
                 "shuiyijiao": ("睡一觉",), "zenmezhe": ("怎么着",), "zenmezhao": ("怎么着",),
                 "chengdi": ("称帝", "呈递", "撑地")},
          "tc": {"feide": ("非得", "飛的", "飛得"), "baole": ("飽了", "報了", "爆了", "抱了"), "yuanlu": ("原路", "遠路"),
-                "doule": ("逗樂", "逗了", "都樂"), "huawan": ("花完", "畫完"), "jiabajin": ("加把勁",),
+                "doule": ("逗樂", "逗了"), "huawan": ("花完", "畫完"), "jiabajin": ("加把勁",),
                 "shibajin": ("使把勁",), "nubali": ("努把力",), "jiabayou": ("加把油",), "shishijin": ("使使勁",),
                 "jiaowan": ("較晚", "交完", "腳腕", "教完", "澆完"), "shangwan": ("上萬", "上完", "賞玩"),
                 "jiangwan": ("講完", "江灣"), "zhuwan": ("煮完", "豬灣"), "mowan": ("抹完", "磨完", "墨灣"),
