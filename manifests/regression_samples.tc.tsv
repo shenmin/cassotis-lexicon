@@ -4189,7 +4189,7 @@ liemo	列末	1
 huawei	話尾	3
 huamo	話末	2
 cimo	詞末	1
-jushou	句首	5
+jushou	句首	6
 jutou	句頭	4
 duanshou	段首	1
 duantou	段頭	2
@@ -4216,8 +4216,8 @@ zhike	止渴	2
 zhijing	止境	3
 ciwei	詞尾	2
 zishou	字首	2
-jushou	居首	6
-jushou	巨獸	7
+jushou	居首	7
+jushou	巨獸	8
 duanwei	斷尾	3
 liewei	列位	2
 zhizuo	支座	4
@@ -25761,6 +25761,9 @@ haiwanghaihan	還望海涵	1
 haiwangjianliang	還望見諒	1
 haiwangliangjie	還望諒解	1
 haiwangzhijiao	還望指教	1
+jushou	句首	6
+jushou	居首	7
+jushou	巨獸	8
 juban	拒搬	3
 juchai	拒拆	1
 juchiyao	拒吃藥	1
@@ -25932,7 +25935,7 @@ jukai	拒開	2
 jumai	拒買	1
 juqian	拒牽	3
 jushang	拒上	3
-jushou	拒售	8
+jushou	拒售	5
 jutui	拒退	1
 juxia	拒下	2
 juxie	拒寫	2

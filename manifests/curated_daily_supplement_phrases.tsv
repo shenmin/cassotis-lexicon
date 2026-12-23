@@ -25558,7 +25558,7 @@
 话尾	話尾	0.400	huawei	exact_rank_no_contains
 话末	話末	0.400	huamo	exact_rank_no_contains
 词末	詞末	0.400	cimo	exact_rank_no_contains
-句首	句首	0.267	jushou	exact_rank_no_contains
+句首	句首	0.266	jushou	exact_rank_no_contains	0.266
 句头	句頭	0.213	jutou	exact_rank_no_contains
 段首	段首	0.401	duanshou	exact_rank_no_contains
 段头	段頭	0.400	duantou	exact_rank_no_contains
@@ -25871,8 +25871,8 @@
 止境	止境	0.401	zhijing	exact_rank
 词尾	詞尾	0.104	ciwei	exact_rank
 字首	字首	0.400	zishou	exact_rank
-居首	居首	0.266	jushou	exact_rank
-巨兽	巨獸	0.265	jushou	exact_rank
+居首	居首	0.265	jushou	exact_rank	0.265
+巨兽	巨獸	0.264	jushou	exact_rank	0.264
 断尾	斷尾	0.069	duanwei	exact_rank
 列位	列位	0.600	liewei	exact_rank
 支座	支座	0.279	zhizuo	exact_rank
@@ -52726,7 +52726,7 @@
 拒买	拒買	0.200	jumai	exact_rank_no_contains
 拒牵	拒牽	0.200	juqian	exact_rank_no_contains
 拒上	拒上	0.200	jushang	exact_rank_no_contains
-拒售	拒售	0.200	jushou	exact_rank_no_contains
+拒售	拒售	0.267	jushou	exact_rank_no_contains	0.295
 拒退	拒退	0.200	jutui	exact_rank_no_contains
 拒下	拒下	0.199	juxia	exact_rank_no_contains
 拒写	拒寫	0.200	juxie	exact_rank_no_contains
@@ -52990,3 +52990,4 @@
 拒运	拒運	0.002	juyun	exact_rank_no_contains
 拒找零	拒找零	0.002	juzhaoling	exact_rank_no_contains
 拒租	拒租	0.002	juzu	exact_rank_no_contains
+# Weighted anew on 2026-12-22 (句首, 居首, 巨兽).

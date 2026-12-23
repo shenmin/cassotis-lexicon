@@ -14,12 +14,12 @@ HEADERS = {'common': "# Everyday words, 2026-12-22, the more frequent ones: the 
 SIZES = {'common': 126, 'less': 205}
 REQUESTED = ['拒售', '拒购', '拒付', '拒发', '拒乘', '拒上', '拒下', '拒开', '拒关', '拒牵', '拒吃', '拒喝', '拒买', '拒退', '拒换', '拒写', '拒编', '样图', '样稿', '图稿', '草样', '春茗', '新茗', '翠茗', '若要', '请先', '若还', '若又', '还请', '请后', '请再']
 REQUESTED_KEYS = (('jushou', '拒售'), ('jugou', '拒购'), ('jufu', '拒付'), ('jufa', '拒发'), ('jucheng', '拒乘'), ('jushang', '拒上'), ('juxia', '拒下'), ('jukai', '拒开'), ('juguan', '拒关'), ('juqian', '拒牵'), ('juchi', '拒吃'), ('juhe', '拒喝'), ('jumai', '拒买'), ('jutui', '拒退'), ('juhuan', '拒换'), ('juxie', '拒写'), ('jubian', '拒编'), ('yangtu', '样图'), ('yanggao', '样稿'), ('tugao', '图稿'), ('caoyang', '草样'), ('chunming', '春茗'), ('xinming', '新茗'), ('cuiming', '翠茗'), ('ruoyao', '若要'), ('qingxian', '请先'), ('ruohai', '若还'), ('ruoyou', '若又'), ('haiqing', '还请'), ('qinghou', '请后'), ('qingzai', '请再'))
-HEADER_FORCED = ''
-FORCED = []
+HEADER_FORCED = '# Weighted anew on 2026-12-22 (句首, 居首, 巨兽).'
+FORCED = [('jushou', '句首', '句首', 266), ('jushou', '居首', '居首', 265), ('jushou', '巨兽', '巨獸', 264)]
 # (pinyin, word) -> the traditional weight of a row whose two variants differ (the manifest's sixth column).
-TC_WEIGHTS = {}
+TC_WEIGHTS = {('jushou', '句首'): 266, ('jushou', '居首'): 265, ('jushou', '巨兽'): 264, ('jushou', '拒售'): 295}
 # (pinyin, word) of the reweighted words an earlier batch's exact row weighs: the new weight stands in that row.
-IN_PLACE = []
+IN_PLACE = [('jushou', '句首'), ('jushou', '居首'), ('jushou', '巨兽')]
 ROWS = tuple(row[:4] for header in HEADERS.values() for row in block(header))
 # Words placed by everyday use over the general text's counts: (pinyin, upper, lower) in each variant.
 BY_HAND = {'sc': (), 'tc': ()}
