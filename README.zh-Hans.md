@@ -29,12 +29,12 @@
 - 支持从公开外部词源可复现地重建完整词库（`external_broad`）。
 - 维护与生成产物严格对应的来源署名及许可证文件。
 
-## 当前词库快照（2026-12-23 构建）
+## 当前词库快照（2026-12-25 构建）
 
 | 文件 | 变体 | 词条数 |
 |------|------|--------|
-| `data/generated/dict_clean_sc.txt` | 简体主词库 | 254,491 |
-| `data/generated/dict_clean_tc.txt` | 繁体主词库 | 257,082 |
+| `data/generated/dict_clean_sc.txt` | 简体主词库 | 255,398 |
+| `data/generated/dict_clean_tc.txt` | 繁体主词库 | 257,989 |
 | `data/generated/dict_unihan_sc.txt` | 简体单字（Unihan） | 24,161 |
 | `data/generated/dict_unihan_tc.txt` | 繁体单字（Unihan） | 24,351 |
 
