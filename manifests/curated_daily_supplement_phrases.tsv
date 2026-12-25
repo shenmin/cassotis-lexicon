@@ -53904,3 +53904,6 @@
 约他们	約他們	0.002	yuetamen	exact_rank_no_contains
 约我们	約我們	0.002	yuewomen	exact_rank_no_contains
 约在一起	約在一起	0.002	yuezaiyiqi	exact_rank_no_contains
+# Everyday words, 2026-12-25, of zhishiyong: the user's words 只使用 and 只是用 (只使用 first), that the lexicon lacked; weighted by the general text where they stand as words, the user's order kept.
+只使用	只使用	0.600	zhishiyong	exact_rank_no_contains
+只是用	只是用	0.599	zhishiyong	exact_rank_no_contains
